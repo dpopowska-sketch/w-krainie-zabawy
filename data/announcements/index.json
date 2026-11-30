@@ -37,7 +37,7 @@
   "e12ec716e612f69867c2e0ab575366cfb8f7b23a37e04dccb7877287977aa102": {
     "text": "02.11.2026 r. – zaktualizowanie w tabeli terminów zajęć „Słowiki”;",
     "firstSeen": "2026-11-03T05:04:33.857Z",
-    "removedAt": null
+    "removedAt": "2026-11-30T18:51:19.091Z"
   },
   "8ac73151bd0dd20779421902ea03d05b837e0575147e1dd23893080461e2a5e8": {
     "text": "dodano zajęcia 05.11.2026 r., 14.30 – 15.30 – Przedszkolak Mały projektant i technolog – grupa Miki",
@@ -47,41 +47,46 @@
   "f62f3d5385ea129c11c34a11fa603cc2fb40b287a84fb2cd764158c3d5f1cc7c": {
     "text": "dodano zajęcia 05.11.2026 r., 14.30 – 15.30 – Przedszkolak Mały projektant i technolog – grupa Miki;",
     "firstSeen": "2026-11-05T05:12:33.390Z",
-    "removedAt": null
+    "removedAt": "2026-11-30T18:51:19.091Z"
   },
   "ab961fedea107db5a8a14448742e11c6104fd77c656bb5c8d14054ba0e2557be": {
     "text": "04.11.2026 r. – zaktualizowano tabelę o zajęcia Przedszkolak mały projektant i technolog oraz o Zajęcia rozwijające kompetencje z wykorzystaniem robotyki i programowania;",
     "firstSeen": "2026-11-05T05:12:38.991Z",
-    "removedAt": null
+    "removedAt": "2026-11-30T18:51:19.091Z"
   },
   "4fba38b61b7cf25aa2c2c012023fa574f50238dd47a2c89fe54e71108736f6b7": {
     "text": "5.11.2026 r. – zaktualizowano godziny zajęć „Słowiki”;",
     "firstSeen": "2026-11-05T16:31:13.643Z",
-    "removedAt": null
+    "removedAt": "2026-11-30T18:51:19.091Z"
   },
   "c221de7eb543921af15592c23c63909a6aad0e032ce1e1f337c4526384cbfcbd": {
     "text": "12.11.2026 r. – zamiana grup Zajęcia ruchowe połączone z elementami sensoplastyki – Motylki;",
     "firstSeen": "2026-11-17T10:59:47.513Z",
-    "removedAt": null
+    "removedAt": "2026-11-30T18:51:19.091Z"
   },
   "f048d6a90830cca33a4627ee3c3fd54370eb6d45164499971226fc2d711cf613": {
     "text": "13.11.2026 r. – odwołane zajecia KK, gr. Górnicza;",
     "firstSeen": "2026-11-17T10:59:49.858Z",
-    "removedAt": null
+    "removedAt": "2026-11-30T18:51:19.091Z"
   },
   "01252e7824601123d4a287e6dc85cc13c34627016655a612c92be789249fb395": {
     "text": "17.11.2026 r. – odwołano zajęcia KK, gr. Miki;",
     "firstSeen": "2026-11-17T10:59:51.904Z",
-    "removedAt": null
+    "removedAt": "2026-11-30T18:51:19.091Z"
   },
   "495b651b306fa71f165dd26ff0979f79dd89e3ca640fcd766bc2716f16a196ab": {
     "text": "18.11.2026 r. – odwołano zajęcia TUS;",
     "firstSeen": "2026-11-17T10:59:53.856Z",
-    "removedAt": null
+    "removedAt": "2026-11-30T18:51:19.091Z"
   },
   "96b6a86dd8f7948bc871597f23f416210bb4701efe416df2c5301badad69e553": {
     "text": "19.11.2026 r. – zamiana grup Zajęcia ruchowe połączone z elementami sensoplastyki – Sówki;",
     "firstSeen": "2026-11-17T10:59:57.539Z",
+    "removedAt": "2026-11-30T18:51:19.091Z"
+  },
+  "d4f85d36757c12f0c6dab57721287f327efbfc46ea8c0f820301067f8627fc0f": {
+    "text": "–",
+    "firstSeen": "2026-11-30T18:51:21.795Z",
     "removedAt": null
   }
 }

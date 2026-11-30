@@ -436,7 +436,7 @@
       "reviewReasons": [],
       "warnings": [],
       "sources": [],
-      "updatedAt": "2026-11-05T16:29:29.695Z"
+      "updatedAt": "2026-11-01T14:47:37.729Z"
     },
     {
       "id": "5b38b4d8a735",
@@ -454,7 +454,7 @@
       "reviewReasons": [],
       "warnings": [],
       "sources": [],
-      "updatedAt": "2026-11-05T16:29:29.695Z"
+      "updatedAt": "2026-11-01T14:47:37.729Z"
     },
     {
       "id": "21460a2c997b",
@@ -472,7 +472,7 @@
       "reviewReasons": [],
       "warnings": [],
       "sources": [],
-      "updatedAt": "2026-11-05T16:29:29.695Z"
+      "updatedAt": "2026-11-01T14:47:37.729Z"
     },
     {
       "id": "f320327a346b",
@@ -490,7 +490,7 @@
       "reviewReasons": [],
       "warnings": [],
       "sources": [],
-      "updatedAt": "2026-11-05T16:29:29.695Z"
+      "updatedAt": "2026-11-01T14:47:37.729Z"
     },
     {
       "id": "d369f17d5fe8",
@@ -502,17 +502,13 @@
       "end": "13:45",
       "location": "Miki",
       "subgroup": null,
-      "status": "cancelled",
+      "status": "scheduled",
       "previous": null,
       "verification": "verified",
       "reviewReasons": [],
       "warnings": [],
       "sources": [],
-      "updatedAt": "2026-11-03T05:02:55.903Z",
-      "scheduleChange": {
-        "kind": "removed",
-        "at": "2026-11-03T05:02:55.903Z"
-      }
+      "updatedAt": "2026-11-01T14:47:37.729Z"
     },
     {
       "id": "e2c115f98871",
@@ -526,11 +522,11 @@
       "subgroup": null,
       "status": "scheduled",
       "previous": null,
-      "verification": "verified",
+      "verification": "needs_review",
       "reviewReasons": [],
       "warnings": [],
       "sources": [],
-      "updatedAt": "2026-11-05T16:29:29.695Z"
+      "updatedAt": "2026-11-05T05:12:33.390Z"
     },
     {
       "id": "a24e26525c2d",
@@ -542,21 +538,13 @@
       "end": "08:30",
       "location": "Miki",
       "subgroup": null,
-      "status": "rescheduled",
-      "previous": {
-        "date": "2026-11-06",
-        "start": "12:45",
-        "end": "13:45"
-      },
+      "status": "scheduled",
+      "previous": null,
       "verification": "verified",
       "reviewReasons": [],
       "warnings": [],
       "sources": [],
-      "updatedAt": "2026-11-05T16:29:29.695Z",
-      "scheduleChange": {
-        "kind": "moved",
-        "at": "2026-11-03T05:02:55.903Z"
-      }
+      "updatedAt": "2026-11-05T16:29:29.695Z"
     },
     {
       "id": "75ad7dba491c",
@@ -574,7 +562,25 @@
       "reviewReasons": [],
       "warnings": [],
       "sources": [],
-      "updatedAt": "2026-11-05T16:29:29.695Z"
+      "updatedAt": "2026-11-01T14:47:37.729Z"
+    },
+    {
+      "id": "4f7f9f596387",
+      "group": "wilczki",
+      "activity": "Słowiki - zajęcia oparte na nauce śpiewu oraz kształtowaniu poczucia rytmu",
+      "teacher": "J. Skoczowska",
+      "date": "2026-11-06",
+      "start": "12:45",
+      "end": "13:45",
+      "location": "Miki",
+      "subgroup": null,
+      "status": "scheduled",
+      "previous": null,
+      "verification": "verified",
+      "reviewReasons": [],
+      "warnings": [],
+      "sources": [],
+      "updatedAt": "2026-11-03T05:02:55.903Z"
     },
     {
       "id": "7a046ec0d7db",
@@ -592,7 +598,7 @@
       "reviewReasons": [],
       "warnings": [],
       "sources": [],
-      "updatedAt": "2026-11-05T16:29:29.695Z"
+      "updatedAt": "2026-11-01T14:47:37.729Z"
     },
     {
       "id": "ef39d0523a05",
@@ -610,7 +616,7 @@
       "reviewReasons": [],
       "warnings": [],
       "sources": [],
-      "updatedAt": "2026-11-05T16:29:29.695Z"
+      "updatedAt": "2026-11-01T14:47:37.729Z"
     },
     {
       "id": "8af1cbc00a27",
@@ -622,21 +628,13 @@
       "end": "08:30",
       "location": "Miki",
       "subgroup": null,
-      "status": "rescheduled",
-      "previous": {
-        "date": "2026-11-13",
-        "start": "12:45",
-        "end": "13:45"
-      },
+      "status": "scheduled",
+      "previous": null,
       "verification": "verified",
       "reviewReasons": [],
       "warnings": [],
       "sources": [],
-      "updatedAt": "2026-11-05T16:29:29.695Z",
-      "scheduleChange": {
-        "kind": "moved",
-        "at": "2026-11-03T05:02:55.903Z"
-      }
+      "updatedAt": "2026-11-05T16:29:29.695Z"
     },
     {
       "id": "test-kalendarza",
@@ -676,7 +674,25 @@
       "reviewReasons": [],
       "warnings": [],
       "sources": [],
-      "updatedAt": "2026-11-05T16:29:29.695Z"
+      "updatedAt": "2026-11-01T14:47:37.729Z"
+    },
+    {
+      "id": "c0b0d76c30c2",
+      "group": "wilczki",
+      "activity": "Słowiki - zajęcia oparte na nauce śpiewu oraz kształtowaniu poczucia rytmu",
+      "teacher": "J. Skoczowska",
+      "date": "2026-11-13",
+      "start": "12:45",
+      "end": "13:45",
+      "location": "Miki",
+      "subgroup": null,
+      "status": "scheduled",
+      "previous": null,
+      "verification": "verified",
+      "reviewReasons": [],
+      "warnings": [],
+      "sources": [],
+      "updatedAt": "2026-11-03T05:02:55.903Z"
     },
     {
       "id": "e630fb8a644c",
@@ -712,7 +728,7 @@
       "reviewReasons": [],
       "warnings": [],
       "sources": [],
-      "updatedAt": "2026-11-05T16:29:29.695Z"
+      "updatedAt": "2026-11-01T14:47:37.729Z"
     },
     {
       "id": "e77470fc3051",
@@ -748,7 +764,7 @@
       "reviewReasons": [],
       "warnings": [],
       "sources": [],
-      "updatedAt": "2026-11-05T16:29:29.695Z"
+      "updatedAt": "2026-11-01T14:47:37.729Z"
     },
     {
       "id": "03199534f86f",
@@ -766,7 +782,7 @@
       "reviewReasons": [],
       "warnings": [],
       "sources": [],
-      "updatedAt": "2026-11-05T16:29:29.695Z"
+      "updatedAt": "2026-11-01T14:47:37.729Z"
     },
     {
       "id": "3d1ef26a4301",
@@ -784,7 +800,7 @@
       "reviewReasons": [],
       "warnings": [],
       "sources": [],
-      "updatedAt": "2026-11-05T16:29:29.695Z"
+      "updatedAt": "2026-11-01T14:47:37.729Z"
     },
     {
       "id": "dc3e48252906",
@@ -802,7 +818,7 @@
       "reviewReasons": [],
       "warnings": [],
       "sources": [],
-      "updatedAt": "2026-11-05T16:29:29.695Z"
+      "updatedAt": "2026-11-01T14:47:37.729Z"
     },
     {
       "id": "609f1d972d31",
@@ -820,7 +836,7 @@
       "reviewReasons": [],
       "warnings": [],
       "sources": [],
-      "updatedAt": "2026-11-05T16:29:29.695Z"
+      "updatedAt": "2026-11-01T14:47:37.729Z"
     },
     {
       "id": "051a76375d7d",
@@ -838,7 +854,7 @@
       "reviewReasons": [],
       "warnings": [],
       "sources": [],
-      "updatedAt": "2026-11-05T16:29:29.695Z"
+      "updatedAt": "2026-11-01T14:47:37.729Z"
     },
     {
       "id": "f664878d63f2",
@@ -856,7 +872,295 @@
       "reviewReasons": [],
       "warnings": [],
       "sources": [],
-      "updatedAt": "2026-11-05T16:29:29.695Z"
+      "updatedAt": "2026-11-01T14:47:37.729Z"
+    },
+    {
+      "id": "6f9434a9ab72",
+      "group": "wilczki",
+      "activity": "Zajęcia korekcyjno-kompensacyjne",
+      "teacher": "J. Olszówka",
+      "date": "2026-12-01",
+      "start": "09:45",
+      "end": "10:45",
+      "location": null,
+      "subgroup": null,
+      "status": "scheduled",
+      "previous": null,
+      "verification": "verified",
+      "reviewReasons": [],
+      "warnings": [],
+      "sources": [],
+      "updatedAt": "2026-11-30T18:47:56.577Z"
+    },
+    {
+      "id": "a185e4db1039",
+      "group": "wilczki",
+      "activity": "Zajęcia rozwijające kompetencje kluczowe z wykorzystaniem robotyki i programowania",
+      "teacher": "J. Bieniek",
+      "date": "2026-12-02",
+      "start": "07:30",
+      "end": "08:30",
+      "location": null,
+      "subgroup": null,
+      "status": "scheduled",
+      "previous": null,
+      "verification": "verified",
+      "reviewReasons": [],
+      "warnings": [],
+      "sources": [],
+      "updatedAt": "2026-11-30T18:47:56.577Z"
+    },
+    {
+      "id": "c0a0412e262e",
+      "group": "wilczki",
+      "activity": "TUS - zajęcia rozwijające kompetencje emocjonalno-społeczne",
+      "teacher": "J. Olszówka",
+      "date": "2026-12-02",
+      "start": "09:45",
+      "end": "10:45",
+      "location": null,
+      "subgroup": null,
+      "status": "scheduled",
+      "previous": null,
+      "verification": "verified",
+      "reviewReasons": [],
+      "warnings": [],
+      "sources": [],
+      "updatedAt": "2026-11-30T18:47:56.577Z"
+    },
+    {
+      "id": "b4e27ac94ec4",
+      "group": "wilczki",
+      "activity": "Zajęcia sprawnościowo – zdrowotne",
+      "teacher": "K. Zborowska",
+      "date": "2026-12-04",
+      "start": "12:45",
+      "end": "13:45",
+      "location": null,
+      "subgroup": null,
+      "status": "scheduled",
+      "previous": null,
+      "verification": "needs_review",
+      "reviewReasons": [],
+      "warnings": [],
+      "sources": [],
+      "updatedAt": "2026-11-30T18:47:56.577Z"
+    },
+    {
+      "id": "9c9f263459ab",
+      "group": "wilczki",
+      "activity": "Zajęcia korekcyjno-kompensacyjne",
+      "teacher": "J. Olszówka",
+      "date": "2026-12-08",
+      "start": "09:45",
+      "end": "10:45",
+      "location": null,
+      "subgroup": null,
+      "status": "scheduled",
+      "previous": null,
+      "verification": "verified",
+      "reviewReasons": [],
+      "warnings": [],
+      "sources": [],
+      "updatedAt": "2026-11-30T18:47:56.577Z"
+    },
+    {
+      "id": "e4e7711b4774",
+      "group": "wilczki",
+      "activity": "Zajęcia rozwijające kompetencje kluczowe z wykorzystaniem robotyki i programowania",
+      "teacher": "J. Bieniek",
+      "date": "2026-12-09",
+      "start": "07:30",
+      "end": "08:30",
+      "location": null,
+      "subgroup": null,
+      "status": "scheduled",
+      "previous": null,
+      "verification": "verified",
+      "reviewReasons": [],
+      "warnings": [],
+      "sources": [],
+      "updatedAt": "2026-11-30T18:47:56.577Z"
+    },
+    {
+      "id": "b1de2a2f9d0e",
+      "group": "wilczki",
+      "activity": "TUS - zajęcia rozwijające kompetencje emocjonalno-społeczne",
+      "teacher": "J. Olszówka",
+      "date": "2026-12-09",
+      "start": "09:45",
+      "end": "10:45",
+      "location": null,
+      "subgroup": null,
+      "status": "scheduled",
+      "previous": null,
+      "verification": "verified",
+      "reviewReasons": [],
+      "warnings": [],
+      "sources": [],
+      "updatedAt": "2026-11-30T18:47:56.577Z"
+    },
+    {
+      "id": "92d92c4387ce",
+      "group": "wilczki",
+      "activity": "Zajęcia sprawnościowo – zdrowotne",
+      "teacher": "K. Zborowska",
+      "date": "2026-12-11",
+      "start": "12:45",
+      "end": "13:45",
+      "location": null,
+      "subgroup": null,
+      "status": "scheduled",
+      "previous": null,
+      "verification": "needs_review",
+      "reviewReasons": [],
+      "warnings": [],
+      "sources": [],
+      "updatedAt": "2026-11-30T18:47:56.577Z"
+    },
+    {
+      "id": "636b5377722f",
+      "group": "wilczki",
+      "activity": "Zajęcia Mali Artyści - rozwijanie kompetencji w zakresie świadomości . i ekspresji kulturalnej",
+      "teacher": "B. Kasza",
+      "date": "2026-12-14",
+      "start": "14:15",
+      "end": "15:15",
+      "location": "Miki",
+      "subgroup": null,
+      "status": "scheduled",
+      "previous": null,
+      "verification": "verified",
+      "reviewReasons": [],
+      "warnings": [],
+      "sources": [],
+      "updatedAt": "2026-11-30T18:47:56.577Z"
+    },
+    {
+      "id": "47200d5c057e",
+      "group": "wilczki",
+      "activity": "Zajęcia korekcyjno-kompensacyjne",
+      "teacher": "J. Olszówka",
+      "date": "2026-12-15",
+      "start": "09:45",
+      "end": "10:45",
+      "location": null,
+      "subgroup": null,
+      "status": "scheduled",
+      "previous": null,
+      "verification": "verified",
+      "reviewReasons": [],
+      "warnings": [],
+      "sources": [],
+      "updatedAt": "2026-11-30T18:47:56.577Z"
+    },
+    {
+      "id": "cc68b2ea5fbb",
+      "group": "wilczki",
+      "activity": "Zajęcia rozwijające kompetencje kluczowe z wykorzystaniem robotyki i programowania",
+      "teacher": "J. Bieniek",
+      "date": "2026-12-16",
+      "start": "07:30",
+      "end": "08:30",
+      "location": null,
+      "subgroup": null,
+      "status": "scheduled",
+      "previous": null,
+      "verification": "verified",
+      "reviewReasons": [],
+      "warnings": [],
+      "sources": [],
+      "updatedAt": "2026-11-30T18:47:56.577Z"
+    },
+    {
+      "id": "aaf62767844a",
+      "group": "wilczki",
+      "activity": "TUS - zajęcia rozwijające kompetencje emocjonalno-społeczne",
+      "teacher": "J. Olszówka",
+      "date": "2026-12-16",
+      "start": "09:45",
+      "end": "10:45",
+      "location": null,
+      "subgroup": null,
+      "status": "scheduled",
+      "previous": null,
+      "verification": "verified",
+      "reviewReasons": [],
+      "warnings": [],
+      "sources": [],
+      "updatedAt": "2026-11-30T18:47:56.577Z"
+    },
+    {
+      "id": "df4a137b0dcb",
+      "group": "wilczki",
+      "activity": "Zajęcia ruchowe połączone z elementami sensoplastyki",
+      "teacher": "B. Smolnik",
+      "date": "2026-12-17",
+      "start": "07:00",
+      "end": "08:00",
+      "location": null,
+      "subgroup": null,
+      "status": "scheduled",
+      "previous": null,
+      "verification": "needs_review",
+      "reviewReasons": [],
+      "warnings": [],
+      "sources": [],
+      "updatedAt": "2026-11-30T18:47:56.577Z"
+    },
+    {
+      "id": "6f2147e21a50",
+      "group": "wilczki",
+      "activity": "Zajęcia Przedszkolak Mały projektant i technolog",
+      "teacher": "K. Wilczek",
+      "date": "2026-12-17",
+      "start": "14:30",
+      "end": "15:30",
+      "location": "Miki",
+      "subgroup": null,
+      "status": "scheduled",
+      "previous": null,
+      "verification": "needs_review",
+      "reviewReasons": [],
+      "warnings": [],
+      "sources": [],
+      "updatedAt": "2026-11-30T18:47:56.577Z"
+    },
+    {
+      "id": "4da76231db61",
+      "group": "wilczki",
+      "activity": "Zajęcia sprawnościowo – zdrowotne",
+      "teacher": "K. Zborowska",
+      "date": "2026-12-18",
+      "start": "12:45",
+      "end": "13:45",
+      "location": null,
+      "subgroup": null,
+      "status": "scheduled",
+      "previous": null,
+      "verification": "needs_review",
+      "reviewReasons": [],
+      "warnings": [],
+      "sources": [],
+      "updatedAt": "2026-11-30T18:47:56.577Z"
+    },
+    {
+      "id": "4bc37d298831",
+      "group": "wilczki",
+      "activity": "Zajęcia z preorientacji zawodowej",
+      "teacher": "M. Marchewka",
+      "date": "2026-12-21",
+      "start": "12:45",
+      "end": "13:45",
+      "location": null,
+      "subgroup": null,
+      "status": "scheduled",
+      "previous": null,
+      "verification": "verified",
+      "reviewReasons": [],
+      "warnings": [],
+      "sources": [],
+      "updatedAt": "2026-11-30T18:47:56.577Z"
     }
   ],
   "events": [

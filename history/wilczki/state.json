@@ -275,7 +275,7 @@
     "date": "2026-11-05",
     "start": "12:45",
     "end": "13:45",
-    "status": "cancelled",
+    "status": "scheduled",
     "verification": "verified",
     "month": "2026-11"
   },
@@ -286,7 +286,7 @@
     "start": "14:30",
     "end": "15:30",
     "status": "scheduled",
-    "verification": "verified",
+    "verification": "needs_review",
     "month": "2026-11"
   },
   "a24e26525c2d": {
@@ -295,13 +295,23 @@
     "date": "2026-11-06",
     "start": "07:30",
     "end": "08:30",
-    "status": "rescheduled",
+    "status": "scheduled",
     "verification": "verified",
     "month": "2026-11"
   },
   "75ad7dba491c": {
     "activity": "Zajęcia sprawnościowo – zdrowotne",
     "teacher": "K. Zborowska",
+    "date": "2026-11-06",
+    "start": "12:45",
+    "end": "13:45",
+    "status": "scheduled",
+    "verification": "verified",
+    "month": "2026-11"
+  },
+  "4f7f9f596387": {
+    "activity": "Słowiki - zajęcia oparte na nauce śpiewu oraz kształtowaniu poczucia rytmu",
+    "teacher": "J. Skoczowska",
     "date": "2026-11-06",
     "start": "12:45",
     "end": "13:45",
@@ -335,7 +345,7 @@
     "date": "2026-11-13",
     "start": "07:30",
     "end": "08:30",
-    "status": "rescheduled",
+    "status": "scheduled",
     "verification": "verified",
     "month": "2026-11"
   },
@@ -352,6 +362,16 @@
   "7ce944a68008": {
     "activity": "Zajęcia sprawnościowo – zdrowotne",
     "teacher": "K. Zborowska",
+    "date": "2026-11-13",
+    "start": "12:45",
+    "end": "13:45",
+    "status": "scheduled",
+    "verification": "verified",
+    "month": "2026-11"
+  },
+  "c0b0d76c30c2": {
+    "activity": "Słowiki - zajęcia oparte na nauce śpiewu oraz kształtowaniu poczucia rytmu",
+    "teacher": "J. Skoczowska",
     "date": "2026-11-13",
     "start": "12:45",
     "end": "13:45",
@@ -458,5 +478,165 @@
     "status": "scheduled",
     "verification": "verified",
     "month": "2026-11"
+  },
+  "6f9434a9ab72": {
+    "activity": "Zajęcia korekcyjno-kompensacyjne",
+    "teacher": "J. Olszówka",
+    "date": "2026-12-01",
+    "start": "09:45",
+    "end": "10:45",
+    "status": "scheduled",
+    "verification": "verified",
+    "month": "2026-12"
+  },
+  "a185e4db1039": {
+    "activity": "Zajęcia rozwijające kompetencje kluczowe z wykorzystaniem robotyki i programowania",
+    "teacher": "J. Bieniek",
+    "date": "2026-12-02",
+    "start": "07:30",
+    "end": "08:30",
+    "status": "scheduled",
+    "verification": "verified",
+    "month": "2026-12"
+  },
+  "c0a0412e262e": {
+    "activity": "TUS - zajęcia rozwijające kompetencje emocjonalno-społeczne",
+    "teacher": "J. Olszówka",
+    "date": "2026-12-02",
+    "start": "09:45",
+    "end": "10:45",
+    "status": "scheduled",
+    "verification": "verified",
+    "month": "2026-12"
+  },
+  "b4e27ac94ec4": {
+    "activity": "Zajęcia sprawnościowo – zdrowotne",
+    "teacher": "K. Zborowska",
+    "date": "2026-12-04",
+    "start": "12:45",
+    "end": "13:45",
+    "status": "scheduled",
+    "verification": "needs_review",
+    "month": "2026-12"
+  },
+  "9c9f263459ab": {
+    "activity": "Zajęcia korekcyjno-kompensacyjne",
+    "teacher": "J. Olszówka",
+    "date": "2026-12-08",
+    "start": "09:45",
+    "end": "10:45",
+    "status": "scheduled",
+    "verification": "verified",
+    "month": "2026-12"
+  },
+  "e4e7711b4774": {
+    "activity": "Zajęcia rozwijające kompetencje kluczowe z wykorzystaniem robotyki i programowania",
+    "teacher": "J. Bieniek",
+    "date": "2026-12-09",
+    "start": "07:30",
+    "end": "08:30",
+    "status": "scheduled",
+    "verification": "verified",
+    "month": "2026-12"
+  },
+  "b1de2a2f9d0e": {
+    "activity": "TUS - zajęcia rozwijające kompetencje emocjonalno-społeczne",
+    "teacher": "J. Olszówka",
+    "date": "2026-12-09",
+    "start": "09:45",
+    "end": "10:45",
+    "status": "scheduled",
+    "verification": "verified",
+    "month": "2026-12"
+  },
+  "92d92c4387ce": {
+    "activity": "Zajęcia sprawnościowo – zdrowotne",
+    "teacher": "K. Zborowska",
+    "date": "2026-12-11",
+    "start": "12:45",
+    "end": "13:45",
+    "status": "scheduled",
+    "verification": "needs_review",
+    "month": "2026-12"
+  },
+  "636b5377722f": {
+    "activity": "Zajęcia Mali Artyści - rozwijanie kompetencji w zakresie świadomości . i ekspresji kulturalnej",
+    "teacher": "B. Kasza",
+    "date": "2026-12-14",
+    "start": "14:15",
+    "end": "15:15",
+    "status": "scheduled",
+    "verification": "verified",
+    "month": "2026-12"
+  },
+  "47200d5c057e": {
+    "activity": "Zajęcia korekcyjno-kompensacyjne",
+    "teacher": "J. Olszówka",
+    "date": "2026-12-15",
+    "start": "09:45",
+    "end": "10:45",
+    "status": "scheduled",
+    "verification": "verified",
+    "month": "2026-12"
+  },
+  "cc68b2ea5fbb": {
+    "activity": "Zajęcia rozwijające kompetencje kluczowe z wykorzystaniem robotyki i programowania",
+    "teacher": "J. Bieniek",
+    "date": "2026-12-16",
+    "start": "07:30",
+    "end": "08:30",
+    "status": "scheduled",
+    "verification": "verified",
+    "month": "2026-12"
+  },
+  "aaf62767844a": {
+    "activity": "TUS - zajęcia rozwijające kompetencje emocjonalno-społeczne",
+    "teacher": "J. Olszówka",
+    "date": "2026-12-16",
+    "start": "09:45",
+    "end": "10:45",
+    "status": "scheduled",
+    "verification": "verified",
+    "month": "2026-12"
+  },
+  "df4a137b0dcb": {
+    "activity": "Zajęcia ruchowe połączone z elementami sensoplastyki",
+    "teacher": "B. Smolnik",
+    "date": "2026-12-17",
+    "start": "07:00",
+    "end": "08:00",
+    "status": "scheduled",
+    "verification": "needs_review",
+    "month": "2026-12"
+  },
+  "6f2147e21a50": {
+    "activity": "Zajęcia Przedszkolak Mały projektant i technolog",
+    "teacher": "K. Wilczek",
+    "date": "2026-12-17",
+    "start": "14:30",
+    "end": "15:30",
+    "status": "scheduled",
+    "verification": "needs_review",
+    "month": "2026-12"
+  },
+  "4da76231db61": {
+    "activity": "Zajęcia sprawnościowo – zdrowotne",
+    "teacher": "K. Zborowska",
+    "date": "2026-12-18",
+    "start": "12:45",
+    "end": "13:45",
+    "status": "scheduled",
+    "verification": "needs_review",
+    "month": "2026-12"
+  },
+  "4bc37d298831": {
+    "activity": "Zajęcia z preorientacji zawodowej",
+    "teacher": "M. Marchewka",
+    "date": "2026-12-21",
+    "start": "12:45",
+    "end": "13:45",
+    "status": "scheduled",
+    "verification": "verified",
+    "month": "2026-12"
   }
 }

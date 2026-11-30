@@ -27,12 +27,12 @@
       "sources": [
         {
           "type": "schedule",
-          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/d3c87885065988ed44f59fd14f22a697-1.jpg",
-          "cellText": "Wtorek\n9.45-10.45\n03.11; 10.11; 17.11;",
-          "firstSeen": "2026-11-05T16:29:29.695Z"
+          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/34437146afe99d15e199c8df02e860e3-1.jpg",
+          "cellText": "Wtorek 9.45-10.45 03.11; 10.11; 17.11;",
+          "firstSeen": "2026-11-01T14:47:37.729Z"
         }
       ],
-      "updatedAt": "2026-11-05T16:29:29.695Z"
+      "updatedAt": "2026-11-01T14:47:37.729Z"
     },
     {
       "id": "5b38b4d8a735",
@@ -54,12 +54,12 @@
       "sources": [
         {
           "type": "schedule",
-          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/fb4d769cafbc7b74578f65467cc7e035-0.jpg",
+          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/34437146afe99d15e199c8df02e860e3-0.jpg",
           "cellText": "Środa 7.30 – 8.30 04.11; 18.11; 25.11; Czwartek 7.30 – 8.30 5.11; 26.11;",
-          "firstSeen": "2026-11-05T16:29:29.695Z"
+          "firstSeen": "2026-11-01T14:47:37.729Z"
         }
       ],
-      "updatedAt": "2026-11-05T16:29:29.695Z"
+      "updatedAt": "2026-11-01T14:47:37.729Z"
     },
     {
       "id": "21460a2c997b",
@@ -81,12 +81,12 @@
       "sources": [
         {
           "type": "schedule",
-          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/d3c87885065988ed44f59fd14f22a697-1.jpg",
-          "cellText": "Środa\n9.45-10.45\n04.11; 18.11;\n25.11;",
-          "firstSeen": "2026-11-05T16:29:29.695Z"
+          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/34437146afe99d15e199c8df02e860e3-1.jpg",
+          "cellText": "Środa 9.45-10.45 04.11; 18.11; 25.11;",
+          "firstSeen": "2026-11-01T14:47:37.729Z"
         }
       ],
-      "updatedAt": "2026-11-05T16:29:29.695Z"
+      "updatedAt": "2026-11-01T14:47:37.729Z"
     },
     {
       "id": "f320327a346b",
@@ -108,12 +108,12 @@
       "sources": [
         {
           "type": "schedule",
-          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/fb4d769cafbc7b74578f65467cc7e035-0.jpg",
+          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/34437146afe99d15e199c8df02e860e3-0.jpg",
           "cellText": "Środa 7.30 – 8.30 04.11; 18.11; 25.11; Czwartek 7.30 – 8.30 5.11; 26.11;",
-          "firstSeen": "2026-11-05T16:29:29.695Z"
+          "firstSeen": "2026-11-01T14:47:37.729Z"
         }
       ],
-      "updatedAt": "2026-11-05T16:29:29.695Z"
+      "updatedAt": "2026-11-01T14:47:37.729Z"
     },
     {
       "id": "d369f17d5fe8",
@@ -125,7 +125,7 @@
       "end": "13:45",
       "location": "Miki",
       "subgroup": null,
-      "status": "cancelled",
+      "status": "scheduled",
       "previous": null,
       "verification": "verified",
       "reviewReasons": [],
@@ -138,11 +138,7 @@
           "firstSeen": "2026-11-01T14:47:37.729Z"
         }
       ],
-      "updatedAt": "2026-11-03T05:02:55.903Z",
-      "scheduleChange": {
-        "kind": "removed",
-        "at": "2026-11-03T05:02:55.903Z"
-      }
+      "updatedAt": "2026-11-01T14:47:37.729Z"
     },
     {
       "id": "e2c115f98871",
@@ -156,17 +152,19 @@
       "subgroup": null,
       "status": "scheduled",
       "previous": null,
-      "verification": "verified",
-      "reviewReasons": [],
+      "verification": "needs_review",
+      "reviewReasons": [
+        "Ogłoszenie o zmianie zostało usunięte ze strony przed terminem zajęć"
+      ],
       "warnings": [
         "W tym samym czasie grupa ma też inne zajęcia (np. dla podgrupy)"
       ],
       "sources": [
         {
           "type": "schedule",
-          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/fb4d769cafbc7b74578f65467cc7e035-0.jpg",
+          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/d3c87885065988ed44f59fd14f22a697-0.jpg",
           "cellText": "Czwartek 14.30 -15.30 05.11; Gr. Miki",
-          "firstSeen": "2026-11-05T16:29:29.695Z"
+          "firstSeen": "2026-11-05T05:08:59.766Z"
         },
         {
           "type": "announcement",
@@ -178,10 +176,10 @@
           "type": "announcement",
           "text": "dodano zajęcia 05.11.2026 r., 14.30 – 15.30 – Przedszkolak Mały projektant i technolog – grupa Miki;",
           "firstSeen": "2026-11-05T05:12:33.390Z",
-          "removedAt": null
+          "removedAt": "2026-11-30T18:51:19.091Z"
         }
       ],
-      "updatedAt": "2026-11-05T16:29:29.695Z"
+      "updatedAt": "2026-11-05T05:12:33.390Z"
     },
     {
       "id": "a24e26525c2d",
@@ -193,22 +191,12 @@
       "end": "08:30",
       "location": "Miki",
       "subgroup": null,
-      "status": "rescheduled",
-      "previous": {
-        "date": "2026-11-06",
-        "start": "12:45",
-        "end": "13:45"
-      },
+      "status": "scheduled",
+      "previous": null,
       "verification": "verified",
       "reviewReasons": [],
       "warnings": [],
       "sources": [
-        {
-          "type": "schedule",
-          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/59f6107a28468bd28e6e8874f93db7d4-0.jpg",
-          "cellText": "Piątek 12.45 – 13.45 06.11; 13.11; Gr. Miki",
-          "firstSeen": "2026-11-03T05:02:55.903Z"
-        },
         {
           "type": "schedule",
           "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/fb4d769cafbc7b74578f65467cc7e035-0.jpg",
@@ -216,11 +204,7 @@
           "firstSeen": "2026-11-05T16:29:29.695Z"
         }
       ],
-      "updatedAt": "2026-11-05T16:29:29.695Z",
-      "scheduleChange": {
-        "kind": "moved",
-        "at": "2026-11-03T05:02:55.903Z"
-      }
+      "updatedAt": "2026-11-05T16:29:29.695Z"
     },
     {
       "id": "75ad7dba491c",
@@ -242,12 +226,39 @@
       "sources": [
         {
           "type": "schedule",
-          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/d3c87885065988ed44f59fd14f22a697-2.jpg",
-          "cellText": "Piątek\n12.45 – 13.45\n6.11; 13.11; 20.11;\n27.11;",
-          "firstSeen": "2026-11-05T16:29:29.695Z"
+          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/34437146afe99d15e199c8df02e860e3-2.jpg",
+          "cellText": "Piątek 12.45 – 13.45 6.11; 13.11; 20.11; 27.11;",
+          "firstSeen": "2026-11-01T14:47:37.729Z"
         }
       ],
-      "updatedAt": "2026-11-05T16:29:29.695Z"
+      "updatedAt": "2026-11-01T14:47:37.729Z"
+    },
+    {
+      "id": "4f7f9f596387",
+      "group": "wilczki",
+      "activity": "Słowiki - zajęcia oparte na nauce śpiewu oraz kształtowaniu poczucia rytmu",
+      "teacher": "J. Skoczowska",
+      "date": "2026-11-06",
+      "start": "12:45",
+      "end": "13:45",
+      "location": "Miki",
+      "subgroup": null,
+      "status": "scheduled",
+      "previous": null,
+      "verification": "verified",
+      "reviewReasons": [],
+      "warnings": [
+        "W tym samym czasie grupa ma też inne zajęcia (np. dla podgrupy)"
+      ],
+      "sources": [
+        {
+          "type": "schedule",
+          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/59f6107a28468bd28e6e8874f93db7d4-0.jpg",
+          "cellText": "Piątek 12.45 – 13.45 06.11; 13.11; Gr. Miki",
+          "firstSeen": "2026-11-03T05:02:55.903Z"
+        }
+      ],
+      "updatedAt": "2026-11-03T05:02:55.903Z"
     },
     {
       "id": "7a046ec0d7db",
@@ -269,12 +280,12 @@
       "sources": [
         {
           "type": "schedule",
-          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/fb4d769cafbc7b74578f65467cc7e035-0.jpg",
+          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/34437146afe99d15e199c8df02e860e3-0.jpg",
           "cellText": "Poniedziałek 14.15– 15.15 09.11; Gr. Miki",
-          "firstSeen": "2026-11-05T16:29:29.695Z"
+          "firstSeen": "2026-11-01T14:47:37.729Z"
         }
       ],
-      "updatedAt": "2026-11-05T16:29:29.695Z"
+      "updatedAt": "2026-11-01T14:47:37.729Z"
     },
     {
       "id": "ef39d0523a05",
@@ -296,12 +307,12 @@
       "sources": [
         {
           "type": "schedule",
-          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/d3c87885065988ed44f59fd14f22a697-1.jpg",
-          "cellText": "Wtorek\n9.45-10.45\n03.11; 10.11; 17.11;",
-          "firstSeen": "2026-11-05T16:29:29.695Z"
+          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/34437146afe99d15e199c8df02e860e3-1.jpg",
+          "cellText": "Wtorek 9.45-10.45 03.11; 10.11; 17.11;",
+          "firstSeen": "2026-11-01T14:47:37.729Z"
         }
       ],
-      "updatedAt": "2026-11-05T16:29:29.695Z"
+      "updatedAt": "2026-11-01T14:47:37.729Z"
     },
     {
       "id": "8af1cbc00a27",
@@ -313,22 +324,12 @@
       "end": "08:30",
       "location": "Miki",
       "subgroup": null,
-      "status": "rescheduled",
-      "previous": {
-        "date": "2026-11-13",
-        "start": "12:45",
-        "end": "13:45"
-      },
+      "status": "scheduled",
+      "previous": null,
       "verification": "verified",
       "reviewReasons": [],
       "warnings": [],
       "sources": [
-        {
-          "type": "schedule",
-          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/59f6107a28468bd28e6e8874f93db7d4-0.jpg",
-          "cellText": "Piątek 12.45 – 13.45 06.11; 13.11; Gr. Miki",
-          "firstSeen": "2026-11-03T05:02:55.903Z"
-        },
         {
           "type": "schedule",
           "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/fb4d769cafbc7b74578f65467cc7e035-0.jpg",
@@ -336,11 +337,7 @@
           "firstSeen": "2026-11-05T16:29:29.695Z"
         }
       ],
-      "updatedAt": "2026-11-05T16:29:29.695Z",
-      "scheduleChange": {
-        "kind": "moved",
-        "at": "2026-11-03T05:02:55.903Z"
-      }
+      "updatedAt": "2026-11-05T16:29:29.695Z"
     },
     {
       "id": "test-kalendarza",
@@ -393,12 +390,39 @@
       "sources": [
         {
           "type": "schedule",
-          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/d3c87885065988ed44f59fd14f22a697-2.jpg",
-          "cellText": "Piątek\n12.45 – 13.45\n6.11; 13.11; 20.11;\n27.11;",
-          "firstSeen": "2026-11-05T16:29:29.695Z"
+          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/34437146afe99d15e199c8df02e860e3-2.jpg",
+          "cellText": "Piątek 12.45 – 13.45 6.11; 13.11; 20.11; 27.11;",
+          "firstSeen": "2026-11-01T14:47:37.729Z"
         }
       ],
-      "updatedAt": "2026-11-05T16:29:29.695Z"
+      "updatedAt": "2026-11-01T14:47:37.729Z"
+    },
+    {
+      "id": "c0b0d76c30c2",
+      "group": "wilczki",
+      "activity": "Słowiki - zajęcia oparte na nauce śpiewu oraz kształtowaniu poczucia rytmu",
+      "teacher": "J. Skoczowska",
+      "date": "2026-11-13",
+      "start": "12:45",
+      "end": "13:45",
+      "location": "Miki",
+      "subgroup": null,
+      "status": "scheduled",
+      "previous": null,
+      "verification": "verified",
+      "reviewReasons": [],
+      "warnings": [
+        "W tym samym czasie grupa ma też inne zajęcia (np. dla podgrupy)"
+      ],
+      "sources": [
+        {
+          "type": "schedule",
+          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/59f6107a28468bd28e6e8874f93db7d4-0.jpg",
+          "cellText": "Piątek 12.45 – 13.45 06.11; 13.11; Gr. Miki",
+          "firstSeen": "2026-11-03T05:02:55.903Z"
+        }
+      ],
+      "updatedAt": "2026-11-03T05:02:55.903Z"
     },
     {
       "id": "e630fb8a644c",
@@ -420,27 +444,27 @@
       "sources": [
         {
           "type": "schedule",
-          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/d3c87885065988ed44f59fd14f22a697-1.jpg",
-          "cellText": "Wtorek\n9.45-10.45\n03.11; 10.11; 17.11;",
-          "firstSeen": "2026-11-05T16:29:29.695Z"
+          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/34437146afe99d15e199c8df02e860e3-1.jpg",
+          "cellText": "Wtorek 9.45-10.45 03.11; 10.11; 17.11;",
+          "firstSeen": "2026-11-01T14:47:37.729Z"
         },
         {
           "type": "announcement",
           "text": "17.11.2026 r. – odwołano zajęcia KK, gr. Miki;",
           "firstSeen": "2026-11-17T10:59:51.904Z",
-          "removedAt": null
+          "removedAt": "2026-11-30T18:51:19.091Z"
         },
         {
           "type": "announcement",
           "text": "17.11.2026 r. – odwołano zajęcia KK, gr. Miki;",
           "firstSeen": "2026-11-17T10:59:51.904Z",
-          "removedAt": null
+          "removedAt": "2026-11-30T18:51:19.091Z"
         },
         {
           "type": "announcement",
           "text": "17.11.2026 r. – odwołano zajęcia KK, gr. Miki;",
           "firstSeen": "2026-11-17T10:59:51.904Z",
-          "removedAt": null
+          "removedAt": "2026-11-30T18:51:19.091Z"
         }
       ],
       "updatedAt": "2026-11-17T10:59:51.904Z"
@@ -465,12 +489,12 @@
       "sources": [
         {
           "type": "schedule",
-          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/fb4d769cafbc7b74578f65467cc7e035-0.jpg",
+          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/34437146afe99d15e199c8df02e860e3-0.jpg",
           "cellText": "Środa 7.30 – 8.30 04.11; 18.11; 25.11; Czwartek 7.30 – 8.30 5.11; 26.11;",
-          "firstSeen": "2026-11-05T16:29:29.695Z"
+          "firstSeen": "2026-11-01T14:47:37.729Z"
         }
       ],
-      "updatedAt": "2026-11-05T16:29:29.695Z"
+      "updatedAt": "2026-11-01T14:47:37.729Z"
     },
     {
       "id": "e77470fc3051",
@@ -492,27 +516,27 @@
       "sources": [
         {
           "type": "schedule",
-          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/d3c87885065988ed44f59fd14f22a697-1.jpg",
-          "cellText": "Środa\n9.45-10.45\n04.11; 18.11;\n25.11;",
-          "firstSeen": "2026-11-05T16:29:29.695Z"
+          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/34437146afe99d15e199c8df02e860e3-1.jpg",
+          "cellText": "Środa 9.45-10.45 04.11; 18.11; 25.11;",
+          "firstSeen": "2026-11-01T14:47:37.729Z"
         },
         {
           "type": "announcement",
           "text": "18.11.2026 r. – odwołano zajęcia TUS;",
           "firstSeen": "2026-11-17T10:59:53.856Z",
-          "removedAt": null
+          "removedAt": "2026-11-30T18:51:19.091Z"
         },
         {
           "type": "announcement",
           "text": "18.11.2026 r. – odwołano zajęcia TUS;",
           "firstSeen": "2026-11-17T10:59:53.856Z",
-          "removedAt": null
+          "removedAt": "2026-11-30T18:51:19.091Z"
         },
         {
           "type": "announcement",
           "text": "18.11.2026 r. – odwołano zajęcia TUS;",
           "firstSeen": "2026-11-17T10:59:53.856Z",
-          "removedAt": null
+          "removedAt": "2026-11-30T18:51:19.091Z"
         }
       ],
       "updatedAt": "2026-11-17T10:59:53.856Z"
@@ -537,12 +561,12 @@
       "sources": [
         {
           "type": "schedule",
-          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/d3c87885065988ed44f59fd14f22a697-2.jpg",
-          "cellText": "Piątek\n12.45 – 13.45\n6.11; 13.11; 20.11;\n27.11;",
-          "firstSeen": "2026-11-05T16:29:29.695Z"
+          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/34437146afe99d15e199c8df02e860e3-2.jpg",
+          "cellText": "Piątek 12.45 – 13.45 6.11; 13.11; 20.11; 27.11;",
+          "firstSeen": "2026-11-01T14:47:37.729Z"
         }
       ],
-      "updatedAt": "2026-11-05T16:29:29.695Z"
+      "updatedAt": "2026-11-01T14:47:37.729Z"
     },
     {
       "id": "03199534f86f",
@@ -564,12 +588,12 @@
       "sources": [
         {
           "type": "schedule",
-          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/d3c87885065988ed44f59fd14f22a697-2.jpg",
-          "cellText": "Poniedziałek\n12.45-14.45\n23.11;",
-          "firstSeen": "2026-11-05T16:29:29.695Z"
+          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/34437146afe99d15e199c8df02e860e3-2.jpg",
+          "cellText": "Poniedziałek 12.45-14.45 23.11;",
+          "firstSeen": "2026-11-01T14:47:37.729Z"
         }
       ],
-      "updatedAt": "2026-11-05T16:29:29.695Z"
+      "updatedAt": "2026-11-01T14:47:37.729Z"
     },
     {
       "id": "3d1ef26a4301",
@@ -591,12 +615,12 @@
       "sources": [
         {
           "type": "schedule",
-          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/d3c87885065988ed44f59fd14f22a697-2.jpg",
-          "cellText": "Wtorek\n7.00-8.00\n24.11;",
-          "firstSeen": "2026-11-05T16:29:29.695Z"
+          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/34437146afe99d15e199c8df02e860e3-2.jpg",
+          "cellText": "Wtorek 7.00-8.00 24.11;",
+          "firstSeen": "2026-11-01T14:47:37.729Z"
         }
       ],
-      "updatedAt": "2026-11-05T16:29:29.695Z"
+      "updatedAt": "2026-11-01T14:47:37.729Z"
     },
     {
       "id": "dc3e48252906",
@@ -618,12 +642,12 @@
       "sources": [
         {
           "type": "schedule",
-          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/fb4d769cafbc7b74578f65467cc7e035-0.jpg",
+          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/34437146afe99d15e199c8df02e860e3-0.jpg",
           "cellText": "Środa 7.30 – 8.30 04.11; 18.11; 25.11; Czwartek 7.30 – 8.30 5.11; 26.11;",
-          "firstSeen": "2026-11-05T16:29:29.695Z"
+          "firstSeen": "2026-11-01T14:47:37.729Z"
         }
       ],
-      "updatedAt": "2026-11-05T16:29:29.695Z"
+      "updatedAt": "2026-11-01T14:47:37.729Z"
     },
     {
       "id": "609f1d972d31",
@@ -645,12 +669,12 @@
       "sources": [
         {
           "type": "schedule",
-          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/d3c87885065988ed44f59fd14f22a697-1.jpg",
-          "cellText": "Środa\n9.45-10.45\n04.11; 18.11;\n25.11;",
-          "firstSeen": "2026-11-05T16:29:29.695Z"
+          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/34437146afe99d15e199c8df02e860e3-1.jpg",
+          "cellText": "Środa 9.45-10.45 04.11; 18.11; 25.11;",
+          "firstSeen": "2026-11-01T14:47:37.729Z"
         }
       ],
-      "updatedAt": "2026-11-05T16:29:29.695Z"
+      "updatedAt": "2026-11-01T14:47:37.729Z"
     },
     {
       "id": "051a76375d7d",
@@ -672,12 +696,12 @@
       "sources": [
         {
           "type": "schedule",
-          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/fb4d769cafbc7b74578f65467cc7e035-0.jpg",
+          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/34437146afe99d15e199c8df02e860e3-0.jpg",
           "cellText": "Środa 7.30 – 8.30 04.11; 18.11; 25.11; Czwartek 7.30 – 8.30 5.11; 26.11;",
-          "firstSeen": "2026-11-05T16:29:29.695Z"
+          "firstSeen": "2026-11-01T14:47:37.729Z"
         }
       ],
-      "updatedAt": "2026-11-05T16:29:29.695Z"
+      "updatedAt": "2026-11-01T14:47:37.729Z"
     },
     {
       "id": "f664878d63f2",
@@ -699,12 +723,427 @@
       "sources": [
         {
           "type": "schedule",
-          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/d3c87885065988ed44f59fd14f22a697-2.jpg",
-          "cellText": "Piątek\n12.45 – 13.45\n6.11; 13.11; 20.11;\n27.11;",
-          "firstSeen": "2026-11-05T16:29:29.695Z"
+          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/34437146afe99d15e199c8df02e860e3-2.jpg",
+          "cellText": "Piątek 12.45 – 13.45 6.11; 13.11; 20.11; 27.11;",
+          "firstSeen": "2026-11-01T14:47:37.729Z"
         }
       ],
-      "updatedAt": "2026-11-05T16:29:29.695Z"
+      "updatedAt": "2026-11-01T14:47:37.729Z"
+    },
+    {
+      "id": "6f9434a9ab72",
+      "group": "wilczki",
+      "activity": "Zajęcia korekcyjno-kompensacyjne",
+      "teacher": "J. Olszówka",
+      "date": "2026-12-01",
+      "start": "09:45",
+      "end": "10:45",
+      "location": null,
+      "subgroup": null,
+      "status": "scheduled",
+      "previous": null,
+      "verification": "verified",
+      "reviewReasons": [],
+      "warnings": [],
+      "sources": [
+        {
+          "type": "schedule",
+          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/bb68449b8e2e7133fd8e770bf0e04b1d-1.jpg",
+          "cellText": "Wtorek 9.45-10.45 01.12; 8.12; 15.12;",
+          "firstSeen": "2026-11-30T18:47:56.577Z"
+        }
+      ],
+      "updatedAt": "2026-11-30T18:47:56.577Z"
+    },
+    {
+      "id": "a185e4db1039",
+      "group": "wilczki",
+      "activity": "Zajęcia rozwijające kompetencje kluczowe z wykorzystaniem robotyki i programowania",
+      "teacher": "J. Bieniek",
+      "date": "2026-12-02",
+      "start": "07:30",
+      "end": "08:30",
+      "location": null,
+      "subgroup": null,
+      "status": "scheduled",
+      "previous": null,
+      "verification": "verified",
+      "reviewReasons": [],
+      "warnings": [],
+      "sources": [
+        {
+          "type": "schedule",
+          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/bb68449b8e2e7133fd8e770bf0e04b1d-0.jpg",
+          "cellText": "Środa 7.30 – 8.30 02.12; 09.12; 16.12;",
+          "firstSeen": "2026-11-30T18:47:56.577Z"
+        }
+      ],
+      "updatedAt": "2026-11-30T18:47:56.577Z"
+    },
+    {
+      "id": "c0a0412e262e",
+      "group": "wilczki",
+      "activity": "TUS - zajęcia rozwijające kompetencje emocjonalno-społeczne",
+      "teacher": "J. Olszówka",
+      "date": "2026-12-02",
+      "start": "09:45",
+      "end": "10:45",
+      "location": null,
+      "subgroup": null,
+      "status": "scheduled",
+      "previous": null,
+      "verification": "verified",
+      "reviewReasons": [],
+      "warnings": [],
+      "sources": [
+        {
+          "type": "schedule",
+          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/bb68449b8e2e7133fd8e770bf0e04b1d-1.jpg",
+          "cellText": "Środa 9.45-10.45 02.12; 9.12; 16.12;",
+          "firstSeen": "2026-11-30T18:47:56.577Z"
+        }
+      ],
+      "updatedAt": "2026-11-30T18:47:56.577Z"
+    },
+    {
+      "id": "b4e27ac94ec4",
+      "group": "wilczki",
+      "activity": "Zajęcia sprawnościowo – zdrowotne",
+      "teacher": "K. Zborowska",
+      "date": "2026-12-04",
+      "start": "12:45",
+      "end": "13:45",
+      "location": null,
+      "subgroup": null,
+      "status": "scheduled",
+      "previous": null,
+      "verification": "needs_review",
+      "reviewReasons": [
+        "Data spoza miesiąca harmonogramu",
+        "Miesiąc ustalony z daty wgrania pliku, nie z nagłówka"
+      ],
+      "warnings": [],
+      "sources": [
+        {
+          "type": "schedule",
+          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/b85a0c4c7825af4532f4e989c0d1a6ec-2.jpg",
+          "cellText": "Piątek 12.45 – 13.45 4.12; 11.12; 18.12;",
+          "firstSeen": "2026-11-30T18:47:56.577Z"
+        }
+      ],
+      "updatedAt": "2026-11-30T18:47:56.577Z"
+    },
+    {
+      "id": "9c9f263459ab",
+      "group": "wilczki",
+      "activity": "Zajęcia korekcyjno-kompensacyjne",
+      "teacher": "J. Olszówka",
+      "date": "2026-12-08",
+      "start": "09:45",
+      "end": "10:45",
+      "location": null,
+      "subgroup": null,
+      "status": "scheduled",
+      "previous": null,
+      "verification": "verified",
+      "reviewReasons": [],
+      "warnings": [],
+      "sources": [
+        {
+          "type": "schedule",
+          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/bb68449b8e2e7133fd8e770bf0e04b1d-1.jpg",
+          "cellText": "Wtorek 9.45-10.45 01.12; 8.12; 15.12;",
+          "firstSeen": "2026-11-30T18:47:56.577Z"
+        }
+      ],
+      "updatedAt": "2026-11-30T18:47:56.577Z"
+    },
+    {
+      "id": "e4e7711b4774",
+      "group": "wilczki",
+      "activity": "Zajęcia rozwijające kompetencje kluczowe z wykorzystaniem robotyki i programowania",
+      "teacher": "J. Bieniek",
+      "date": "2026-12-09",
+      "start": "07:30",
+      "end": "08:30",
+      "location": null,
+      "subgroup": null,
+      "status": "scheduled",
+      "previous": null,
+      "verification": "verified",
+      "reviewReasons": [],
+      "warnings": [],
+      "sources": [
+        {
+          "type": "schedule",
+          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/bb68449b8e2e7133fd8e770bf0e04b1d-0.jpg",
+          "cellText": "Środa 7.30 – 8.30 02.12; 09.12; 16.12;",
+          "firstSeen": "2026-11-30T18:47:56.577Z"
+        }
+      ],
+      "updatedAt": "2026-11-30T18:47:56.577Z"
+    },
+    {
+      "id": "b1de2a2f9d0e",
+      "group": "wilczki",
+      "activity": "TUS - zajęcia rozwijające kompetencje emocjonalno-społeczne",
+      "teacher": "J. Olszówka",
+      "date": "2026-12-09",
+      "start": "09:45",
+      "end": "10:45",
+      "location": null,
+      "subgroup": null,
+      "status": "scheduled",
+      "previous": null,
+      "verification": "verified",
+      "reviewReasons": [],
+      "warnings": [],
+      "sources": [
+        {
+          "type": "schedule",
+          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/bb68449b8e2e7133fd8e770bf0e04b1d-1.jpg",
+          "cellText": "Środa 9.45-10.45 02.12; 9.12; 16.12;",
+          "firstSeen": "2026-11-30T18:47:56.577Z"
+        }
+      ],
+      "updatedAt": "2026-11-30T18:47:56.577Z"
+    },
+    {
+      "id": "92d92c4387ce",
+      "group": "wilczki",
+      "activity": "Zajęcia sprawnościowo – zdrowotne",
+      "teacher": "K. Zborowska",
+      "date": "2026-12-11",
+      "start": "12:45",
+      "end": "13:45",
+      "location": null,
+      "subgroup": null,
+      "status": "scheduled",
+      "previous": null,
+      "verification": "needs_review",
+      "reviewReasons": [
+        "Data spoza miesiąca harmonogramu",
+        "Miesiąc ustalony z daty wgrania pliku, nie z nagłówka"
+      ],
+      "warnings": [],
+      "sources": [
+        {
+          "type": "schedule",
+          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/b85a0c4c7825af4532f4e989c0d1a6ec-2.jpg",
+          "cellText": "Piątek 12.45 – 13.45 4.12; 11.12; 18.12;",
+          "firstSeen": "2026-11-30T18:47:56.577Z"
+        }
+      ],
+      "updatedAt": "2026-11-30T18:47:56.577Z"
+    },
+    {
+      "id": "636b5377722f",
+      "group": "wilczki",
+      "activity": "Zajęcia Mali Artyści - rozwijanie kompetencji w zakresie świadomości . i ekspresji kulturalnej",
+      "teacher": "B. Kasza",
+      "date": "2026-12-14",
+      "start": "14:15",
+      "end": "15:15",
+      "location": "Miki",
+      "subgroup": null,
+      "status": "scheduled",
+      "previous": null,
+      "verification": "verified",
+      "reviewReasons": [],
+      "warnings": [],
+      "sources": [
+        {
+          "type": "schedule",
+          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/bb68449b8e2e7133fd8e770bf0e04b1d-0.jpg",
+          "cellText": "Poniedziałek 14.15– 15.15 14.12; Gr. Miki",
+          "firstSeen": "2026-11-30T18:47:56.577Z"
+        }
+      ],
+      "updatedAt": "2026-11-30T18:47:56.577Z"
+    },
+    {
+      "id": "47200d5c057e",
+      "group": "wilczki",
+      "activity": "Zajęcia korekcyjno-kompensacyjne",
+      "teacher": "J. Olszówka",
+      "date": "2026-12-15",
+      "start": "09:45",
+      "end": "10:45",
+      "location": null,
+      "subgroup": null,
+      "status": "scheduled",
+      "previous": null,
+      "verification": "verified",
+      "reviewReasons": [],
+      "warnings": [],
+      "sources": [
+        {
+          "type": "schedule",
+          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/bb68449b8e2e7133fd8e770bf0e04b1d-1.jpg",
+          "cellText": "Wtorek 9.45-10.45 01.12; 8.12; 15.12;",
+          "firstSeen": "2026-11-30T18:47:56.577Z"
+        }
+      ],
+      "updatedAt": "2026-11-30T18:47:56.577Z"
+    },
+    {
+      "id": "cc68b2ea5fbb",
+      "group": "wilczki",
+      "activity": "Zajęcia rozwijające kompetencje kluczowe z wykorzystaniem robotyki i programowania",
+      "teacher": "J. Bieniek",
+      "date": "2026-12-16",
+      "start": "07:30",
+      "end": "08:30",
+      "location": null,
+      "subgroup": null,
+      "status": "scheduled",
+      "previous": null,
+      "verification": "verified",
+      "reviewReasons": [],
+      "warnings": [],
+      "sources": [
+        {
+          "type": "schedule",
+          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/bb68449b8e2e7133fd8e770bf0e04b1d-0.jpg",
+          "cellText": "Środa 7.30 – 8.30 02.12; 09.12; 16.12;",
+          "firstSeen": "2026-11-30T18:47:56.577Z"
+        }
+      ],
+      "updatedAt": "2026-11-30T18:47:56.577Z"
+    },
+    {
+      "id": "aaf62767844a",
+      "group": "wilczki",
+      "activity": "TUS - zajęcia rozwijające kompetencje emocjonalno-społeczne",
+      "teacher": "J. Olszówka",
+      "date": "2026-12-16",
+      "start": "09:45",
+      "end": "10:45",
+      "location": null,
+      "subgroup": null,
+      "status": "scheduled",
+      "previous": null,
+      "verification": "verified",
+      "reviewReasons": [],
+      "warnings": [],
+      "sources": [
+        {
+          "type": "schedule",
+          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/bb68449b8e2e7133fd8e770bf0e04b1d-1.jpg",
+          "cellText": "Środa 9.45-10.45 02.12; 9.12; 16.12;",
+          "firstSeen": "2026-11-30T18:47:56.577Z"
+        }
+      ],
+      "updatedAt": "2026-11-30T18:47:56.577Z"
+    },
+    {
+      "id": "df4a137b0dcb",
+      "group": "wilczki",
+      "activity": "Zajęcia ruchowe połączone z elementami sensoplastyki",
+      "teacher": "B. Smolnik",
+      "date": "2026-12-17",
+      "start": "07:00",
+      "end": "08:00",
+      "location": null,
+      "subgroup": null,
+      "status": "scheduled",
+      "previous": null,
+      "verification": "needs_review",
+      "reviewReasons": [
+        "Data spoza miesiąca harmonogramu",
+        "Miesiąc ustalony z daty wgrania pliku, nie z nagłówka"
+      ],
+      "warnings": [],
+      "sources": [
+        {
+          "type": "schedule",
+          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/b85a0c4c7825af4532f4e989c0d1a6ec-2.jpg",
+          "cellText": "Czwartek 7.00-8.00 17.12;",
+          "firstSeen": "2026-11-30T18:47:56.577Z"
+        }
+      ],
+      "updatedAt": "2026-11-30T18:47:56.577Z"
+    },
+    {
+      "id": "6f2147e21a50",
+      "group": "wilczki",
+      "activity": "Zajęcia Przedszkolak Mały projektant i technolog",
+      "teacher": "K. Wilczek",
+      "date": "2026-12-17",
+      "start": "14:30",
+      "end": "15:30",
+      "location": "Miki",
+      "subgroup": null,
+      "status": "scheduled",
+      "previous": null,
+      "verification": "needs_review",
+      "reviewReasons": [
+        "Fragment tabeli był nieczytelny lub niejednoznaczny",
+        "Dzień tygodnia w tabeli nie pasuje do daty"
+      ],
+      "warnings": [],
+      "sources": [
+        {
+          "type": "schedule",
+          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/bb68449b8e2e7133fd8e770bf0e04b1d-0.jpg",
+          "cellText": "Wtorek 14:30-15:30 17.12; Gr. Miki",
+          "firstSeen": "2026-11-30T18:47:56.577Z"
+        }
+      ],
+      "updatedAt": "2026-11-30T18:47:56.577Z"
+    },
+    {
+      "id": "4da76231db61",
+      "group": "wilczki",
+      "activity": "Zajęcia sprawnościowo – zdrowotne",
+      "teacher": "K. Zborowska",
+      "date": "2026-12-18",
+      "start": "12:45",
+      "end": "13:45",
+      "location": null,
+      "subgroup": null,
+      "status": "scheduled",
+      "previous": null,
+      "verification": "needs_review",
+      "reviewReasons": [
+        "Data spoza miesiąca harmonogramu",
+        "Miesiąc ustalony z daty wgrania pliku, nie z nagłówka"
+      ],
+      "warnings": [],
+      "sources": [
+        {
+          "type": "schedule",
+          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/b85a0c4c7825af4532f4e989c0d1a6ec-2.jpg",
+          "cellText": "Piątek 12.45 – 13.45 4.12; 11.12; 18.12;",
+          "firstSeen": "2026-11-30T18:47:56.577Z"
+        }
+      ],
+      "updatedAt": "2026-11-30T18:47:56.577Z"
+    },
+    {
+      "id": "4bc37d298831",
+      "group": "wilczki",
+      "activity": "Zajęcia z preorientacji zawodowej",
+      "teacher": "M. Marchewka",
+      "date": "2026-12-21",
+      "start": "12:45",
+      "end": "13:45",
+      "location": null,
+      "subgroup": null,
+      "status": "scheduled",
+      "previous": null,
+      "verification": "verified",
+      "reviewReasons": [],
+      "warnings": [],
+      "sources": [
+        {
+          "type": "schedule",
+          "url": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/bb68449b8e2e7133fd8e770bf0e04b1d-1.jpg",
+          "cellText": "Poniedziałek 12.45-13.45 21.12;",
+          "firstSeen": "2026-11-30T18:47:56.577Z"
+        }
+      ],
+      "updatedAt": "2026-11-30T18:47:56.577Z"
     }
   ],
   "notices": [
@@ -724,7 +1163,7 @@
       ],
       "reason": "Przedszkole zaktualizowało tabelę terminów",
       "firstSeen": "2026-11-03T05:04:33.857Z",
-      "removedAt": null
+      "removedAt": "2026-11-30T18:51:19.091Z"
     },
     {
       "id": "f62f3d5385ea",
@@ -743,7 +1182,7 @@
       ],
       "reason": "Zmiana wprowadzona w harmonogramie",
       "firstSeen": "2026-11-05T05:12:33.390Z",
-      "removedAt": null
+      "removedAt": "2026-11-30T18:51:19.091Z"
     },
     {
       "id": "ab961fedea10",
@@ -765,7 +1204,7 @@
       ],
       "reason": "Przedszkole zaktualizowało tabelę terminów; Przedszkole zaktualizowało tabelę terminów",
       "firstSeen": "2026-11-05T05:12:38.991Z",
-      "removedAt": null
+      "removedAt": "2026-11-30T18:51:19.091Z"
     },
     {
       "id": "4fba38b61b7c",
@@ -783,7 +1222,7 @@
       ],
       "reason": "Przedszkole zaktualizowało tabelę terminów",
       "firstSeen": "2026-11-05T16:31:13.643Z",
-      "removedAt": null
+      "removedAt": "2026-11-30T18:51:19.091Z"
     },
     {
       "id": "c221de7eb543",
@@ -800,7 +1239,7 @@
       ],
       "reason": "Nierozpoznany rodzaj zmiany",
       "firstSeen": "2026-11-17T10:59:47.513Z",
-      "removedAt": null
+      "removedAt": "2026-11-30T18:51:19.091Z"
     },
     {
       "id": "f048d6a90830",
@@ -818,7 +1257,7 @@
       ],
       "reason": "Zmiana wprowadzona w harmonogramie",
       "firstSeen": "2026-11-17T10:59:49.858Z",
-      "removedAt": null
+      "removedAt": "2026-11-30T18:51:19.091Z"
     },
     {
       "id": "01252e782460",
@@ -837,7 +1276,7 @@
       ],
       "reason": "Zmiana wprowadzona w harmonogramie",
       "firstSeen": "2026-11-17T10:59:51.904Z",
-      "removedAt": null
+      "removedAt": "2026-11-30T18:51:19.091Z"
     },
     {
       "id": "495b651b306f",
@@ -856,7 +1295,7 @@
       ],
       "reason": "Zmiana wprowadzona w harmonogramie",
       "firstSeen": "2026-11-17T10:59:53.856Z",
-      "removedAt": null
+      "removedAt": "2026-11-30T18:51:19.091Z"
     },
     {
       "id": "96b6a86dd8f7",
@@ -873,7 +1312,7 @@
       ],
       "reason": "Nierozpoznany rodzaj zmiany",
       "firstSeen": "2026-11-17T10:59:57.539Z",
-      "removedAt": null
+      "removedAt": "2026-11-30T18:51:19.091Z"
     }
   ],
   "events": [

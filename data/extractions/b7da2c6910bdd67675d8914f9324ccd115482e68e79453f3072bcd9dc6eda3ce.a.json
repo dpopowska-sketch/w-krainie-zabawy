@@ -1,0 +1,482 @@
+{
+  "documentUrl": "https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/bb68449b8e2e7133fd8e770bf0e04b1d-0.jpg",
+  "documentSha256": "b7da2c6910bdd67675d8914f9324ccd115482e68e79453f3072bcd9dc6eda3ce",
+  "run": "a",
+  "model": "claude-opus-5-5",
+  "promptVersion": "2026-10-28.1",
+  "createdAt": "2026-11-30T18:48:54.605Z",
+  "stopReason": "end_turn",
+  "usage": {
+    "input_tokens": 7770,
+    "output_tokens": 7188
+  },
+  "output": {
+    "is_schedule": true,
+    "title": "Harmonogram zajęć unijnych – GRUDZIEŃ 2026 / W krainie zabawy – zajęcia dodatkowe dla przedszkolaków w Zespole Szkolno – Przedszkolnym w Żernicy”",
+    "month_label": "GRUDZIEŃ 2026",
+    "group_columns": [
+      "KOTKI",
+      "SŁONECZKA",
+      "WIEWIÓRKI",
+      "SÓWKI",
+      "ŻABKI",
+      "MOTYLKI",
+      "WILCZKI"
+    ],
+    "entries": [
+      {
+        "activity_name": "Zajęcia rozwijające kompetencje kluczowe z wykorzystaniem robotyki i programowania",
+        "teacher": "W. Dullick",
+        "group_column": "KOTKI",
+        "weekday": "Piątek",
+        "start": "10:30",
+        "end": "11:30",
+        "dates": [
+          "18.12"
+        ],
+        "location": null,
+        "subgroup": null,
+        "cell_text": "Piątek 10:30-11:30 18.12;",
+        "uncertain": false,
+        "note": null
+      },
+      {
+        "activity_name": "Zajęcia rozwijające kompetencje kluczowe z wykorzystaniem robotyki i programowania",
+        "teacher": "W. Dullick",
+        "group_column": "SŁONECZKA",
+        "weekday": "Czwartek",
+        "start": "10:30",
+        "end": "11:30",
+        "dates": [
+          "17.12"
+        ],
+        "location": null,
+        "subgroup": null,
+        "cell_text": "Czwartek 10:30-11:30 17.12;",
+        "uncertain": false,
+        "note": null
+      },
+      {
+        "activity_name": "Zajęcia rozwijające kompetencje kluczowe z wykorzystaniem robotyki i programowania",
+        "teacher": "W. Dullick",
+        "group_column": "WIEWIÓRKI",
+        "weekday": "Czwartek",
+        "start": "10:30",
+        "end": "11:30",
+        "dates": [
+          "03.12",
+          "10.12"
+        ],
+        "location": null,
+        "subgroup": null,
+        "cell_text": "Czwartek 10:30-11:30 3.12; 10.12;",
+        "uncertain": false,
+        "note": null
+      },
+      {
+        "activity_name": "Zajęcia rozwijające kompetencje kluczowe z wykorzystaniem robotyki i programowania",
+        "teacher": "W. Dullick",
+        "group_column": "SÓWKI",
+        "weekday": "Piątek",
+        "start": "10:30",
+        "end": "11:30",
+        "dates": [
+          "04.12"
+        ],
+        "location": null,
+        "subgroup": null,
+        "cell_text": "Piątek 10:30-11:30 04.12;",
+        "uncertain": false,
+        "note": null
+      },
+      {
+        "activity_name": "Zajęcia rozwijające kompetencje kluczowe z wykorzystaniem robotyki i programowania",
+        "teacher": "W. Dullick",
+        "group_column": "ŻABKI",
+        "weekday": "Piątek",
+        "start": "10:30",
+        "end": "11:30",
+        "dates": [
+          "11.12"
+        ],
+        "location": null,
+        "subgroup": null,
+        "cell_text": "Piątek 10:30-11:30 11.12;",
+        "uncertain": false,
+        "note": null
+      },
+      {
+        "activity_name": "Zajęcia rozwijające kompetencje kluczowe z wykorzystaniem robotyki i programowania",
+        "teacher": "J. Bieniek",
+        "group_column": "MOTYLKI",
+        "weekday": "Wtorek",
+        "start": "07:30",
+        "end": "08:30",
+        "dates": [
+          "01.12",
+          "08.12",
+          "15.12"
+        ],
+        "location": null,
+        "subgroup": null,
+        "cell_text": "Wtorek 7.30 – 8.30 01.12; 08.12; 15.12;",
+        "uncertain": false,
+        "note": null
+      },
+      {
+        "activity_name": "Zajęcia rozwijające kompetencje kluczowe z wykorzystaniem robotyki i programowania",
+        "teacher": "J. Bieniek",
+        "group_column": "MOTYLKI",
+        "weekday": "Czwartek",
+        "start": "07:30",
+        "end": "08:30",
+        "dates": [],
+        "location": null,
+        "subgroup": null,
+        "cell_text": "Czwartek 7.30 – 8.30",
+        "uncertain": true,
+        "note": "Blok czwartkowy bez listy dat."
+      },
+      {
+        "activity_name": "Zajęcia rozwijające kompetencje kluczowe z wykorzystaniem robotyki i programowania",
+        "teacher": "J. Bieniek",
+        "group_column": "WILCZKI",
+        "weekday": "Środa",
+        "start": "07:30",
+        "end": "08:30",
+        "dates": [
+          "02.12",
+          "09.12",
+          "16.12"
+        ],
+        "location": null,
+        "subgroup": null,
+        "cell_text": "Środa 7.30 – 8.30 02.12; 09.12; 16.12;",
+        "uncertain": false,
+        "note": null
+      },
+      {
+        "activity_name": "Zajęcia rozwijające kompetencje kluczowe z wykorzystaniem robotyki i programowania",
+        "teacher": "J. Bieniek",
+        "group_column": "WILCZKI",
+        "weekday": "Czwartek",
+        "start": "07:30",
+        "end": "08:30",
+        "dates": [],
+        "location": null,
+        "subgroup": null,
+        "cell_text": "Czwartek 7.30 – 8.30",
+        "uncertain": true,
+        "note": "Blok czwartkowy bez listy dat."
+      },
+      {
+        "activity_name": "Zajęcia Przedszkolak Mały projektant i technolog",
+        "teacher": "K. Wilczek",
+        "group_column": "SŁONECZKA",
+        "weekday": "Czwartek",
+        "start": "14:40",
+        "end": "15:40",
+        "dates": [
+          "03.12"
+        ],
+        "location": "Górnicza",
+        "subgroup": "I",
+        "cell_text": "Czwartek 14:40-15:40 3.12; Gr. Górnicza I",
+        "uncertain": false,
+        "note": null
+      },
+      {
+        "activity_name": "Zajęcia Przedszkolak Mały projektant i technolog",
+        "teacher": "K. Wilczek",
+        "group_column": "WIEWIÓRKI",
+        "weekday": "Czwartek",
+        "start": "14:40",
+        "end": "15:40",
+        "dates": [
+          "03.12"
+        ],
+        "location": "Górnicza",
+        "subgroup": "I",
+        "cell_text": "Czwartek 14:40-15:40 3.12; Gr. Górnicza I",
+        "uncertain": false,
+        "note": null
+      },
+      {
+        "activity_name": "Zajęcia Przedszkolak Mały projektant i technolog",
+        "teacher": "K. Wilczek",
+        "group_column": "SÓWKI",
+        "weekday": "Wtorek",
+        "start": "14:40",
+        "end": "15:40",
+        "dates": [],
+        "location": "Górnicza",
+        "subgroup": "II",
+        "cell_text": "Wtorek 14:40-15:40 Gr. Górnicza II",
+        "uncertain": true,
+        "note": "Brak dat w komórce."
+      },
+      {
+        "activity_name": "Zajęcia Przedszkolak Mały projektant i technolog",
+        "teacher": "K. Wilczek",
+        "group_column": "ŻABKI",
+        "weekday": "Wtorek",
+        "start": "14:40",
+        "end": "15:40",
+        "dates": [],
+        "location": "Górnicza",
+        "subgroup": "II",
+        "cell_text": "Wtorek 14:40-15:40 Gr. Górnicza II",
+        "uncertain": true,
+        "note": "Brak dat w komórce."
+      },
+      {
+        "activity_name": "Zajęcia Przedszkolak Mały projektant i technolog",
+        "teacher": "K. Wilczek",
+        "group_column": "MOTYLKI",
+        "weekday": "Czwartek",
+        "start": "14:30",
+        "end": "15:30",
+        "dates": [
+          "17.12"
+        ],
+        "location": "Miki",
+        "subgroup": null,
+        "cell_text": "Czwartek 14:30-15:30 17.12; Gr. Miki",
+        "uncertain": false,
+        "note": null
+      },
+      {
+        "activity_name": "Zajęcia Przedszkolak Mały projektant i technolog",
+        "teacher": "K. Wilczek",
+        "group_column": "WILCZKI",
+        "weekday": "Wtorek",
+        "start": "14:30",
+        "end": "15:30",
+        "dates": [
+          "17.12"
+        ],
+        "location": "Miki",
+        "subgroup": null,
+        "cell_text": "Wtorek 14:30-15:30 17.12; Gr. Miki",
+        "uncertain": true,
+        "note": "Dzień tygodnia 'Wtorek' prawdopodobnie nie pasuje do daty 17.12 (w 2026 r. to czwartek); przepisano dosłownie."
+      },
+      {
+        "activity_name": "Zajęcia Mali Artyści - rozwijanie kompetencji w zakresie świadomości . i ekspresji kulturalnej",
+        "teacher": "B. Kasza",
+        "group_column": "SŁONECZKA",
+        "weekday": "Poniedziałek",
+        "start": "14:15",
+        "end": "15:15",
+        "dates": [],
+        "location": "Górnicza",
+        "subgroup": null,
+        "cell_text": "Poniedziałek 14.15 – 15.15 Gr. Górnicza",
+        "uncertain": true,
+        "note": "Brak dat w komórce."
+      },
+      {
+        "activity_name": "Zajęcia Mali Artyści - rozwijanie kompetencji w zakresie świadomości . i ekspresji kulturalnej",
+        "teacher": "B. Kasza",
+        "group_column": "WIEWIÓRKI",
+        "weekday": "Poniedziałek",
+        "start": "14:15",
+        "end": "15:15",
+        "dates": [],
+        "location": "Górnicza",
+        "subgroup": null,
+        "cell_text": "Poniedziałek 14.15 – 15.15 Gr. Górnicza",
+        "uncertain": true,
+        "note": "Brak dat w komórce."
+      },
+      {
+        "activity_name": "Zajęcia Mali Artyści - rozwijanie kompetencji w zakresie świadomości . i ekspresji kulturalnej",
+        "teacher": "B. Kasza",
+        "group_column": "SÓWKI",
+        "weekday": "Poniedziałek",
+        "start": "14:15",
+        "end": "15:15",
+        "dates": [],
+        "location": "Górnicza",
+        "subgroup": null,
+        "cell_text": "Poniedziałek 14.15 – 15.15 Gr. Górnicza",
+        "uncertain": true,
+        "note": "Brak dat w komórce."
+      },
+      {
+        "activity_name": "Zajęcia Mali Artyści - rozwijanie kompetencji w zakresie świadomości . i ekspresji kulturalnej",
+        "teacher": "B. Kasza",
+        "group_column": "ŻABKI",
+        "weekday": "Poniedziałek",
+        "start": "14:15",
+        "end": "15:15",
+        "dates": [],
+        "location": "Górnicza",
+        "subgroup": null,
+        "cell_text": "Poniedziałek 14.15 – 15.15 Gr. Górnicza",
+        "uncertain": true,
+        "note": "Brak dat w komórce."
+      },
+      {
+        "activity_name": "Zajęcia Mali Artyści - rozwijanie kompetencji w zakresie świadomości . i ekspresji kulturalnej",
+        "teacher": "B. Kasza",
+        "group_column": "MOTYLKI",
+        "weekday": "Poniedziałek",
+        "start": "14:15",
+        "end": "15:15",
+        "dates": [
+          "14.12"
+        ],
+        "location": "Miki",
+        "subgroup": null,
+        "cell_text": "Poniedziałek 14.15 – 15.15 14.12; Gr. Miki",
+        "uncertain": false,
+        "note": null
+      },
+      {
+        "activity_name": "Zajęcia Mali Artyści - rozwijanie kompetencji w zakresie świadomości . i ekspresji kulturalnej",
+        "teacher": "B. Kasza",
+        "group_column": "WILCZKI",
+        "weekday": "Poniedziałek",
+        "start": "14:15",
+        "end": "15:15",
+        "dates": [
+          "14.12"
+        ],
+        "location": "Miki",
+        "subgroup": null,
+        "cell_text": "Poniedziałek 14.15– 15.15 14.12; Gr. Miki",
+        "uncertain": false,
+        "note": null
+      },
+      {
+        "activity_name": "Słowiki - zajęcia oparte na nauce śpiewu oraz kształtowaniu poczucia rytmu",
+        "teacher": "J. Skoczowska",
+        "group_column": "SÓWKI",
+        "weekday": "Czwartek",
+        "start": "00:00",
+        "end": "00:00",
+        "dates": [],
+        "location": "Górnicza",
+        "subgroup": null,
+        "cell_text": "Czwartek 00.00 – 00.00 Gr. Górnicza",
+        "uncertain": true,
+        "note": "Godziny 00.00 – 00.00 wyglądają na symbol zastępczy; brak dat."
+      },
+      {
+        "activity_name": "Słowiki - zajęcia oparte na nauce śpiewu oraz kształtowaniu poczucia rytmu",
+        "teacher": "J. Skoczowska",
+        "group_column": "ŻABKI",
+        "weekday": "Czwartek",
+        "start": "00:00",
+        "end": "00:00",
+        "dates": [],
+        "location": "Górnicza",
+        "subgroup": null,
+        "cell_text": "Czwartek 00.00 – 00.00 Gr. Górnicza",
+        "uncertain": true,
+        "note": "Godziny 00.00 – 00.00 wyglądają na symbol zastępczy; brak dat."
+      },
+      {
+        "activity_name": "Słowiki - zajęcia oparte na nauce śpiewu oraz kształtowaniu poczucia rytmu",
+        "teacher": "J. Skoczowska",
+        "group_column": "MOTYLKI",
+        "weekday": "Czwartek",
+        "start": "00:00",
+        "end": "00:00",
+        "dates": [],
+        "location": "Miki",
+        "subgroup": null,
+        "cell_text": "Czwartek 00.00 – 00.00 Gr. Miki",
+        "uncertain": true,
+        "note": "Godziny 00.00 – 00.00 wyglądają na symbol zastępczy; brak dat."
+      },
+      {
+        "activity_name": "Słowiki - zajęcia oparte na nauce śpiewu oraz kształtowaniu poczucia rytmu",
+        "teacher": "J. Skoczowska",
+        "group_column": "WILCZKI",
+        "weekday": "Czwartek",
+        "start": "00:00",
+        "end": "00:00",
+        "dates": [],
+        "location": "Miki",
+        "subgroup": null,
+        "cell_text": "Czwartek 00.00 – 00.00 Gr. Miki",
+        "uncertain": true,
+        "note": "Godziny 00.00 – 00.00 wyglądają na symbol zastępczy; brak dat."
+      },
+      {
+        "activity_name": "Wielozmysłowa stymulacja rozwoju dziecka",
+        "teacher": "N. Nieciecka - Dul",
+        "group_column": "SŁONECZKA",
+        "weekday": "Wtorek",
+        "start": "13:55",
+        "end": "14:55",
+        "dates": [
+          "01.12",
+          "15.12"
+        ],
+        "location": "Górnicza",
+        "subgroup": "I",
+        "cell_text": "Wtorek 13:55-14:55 01.12; 15.12; Gr. Górnicza I",
+        "uncertain": false,
+        "note": null
+      },
+      {
+        "activity_name": "Wielozmysłowa stymulacja rozwoju dziecka",
+        "teacher": "N. Nieciecka - Dul",
+        "group_column": "WIEWIÓRKI",
+        "weekday": "Wtorek",
+        "start": "13:55",
+        "end": "14:55",
+        "dates": [
+          "01.12",
+          "15.12"
+        ],
+        "location": "Górnicza",
+        "subgroup": "I",
+        "cell_text": "Wtorek 13:55-14:55 01.12; 15.12; Gr. Górnicza I",
+        "uncertain": false,
+        "note": null
+      },
+      {
+        "activity_name": "Wielozmysłowa stymulacja rozwoju dziecka",
+        "teacher": "N. Nieciecka - Dul",
+        "group_column": "SÓWKI",
+        "weekday": "Wtorek",
+        "start": "13:55",
+        "end": "14:55",
+        "dates": [
+          "08.12"
+        ],
+        "location": "Górnicza",
+        "subgroup": "II",
+        "cell_text": "Wtorek 13:55-14:55 08.12; Gr. Górnicza II",
+        "uncertain": false,
+        "note": null
+      },
+      {
+        "activity_name": "Wielozmysłowa stymulacja rozwoju dziecka",
+        "teacher": "N. Nieciecka - Dul",
+        "group_column": "ŻABKI",
+        "weekday": "Czwartek",
+        "start": "07:30",
+        "end": "08:30",
+        "dates": [
+          "17.12"
+        ],
+        "location": "Górnicza",
+        "subgroup": "III",
+        "cell_text": "Czwartek 7.30 – 8.30 17.12; Gr. Górnicza III",
+        "uncertain": false,
+        "note": null
+      }
+    ],
+    "issues": [
+      "W nagłówku kolumny SŁONECZKA podano 'GÓRNIACZA' (prawdopodobnie literówka od 'GÓRNICZA').",
+      "Kilka komórek nie zawiera dat (m.in. Mali Artyści – grupy Górnicza, Słowiki, czwartkowe bloki p. J. Bieniek, wtorkowe bloki p. K. Wilczek dla SÓWKI/ŻABKI).",
+      "Wiersz 'Słowiki' ma godziny 00.00 – 00.00, co wygląda na niewypełniony szablon.",
+      "Stopka obrazu zawiera dopisek o prawach autorskich – nie jest częścią harmonogramu."
+    ]
+  }
+}

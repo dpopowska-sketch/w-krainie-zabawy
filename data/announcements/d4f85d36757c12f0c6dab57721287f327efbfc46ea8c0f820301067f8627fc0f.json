@@ -1,0 +1,15 @@
+{
+  "text": "–",
+  "textSha256": "d4f85d36757c12f0c6dab57721287f327efbfc46ea8c0f820301067f8627fc0f",
+  "model": "claude-opus-5-5",
+  "promptVersion": "2026-11-04.1",
+  "createdAt": "2026-11-30T18:51:21.795Z",
+  "usage": {
+    "input_tokens": 2355,
+    "output_tokens": 21
+  },
+  "output": {
+    "is_schedule_change": false,
+    "changes": []
+  }
+}

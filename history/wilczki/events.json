@@ -693,5 +693,256 @@
       "17.11.2026 r. – odwołano zajęcia KK, gr. Miki;",
       "17.11.2026 r. – odwołano zajęcia KK, gr. Miki;"
     ]
+  },
+  {
+    "id": "4f7f9f596387",
+    "month": "2026-11",
+    "activity": "Słowiki - zajęcia oparte na nauce śpiewu oraz kształtowaniu poczucia rytmu",
+    "at": "2026-11-03T05:02:55.903Z",
+    "kind": "added",
+    "date": "2026-11-06",
+    "start": "12:45",
+    "status": "scheduled"
+  },
+  {
+    "id": "c0b0d76c30c2",
+    "month": "2026-11",
+    "activity": "Słowiki - zajęcia oparte na nauce śpiewu oraz kształtowaniu poczucia rytmu",
+    "at": "2026-11-03T05:02:55.903Z",
+    "kind": "added",
+    "date": "2026-11-13",
+    "start": "12:45",
+    "status": "scheduled"
+  },
+  {
+    "id": "6f9434a9ab72",
+    "month": "2026-12",
+    "activity": "Zajęcia korekcyjno-kompensacyjne",
+    "at": "2026-11-30T18:47:56.577Z",
+    "kind": "added",
+    "date": "2026-12-01",
+    "start": "09:45",
+    "status": "scheduled"
+  },
+  {
+    "id": "a185e4db1039",
+    "month": "2026-12",
+    "activity": "Zajęcia rozwijające kompetencje kluczowe z wykorzystaniem robotyki i programowania",
+    "at": "2026-11-30T18:47:56.577Z",
+    "kind": "added",
+    "date": "2026-12-02",
+    "start": "07:30",
+    "status": "scheduled"
+  },
+  {
+    "id": "c0a0412e262e",
+    "month": "2026-12",
+    "activity": "TUS - zajęcia rozwijające kompetencje emocjonalno-społeczne",
+    "at": "2026-11-30T18:47:56.577Z",
+    "kind": "added",
+    "date": "2026-12-02",
+    "start": "09:45",
+    "status": "scheduled"
+  },
+  {
+    "id": "b4e27ac94ec4",
+    "month": "2026-12",
+    "activity": "Zajęcia sprawnościowo – zdrowotne",
+    "at": "2026-11-30T18:47:56.577Z",
+    "kind": "added",
+    "date": "2026-12-04",
+    "start": "12:45",
+    "status": "scheduled"
+  },
+  {
+    "id": "9c9f263459ab",
+    "month": "2026-12",
+    "activity": "Zajęcia korekcyjno-kompensacyjne",
+    "at": "2026-11-30T18:47:56.577Z",
+    "kind": "added",
+    "date": "2026-12-08",
+    "start": "09:45",
+    "status": "scheduled"
+  },
+  {
+    "id": "e4e7711b4774",
+    "month": "2026-12",
+    "activity": "Zajęcia rozwijające kompetencje kluczowe z wykorzystaniem robotyki i programowania",
+    "at": "2026-11-30T18:47:56.577Z",
+    "kind": "added",
+    "date": "2026-12-09",
+    "start": "07:30",
+    "status": "scheduled"
+  },
+  {
+    "id": "b1de2a2f9d0e",
+    "month": "2026-12",
+    "activity": "TUS - zajęcia rozwijające kompetencje emocjonalno-społeczne",
+    "at": "2026-11-30T18:47:56.577Z",
+    "kind": "added",
+    "date": "2026-12-09",
+    "start": "09:45",
+    "status": "scheduled"
+  },
+  {
+    "id": "92d92c4387ce",
+    "month": "2026-12",
+    "activity": "Zajęcia sprawnościowo – zdrowotne",
+    "at": "2026-11-30T18:47:56.577Z",
+    "kind": "added",
+    "date": "2026-12-11",
+    "start": "12:45",
+    "status": "scheduled"
+  },
+  {
+    "id": "636b5377722f",
+    "month": "2026-12",
+    "activity": "Zajęcia Mali Artyści - rozwijanie kompetencji w zakresie świadomości . i ekspresji kulturalnej",
+    "at": "2026-11-30T18:47:56.577Z",
+    "kind": "added",
+    "date": "2026-12-14",
+    "start": "14:15",
+    "status": "scheduled"
+  },
+  {
+    "id": "47200d5c057e",
+    "month": "2026-12",
+    "activity": "Zajęcia korekcyjno-kompensacyjne",
+    "at": "2026-11-30T18:47:56.577Z",
+    "kind": "added",
+    "date": "2026-12-15",
+    "start": "09:45",
+    "status": "scheduled"
+  },
+  {
+    "id": "cc68b2ea5fbb",
+    "month": "2026-12",
+    "activity": "Zajęcia rozwijające kompetencje kluczowe z wykorzystaniem robotyki i programowania",
+    "at": "2026-11-30T18:47:56.577Z",
+    "kind": "added",
+    "date": "2026-12-16",
+    "start": "07:30",
+    "status": "scheduled"
+  },
+  {
+    "id": "aaf62767844a",
+    "month": "2026-12",
+    "activity": "TUS - zajęcia rozwijające kompetencje emocjonalno-społeczne",
+    "at": "2026-11-30T18:47:56.577Z",
+    "kind": "added",
+    "date": "2026-12-16",
+    "start": "09:45",
+    "status": "scheduled"
+  },
+  {
+    "id": "df4a137b0dcb",
+    "month": "2026-12",
+    "activity": "Zajęcia ruchowe połączone z elementami sensoplastyki",
+    "at": "2026-11-30T18:47:56.577Z",
+    "kind": "added",
+    "date": "2026-12-17",
+    "start": "07:00",
+    "status": "scheduled"
+  },
+  {
+    "id": "6f2147e21a50",
+    "month": "2026-12",
+    "activity": "Zajęcia Przedszkolak Mały projektant i technolog",
+    "at": "2026-11-30T18:47:56.577Z",
+    "kind": "added",
+    "date": "2026-12-17",
+    "start": "14:30",
+    "status": "scheduled"
+  },
+  {
+    "id": "4da76231db61",
+    "month": "2026-12",
+    "activity": "Zajęcia sprawnościowo – zdrowotne",
+    "at": "2026-11-30T18:47:56.577Z",
+    "kind": "added",
+    "date": "2026-12-18",
+    "start": "12:45",
+    "status": "scheduled"
+  },
+  {
+    "id": "4bc37d298831",
+    "month": "2026-12",
+    "activity": "Zajęcia z preorientacji zawodowej",
+    "at": "2026-11-30T18:47:56.577Z",
+    "kind": "added",
+    "date": "2026-12-21",
+    "start": "12:45",
+    "status": "scheduled"
+  },
+  {
+    "id": "d369f17d5fe8",
+    "month": "2026-11",
+    "activity": "Słowiki - zajęcia oparte na nauce śpiewu oraz kształtowaniu poczucia rytmu",
+    "date": "2026-11-05",
+    "start": "12:45",
+    "at": "2026-11-30T18:51:21.850Z",
+    "kind": "changed",
+    "changes": {
+      "status": [
+        "odwołane",
+        "zaplanowane"
+      ]
+    },
+    "status": "scheduled",
+    "announcements": []
+  },
+  {
+    "id": "e2c115f98871",
+    "month": "2026-11",
+    "activity": "Zajęcia Przedszkolak Mały projektant i technolog",
+    "date": "2026-11-05",
+    "start": "14:30",
+    "at": "2026-11-30T18:51:21.850Z",
+    "kind": "changed",
+    "changes": {
+      "weryfikacja": [
+        "zweryfikowane",
+        "do weryfikacji"
+      ]
+    },
+    "status": "scheduled",
+    "announcements": [
+      "dodano zajęcia 05.11.2026 r., 14.30 – 15.30 – Przedszkolak Mały projektant i technolog – grupa Miki",
+      "dodano zajęcia 05.11.2026 r., 14.30 – 15.30 – Przedszkolak Mały projektant i technolog – grupa Miki;"
+    ]
+  },
+  {
+    "id": "a24e26525c2d",
+    "month": "2026-11",
+    "activity": "Słowiki - zajęcia oparte na nauce śpiewu oraz kształtowaniu poczucia rytmu",
+    "date": "2026-11-06",
+    "start": "07:30",
+    "at": "2026-11-30T18:51:21.850Z",
+    "kind": "changed",
+    "changes": {
+      "status": [
+        "przeniesione",
+        "zaplanowane"
+      ]
+    },
+    "status": "scheduled",
+    "announcements": []
+  },
+  {
+    "id": "8af1cbc00a27",
+    "month": "2026-11",
+    "activity": "Słowiki - zajęcia oparte na nauce śpiewu oraz kształtowaniu poczucia rytmu",
+    "date": "2026-11-13",
+    "start": "07:30",
+    "at": "2026-11-30T18:51:21.850Z",
+    "kind": "changed",
+    "changes": {
+      "status": [
+        "przeniesione",
+        "zaplanowane"
+      ]
+    },
+    "status": "scheduled",
+    "announcements": []
   }
 ]
