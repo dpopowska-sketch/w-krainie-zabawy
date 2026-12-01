@@ -275,7 +275,7 @@
     "date": "2026-11-05",
     "start": "12:45",
     "end": "13:45",
-    "status": "scheduled",
+    "status": "cancelled",
     "verification": "verified",
     "month": "2026-11"
   },
@@ -286,7 +286,7 @@
     "start": "14:30",
     "end": "15:30",
     "status": "scheduled",
-    "verification": "needs_review",
+    "verification": "verified",
     "month": "2026-11"
   },
   "a24e26525c2d": {
@@ -295,23 +295,13 @@
     "date": "2026-11-06",
     "start": "07:30",
     "end": "08:30",
-    "status": "scheduled",
+    "status": "rescheduled",
     "verification": "verified",
     "month": "2026-11"
   },
   "75ad7dba491c": {
     "activity": "Zajęcia sprawnościowo – zdrowotne",
     "teacher": "K. Zborowska",
-    "date": "2026-11-06",
-    "start": "12:45",
-    "end": "13:45",
-    "status": "scheduled",
-    "verification": "verified",
-    "month": "2026-11"
-  },
-  "4f7f9f596387": {
-    "activity": "Słowiki - zajęcia oparte na nauce śpiewu oraz kształtowaniu poczucia rytmu",
-    "teacher": "J. Skoczowska",
     "date": "2026-11-06",
     "start": "12:45",
     "end": "13:45",
@@ -345,7 +335,7 @@
     "date": "2026-11-13",
     "start": "07:30",
     "end": "08:30",
-    "status": "scheduled",
+    "status": "rescheduled",
     "verification": "verified",
     "month": "2026-11"
   },
@@ -362,16 +352,6 @@
   "7ce944a68008": {
     "activity": "Zajęcia sprawnościowo – zdrowotne",
     "teacher": "K. Zborowska",
-    "date": "2026-11-13",
-    "start": "12:45",
-    "end": "13:45",
-    "status": "scheduled",
-    "verification": "verified",
-    "month": "2026-11"
-  },
-  "c0b0d76c30c2": {
-    "activity": "Słowiki - zajęcia oparte na nauce śpiewu oraz kształtowaniu poczucia rytmu",
-    "teacher": "J. Skoczowska",
     "date": "2026-11-13",
     "start": "12:45",
     "end": "13:45",

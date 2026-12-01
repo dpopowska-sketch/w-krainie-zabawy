@@ -944,5 +944,94 @@
     },
     "status": "scheduled",
     "announcements": []
+  },
+  {
+    "id": "d369f17d5fe8",
+    "month": "2026-11",
+    "activity": "Słowiki - zajęcia oparte na nauce śpiewu oraz kształtowaniu poczucia rytmu",
+    "date": "2026-11-05",
+    "start": "12:45",
+    "at": "2026-12-01T07:18:53.828Z",
+    "kind": "changed",
+    "changes": {
+      "status": [
+        "zaplanowane",
+        "odwołane"
+      ]
+    },
+    "status": "cancelled",
+    "announcements": []
+  },
+  {
+    "id": "e2c115f98871",
+    "month": "2026-11",
+    "activity": "Zajęcia Przedszkolak Mały projektant i technolog",
+    "date": "2026-11-05",
+    "start": "14:30",
+    "at": "2026-12-01T07:18:53.828Z",
+    "kind": "changed",
+    "changes": {
+      "weryfikacja": [
+        "do weryfikacji",
+        "zweryfikowane"
+      ]
+    },
+    "status": "scheduled",
+    "announcements": [
+      "dodano zajęcia 05.11.2026 r., 14.30 – 15.30 – Przedszkolak Mały projektant i technolog – grupa Miki",
+      "dodano zajęcia 05.11.2026 r., 14.30 – 15.30 – Przedszkolak Mały projektant i technolog – grupa Miki;"
+    ]
+  },
+  {
+    "id": "a24e26525c2d",
+    "month": "2026-11",
+    "activity": "Słowiki - zajęcia oparte na nauce śpiewu oraz kształtowaniu poczucia rytmu",
+    "date": "2026-11-06",
+    "start": "07:30",
+    "at": "2026-12-01T07:18:53.828Z",
+    "kind": "changed",
+    "changes": {
+      "status": [
+        "zaplanowane",
+        "przeniesione"
+      ]
+    },
+    "status": "rescheduled",
+    "announcements": []
+  },
+  {
+    "id": "4f7f9f596387",
+    "at": "2026-12-01T07:18:53.828Z",
+    "kind": "removed",
+    "month": "2026-11",
+    "activity": "Słowiki - zajęcia oparte na nauce śpiewu oraz kształtowaniu poczucia rytmu",
+    "date": "2026-11-06",
+    "start": "12:45"
+  },
+  {
+    "id": "8af1cbc00a27",
+    "month": "2026-11",
+    "activity": "Słowiki - zajęcia oparte na nauce śpiewu oraz kształtowaniu poczucia rytmu",
+    "date": "2026-11-13",
+    "start": "07:30",
+    "at": "2026-12-01T07:18:53.828Z",
+    "kind": "changed",
+    "changes": {
+      "status": [
+        "zaplanowane",
+        "przeniesione"
+      ]
+    },
+    "status": "rescheduled",
+    "announcements": []
+  },
+  {
+    "id": "c0b0d76c30c2",
+    "at": "2026-12-01T07:18:53.828Z",
+    "kind": "removed",
+    "month": "2026-11",
+    "activity": "Słowiki - zajęcia oparte na nauce śpiewu oraz kształtowaniu poczucia rytmu",
+    "date": "2026-11-13",
+    "start": "12:45"
   }
 ]

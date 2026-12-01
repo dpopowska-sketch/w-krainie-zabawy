@@ -2,7 +2,10 @@
 //
 // history/<grupa>/state.json   – ostatni zapamiętany stan wszystkich terminów grupy,
 // history/<grupa>/events.json  – dziennik zmian (dopisywany, nic nie jest usuwane),
-// history/<grupa>/RRRR-MM.md   – czytelne podsumowanie miesiąca: harmonogram + historia zmian.
+// history/<grupa>/RRRR-MM.md   – czytelne podsumowanie miesiąca: harmonogram + historia zmian,
+// history/<grupa>/archiwum.md  – wszystkie minione miesiące w jednym pliku (tylko dla właścicielki).
+//
+// Miniony miesiąc jest zamknięty: późniejsze zmiany źródeł (np. zdjęcie tabeli ze strony) już go nie zmieniają.
 //
 // Przy każdej synchronizacji porównujemy aktualne terminy z zapamiętanym stanem.
 // Pliki zmieniają się tylko wtedy, gdy zmieniło się coś w danych.
@@ -113,13 +116,16 @@ function firstSightEvents(a: PublishedActivity, now: string): HistoryEvent[] {
 }
 
 /** Porównuje terminy grupy z zapamiętanym stanem i dopisuje zdarzenia. Zwraca nowe zdarzenia. */
-function updateGroup(group: string, activities: PublishedActivity[], now: string): HistoryEvent[] {
+function updateGroup(group: string, all: PublishedActivity[], now: string, month: string): HistoryEvent[] {
   const dir = path.join(HISTORY_DIR, group);
   const statePath = path.join(dir, "state.json");
   const eventsPath = path.join(dir, "events.json");
   const state = readJsonIfExists<Record<string, Snapshot & { month: string }>>(statePath) ?? {};
   const events = readJsonIfExists<HistoryEvent[]>(eventsPath) ?? [];
   const fresh: HistoryEvent[] = [];
+  // Zamknięte są miesiące, które mają już zapis – przy pierwszym uruchomieniu zapisujemy wszystkie.
+  const closed = new Set(Object.values(state).map((s) => s.month).filter((m) => m < month));
+  const activities = all.filter((a) => !closed.has(state[a.id]?.month ?? originalMonth(a)));
 
   const current = new Map(activities.map((a) => [a.id, a]));
   for (const a of activities) {
@@ -139,17 +145,20 @@ function updateGroup(group: string, activities: PublishedActivity[], now: string
     }
   }
   for (const [id, before] of Object.entries(state)) {
-    if (!current.has(id)) {
+    if (!current.has(id) && !closed.has(before.month)) {
       fresh.push({ id, at: now, kind: "removed", month: before.month, activity: before.activity, date: before.date, start: before.start });
     }
   }
 
   if (fresh.length === 0 && fs.existsSync(eventsPath)) return [];
   events.push(...fresh.sort((x, y) => x.at.localeCompare(y.at) || x.date.localeCompare(y.date)));
-  const nextState = Object.fromEntries(activities.map((a) => [a.id, { ...snapshot(a), month: originalMonth(a) }]));
+  const nextState = Object.fromEntries([
+    ...Object.entries(state).filter(([, s]) => closed.has(s.month)),
+    ...activities.map((a) => [a.id, { ...snapshot(a), month: originalMonth(a) }] as const),
+  ]);
   writeJson(statePath, nextState);
   writeJson(eventsPath, events);
-  writeMonthFiles(group, activities, events);
+  writeMonthFiles(group, activities, events.filter((e) => !closed.has(e.month)));
   return fresh;
 }
 
@@ -242,12 +251,32 @@ function writeMonthFiles(group: string, activities: PublishedActivity[], events:
   }
 }
 
+/** Minione miesiące w jednym pliku, najnowszy na górze – złożone z zamkniętych plików miesięcy. */
+function writeArchive(group: string, month: string) {
+  const dir = path.join(HISTORY_DIR, group);
+  if (!fs.existsSync(dir)) return;
+  const past = fs.readdirSync(dir).filter((f) => /^\d{4}-\d{2}\.md$/.test(f) && f.slice(0, 7) < month).sort().reverse();
+  if (past.length === 0) return;
+  const name = loadGroups().groups.find((g) => g.id === group)?.name ?? group;
+  const parts = past.map((f) =>
+    fs
+      .readFileSync(path.join(dir, f), "utf8")
+      .replace(/\r\n/g, "\n")
+      .replace("Plik generowany automatycznie przy każdej zmianie danych – nie edytuj go.\n\n", "")
+      .replace("(stan aktualny)", "(stan końcowy)")
+      .replace(/^#/gm, "##"),
+  );
+  const head = `# ${name} – archiwum harmonogramu\n\nMinione miesiące, najnowszy na górze. Plik generowany automatycznie, nie jest publikowany na stronie.\n\n`;
+  fs.writeFileSync(path.join(dir, "archiwum.md"), head + parts.join("\n"), "utf8");
+}
+
 /** Aktualizuje historię dla wszystkich grup z historyGroups. */
-export function updateHistory(activities: PublishedActivity[], now = new Date().toISOString()): number {
+export function updateHistory(activities: PublishedActivity[], month: string, now = new Date().toISOString()): number {
   const config = loadGroups();
   let count = 0;
   for (const group of config.historyGroups) {
-    count += updateGroup(group, activities.filter((a) => a.group === group), now).length;
+    count += updateGroup(group, activities.filter((a) => a.group === group), now, month).length;
+    writeArchive(group, month);
   }
   return count;
 }

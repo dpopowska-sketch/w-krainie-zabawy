@@ -88,18 +88,32 @@ function fromSchedule(o: ScheduledOccurrence, extraIssues: IssueCode[] = []): Pu
   };
 }
 
+/** Terminy z ostatniej wersji tabeli każdego miesiąca: tej na stronie, a gdy ją zdjęto – ostatnio zdjętej. */
+function finalOccurrences(occurrences: ScheduledOccurrence[], docs: SourceDocument[]): Set<ScheduledOccurrence> {
+  const removedAt = new Map(docs.map((d) => [d.sha256, d.removedAt]));
+  // Do kiedy plik był na stronie („~” = nadal jest).
+  const until = (o: ScheduledOccurrence) => removedAt.get(o.sourceSha256) ?? "~";
+  const last = new Map<string, string>();
+  for (const o of occurrences) {
+    const month = o.date.slice(0, 7);
+    if (until(o) > (last.get(month) ?? "")) last.set(month, until(o));
+  }
+  return new Set(occurrences.filter((o) => until(o) === last.get(o.date.slice(0, 7))));
+}
+
 /**
  * Podmieniona tabela: plik zniknął ze strony, a w tym samym miesiącu jest nowszy plik.
  * Terminy ze starej wersji, których nowa nie zawiera, nie mogą zostać po cichu – pokazujemy zmianę:
  * - ten sam dzień, inna godzina albo jeden termin zamiast jednego → przeniesione (z „Wcześniej: …”),
  * - w innym wypadku stary termin → odwołany, nowe → „Nowy termin”,
  * - nowa wersja w ogóle nie ma tych zajęć dla grupy → do weryfikacji (może nie podmieniono tej strony tabeli).
- * Pliki usunięte po zakończeniu miesiąca (bez nowszej wersji) zostają historią bez zmian.
+ * Gdy przedszkole zdejmie już całą tabelę miesiąca, porównujemy z jej ostatnią wersją – zmiany nie mogą się cofnąć.
  */
 export function applyTableReplacements(activities: Map<string, PublishedActivity>, occurrences: ScheduledOccurrence[], docs: SourceDocument[]) {
   const docOf = new Map(docs.map((d) => [d.sha256, d]));
   const seen = (o: ScheduledOccurrence) => docOf.get(o.sourceSha256)?.firstSeen ?? "";
-  const isCurrent = (o: ScheduledOccurrence) => !docOf.get(o.sourceSha256)?.removedAt;
+  const final = finalOccurrences(occurrences, docs);
+  const isCurrent = (o: ScheduledOccurrence) => final.has(o);
   const month = (o: ScheduledOccurrence) => o.date.slice(0, 7);
   const sameRow = (a: ScheduledOccurrence, b: ScheduledOccurrence) => a.group === b.group && sameActivity(a.activity, b.activity);
   const idOf = (o: ScheduledOccurrence) => activityId(o.group, o.date, o.start, o.activity);
@@ -473,7 +487,7 @@ function writePending(schedule: PublishedSchedule, problems: string[], skippedEv
   fs.writeFileSync(PENDING_PATH, lines.join("\n"), "utf8");
 }
 
-export function build(): { schedule: PublishedSchedule; published: PublishedSchedule; problems: string[]; historyEvents: number } {
+export function build(month = currentMonthKey()): { schedule: PublishedSchedule; published: PublishedSchedule; problems: string[]; historyEvents: number } {
   const config = loadGroups();
   const { occurrences, disagreements } = loadConsensus();
   const docs = allDocuments();
@@ -499,7 +513,7 @@ export function build(): { schedule: PublishedSchedule; published: PublishedSche
   const entries = resolveAll(records, index, occurrences);
 
   const notices: Notice[] = [];
-  const inCurrentTable = new Set(occurrences.filter((o) => !removedAt.get(o.sourceSha256)).map((o) => activityId(o.group, o.date, o.start, o.activity)));
+  const inCurrentTable = new Set([...finalOccurrences(occurrences, docs)].map((o) => activityId(o.group, o.date, o.start, o.activity)));
   applyAnnouncements(activities, entries, notices, occurrences, inCurrentTable);
   const loaded = loadEvents();
   const events = loaded.events;
@@ -515,11 +529,11 @@ export function build(): { schedule: PublishedSchedule; published: PublishedSche
     events: events.sort((a, b) => `${a.date} ${a.start ?? ""}`.localeCompare(`${b.date} ${b.start ?? ""}`)),
   };
   writePending(schedule, problems, loaded.skipped);
-  const historyEvents = updateHistory(schedule.activities);
+  const historyEvents = updateHistory(schedule.activities, month);
 
-  const published = publicView(schedule, config.publicGroups, currentMonthKey());
+  const published = publicView(schedule, config.publicGroups, month);
   writeJson(PUBLISHED_PATH, published);
-  writeJson(CALENDAR_PATH, calendarView(schedule, config.publicGroups, currentMonthKey()));
+  writeJson(CALENDAR_PATH, calendarView(schedule, config.publicGroups, month));
   return { schedule, published, problems, historyEvents };
 }
 
@@ -549,7 +563,8 @@ export function publicView(full: PublishedSchedule, groups: string[], month: str
     groups: full.groups.filter((g) => groups.includes(g.id)),
     activities: full.activities.filter((a) => groups.includes(a.group) && (inMonth(a.date) || (a.previous !== null && inMonth(a.previous.date)))),
     // Komunikaty: wszystkie ze strony przedszkola (także dla innych grup – strona oznacza je „nie dotyczy”).
-    notices: full.notices.filter((n) => n.dates.length === 0 || n.dates.some(inMonth)),
+    // Bez daty: dopóki są na stronie przedszkola albo zniknęły z niej w tym miesiącu.
+    notices: full.notices.filter((n) => (n.dates.length ? n.dates.some(inMonth) : !n.removedAt || n.removedAt.slice(0, 7) >= month)),
     // Wydarzenia przedszkolne: tylko potwierdzone, w tych miesiącach (także wielodniowe zachodzące na nie).
     events: (full.events ?? []).filter(
       (e) => e.verification === "verified" && groups.includes(e.group) && e.date.slice(0, 7) <= last && (e.endDate ?? e.date).slice(0, 7) >= month,
@@ -564,17 +579,15 @@ export function schoolYearStart(month: string): string {
 }
 
 /**
- * Subskrypcja kalendarza: grupy z publicGroups, cały bieżący rok szkolny (minione miesiące nie znikają
- * z telefonu po zmianie miesiąca), wydarzenia tylko potwierdzone. Bez komunikatów i źródeł – plik ma być mały.
+ * Subskrypcja kalendarza: grupy z publicGroups, te same miesiące co na stronie (od bieżącego do czerwca),
+ * wydarzenia tylko potwierdzone. Bez komunikatów i źródeł – plik ma być mały.
  */
 export function calendarView(full: PublishedSchedule, groups: string[], month: string): CalendarData {
-  const from = schoolYearStart(month);
+  const view = publicView(full, groups, month);
   return {
-    groups: full.groups.filter((g) => groups.includes(g.id)),
-    activities: full.activities
-      .filter((a) => groups.includes(a.group) && a.date >= from)
-      .map((a) => ({ ...a, sources: [], reviewReasons: [], warnings: [] })),
-    events: (full.events ?? []).filter((e) => e.verification === "verified" && groups.includes(e.group) && (e.endDate ?? e.date) >= from),
+    groups: view.groups,
+    activities: view.activities.map((a) => ({ ...a, sources: [], reviewReasons: [], warnings: [] })),
+    events: view.events ?? [],
   };
 }
 

@@ -48,6 +48,8 @@ W `config/groups.json`:
   odczytywane i przetwarzane normalnie, więc udostępnienie kolejnej to dopisanie jej `id`.
 - `historyGroups` – grupy, dla których prowadzona jest historia w `history/<grupa>/`:
   - `RRRR-MM.md` – harmonogram miesiąca (stan aktualny) i dziennik zmian z datami,
+  - `archiwum.md` – **wszystkie minione miesiące w jednym pliku** (tylko w repozytorium, nie na stronie).
+    Miniony miesiąc jest zamknięty: zdjęcie starej tabeli czy ogłoszeń ze strony przedszkola już go nie zmienia,
   - `events.json`, `state.json` – te same dane w formie do przetwarzania.
 
 Strona otwiera się na bieżącym miesiącu (czas polski); strzałkami i paskiem miesięcy można przejść
@@ -63,8 +65,8 @@ Panel „Kalendarz w telefonie” daje link do kalendarza, który telefon sam od
 (wybrane rodzaje zajęć – te same kody co `shortCode` w `web/src/selection.ts`). iPhone dostaje link
 `webcal://`, Android – stronę Kalendarza Google `calendar/r?cid=…`.
 
-- Dane: `data/published/calendar.json` (`calendarView` w `src/build.ts`) – widoczne grupy, cały bieżący
-  rok szkolny (od 1 września), potwierdzone wydarzenia.
+- Dane: `data/published/calendar.json` (`calendarView` w `src/build.ts`) – widoczne grupy, te same
+  miesiące co na stronie (od bieżącego do czerwca), potwierdzone wydarzenia. Minione miesiące znikają z telefonu.
 - Kalendarz składa funkcja Cloudflare Pages `functions/kalendarz/[plik].ts` przy każdym pobraniu
   (`web/src/feed.ts`); publikuje się sama razem ze stroną (`wrangler pages deploy` z katalogu repozytorium).
   Linki prowadzą na stały adres Cloudflare (`FEED_ORIGIN`), także przy podglądzie lokalnym.

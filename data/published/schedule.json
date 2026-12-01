@@ -423,66 +423,7 @@
       "updatedAt": "2026-11-30T18:47:56.577Z"
     }
   ],
-  "notices": [
-    {
-      "id": "e12ec716e612",
-      "kind": "info",
-      "text": "02.11.2026 r. – zaktualizowanie w tabeli terminów zajęć „Słowiki”;",
-      "groups": [
-        "sowki",
-        "zabki",
-        "motylki",
-        "wilczki"
-      ],
-      "dates": [],
-      "activities": [
-        "Słowiki - zajęcia oparte na nauce śpiewu oraz kształtowaniu poczucia rytmu"
-      ],
-      "reason": "Przedszkole zaktualizowało tabelę terminów",
-      "firstSeen": "2026-11-03T05:04:33.857Z",
-      "removedAt": "2026-11-30T18:51:19.091Z"
-    },
-    {
-      "id": "ab961fedea10",
-      "kind": "info",
-      "text": "04.11.2026 r. – zaktualizowano tabelę o zajęcia Przedszkolak mały projektant i technolog oraz o Zajęcia rozwijające kompetencje z wykorzystaniem robotyki i programowania;",
-      "groups": [
-        "sloneczka",
-        "wiewiorki",
-        "sowki",
-        "zabki",
-        "motylki",
-        "wilczki",
-        "kotki"
-      ],
-      "dates": [],
-      "activities": [
-        "Zajęcia Przedszkolak Mały projektant i technolog",
-        "Zajęcia rozwijające kompetencje kluczowe z wykorzystaniem robotyki i programowania"
-      ],
-      "reason": "Przedszkole zaktualizowało tabelę terminów; Przedszkole zaktualizowało tabelę terminów",
-      "firstSeen": "2026-11-05T05:12:38.991Z",
-      "removedAt": "2026-11-30T18:51:19.091Z"
-    },
-    {
-      "id": "4fba38b61b7c",
-      "kind": "info",
-      "text": "5.11.2026 r. – zaktualizowano godziny zajęć „Słowiki”;",
-      "groups": [
-        "sowki",
-        "zabki",
-        "motylki",
-        "wilczki"
-      ],
-      "dates": [],
-      "activities": [
-        "Słowiki - zajęcia oparte na nauce śpiewu oraz kształtowaniu poczucia rytmu"
-      ],
-      "reason": "Przedszkole zaktualizowało tabelę terminów",
-      "firstSeen": "2026-11-05T16:31:13.643Z",
-      "removedAt": "2026-11-30T18:51:19.091Z"
-    }
-  ],
+  "notices": [],
   "events": [
     {
       "id": "e6b9ef48b39c",

@@ -124,3 +124,12 @@ test("plik usunięty po zakończeniu miesiąca (bez nowszej wersji) → historia
   const result = run([occ("oct", "wilczki", "2026-10-15", "12:45"), occ("new", "wilczki", "2026-11-06", "12:45")], [OCT, NEW]);
   assert.ok(result.every((a) => a.status === "scheduled" && !a.scheduleChange));
 });
+
+test("cała tabela zdjęta po miesiącu → wcześniejsze zmiany zostają (porównanie z ostatnią wersją)", () => {
+  const last = doc("new", "2026-11-03T05:00:00Z", "2026-11-30T18:00:00Z");
+  const result = run([occ("old", "wilczki", "2026-11-06", "12:45"), occ("new", "wilczki", "2026-11-06", "07:30")], [OLD, last]);
+  assert.equal(result.length, 1);
+  assert.equal(result[0]!.status, "rescheduled");
+  assert.equal(result[0]!.start, "07:30");
+  assert.equal(result[0]!.previous?.start, "12:45");
+});

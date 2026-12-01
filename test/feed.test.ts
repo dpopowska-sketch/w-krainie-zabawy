@@ -105,7 +105,7 @@ test("rok szkolny zaczyna się 1 września", () => {
   assert.equal(schoolYearStart("2027-03"), "2026-09-01");
 });
 
-test("calendarView: bieżący rok szkolny, tylko grupy publiczne i potwierdzone wydarzenia", () => {
+test("calendarView: od bieżącego miesiąca, bez minionych, tylko grupy publiczne i potwierdzone wydarzenia", () => {
   const view = calendarView(
     {
       sourcePage: "https://example.org/",
@@ -115,7 +115,10 @@ test("calendarView: bieżący rok szkolny, tylko grupy publiczne i potwierdzone 
       ],
       activities: [
         activity({ id: "old", date: "2026-06-10" }),
-        activity({ id: "oct", date: "2026-10-01", warnings: ["x"] }),
+        activity({ id: "oct", date: "2026-10-31" }),
+        activity({ id: "nov", date: "2026-11-01", warnings: ["x"] }),
+        activity({ id: "jun", date: "2027-06-30" }),
+        activity({ id: "jul", date: "2027-07-01" }),
         activity({ id: "other", group: "sowki" }),
       ],
       notices: [],
@@ -125,7 +128,7 @@ test("calendarView: bieżący rok szkolny, tylko grupy publiczne i potwierdzone 
     "2026-11",
   );
   assert.deepEqual(view.groups.map((g) => g.id), ["wilczki"]);
-  assert.deepEqual(view.activities.map((a) => a.id), ["oct"]);
+  assert.deepEqual(view.activities.map((a) => a.id), ["nov", "jun"]);
   assert.deepEqual(view.activities[0]!.warnings, []);
   assert.deepEqual(view.events.map((e) => e.id), ["e1"]);
 });

@@ -44,29 +44,27 @@ Brak.
     action: confirm   # albo: hide / edit (z polem set)
 ```
 
-### 2026-11-05 14:30–15:30 · Motylki · Zajęcia Przedszkolak Mały projektant i technolog
+### 2026-11-10 07:00–08:00 · Słoneczka · Zajęcia Przedszkolak Mały projektant i technolog
 
 - Status: zaplanowane, prowadzi K. Wilczek
-- Powód: Ogłoszenie o zmianie zostało usunięte ze strony przed terminem zajęć
-- Tabela: „Czwartek 14.30 – 15.30 05.11; Gr. Miki” ([plik](https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/d3c87885065988ed44f59fd14f22a697-0.jpg))
-- Ogłoszenie: „dodano zajęcia 05.11.2026 r., 14.30 – 15.30 – Przedszkolak Mały projektant i technolog – grupa Miki”
-- Ogłoszenie: „dodano zajęcia 05.11.2026 r., 14.30 – 15.30 – Przedszkolak Mały projektant i technolog – grupa Miki;”
+- Powód: Plik tabeli z tym terminem usunięto ze strony, a nowa wersja nie zawiera tych zajęć dla grupy
+- Powód: Plik tabeli z tym terminem usunięto ze strony, a nowa wersja nie zawiera tych zajęć dla grupy
+- Tabela: „Wtorek 7.00 – 8.00 10.11 Gr. Górnicza I” ([plik](https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/34437146afe99d15e199c8df02e860e3-0.jpg))
 
 ```yaml
-  - id: b54d6ea4992c
+  - id: a467e0e63757
     action: confirm   # albo: hide / edit (z polem set)
 ```
 
-### 2026-11-05 14:30–15:30 · Wilczki · Zajęcia Przedszkolak Mały projektant i technolog
+### 2026-11-10 07:00–08:00 · Wiewiórki · Zajęcia Przedszkolak Mały projektant i technolog
 
 - Status: zaplanowane, prowadzi K. Wilczek
-- Powód: Ogłoszenie o zmianie zostało usunięte ze strony przed terminem zajęć
-- Tabela: „Czwartek 14.30 -15.30 05.11; Gr. Miki” ([plik](https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/d3c87885065988ed44f59fd14f22a697-0.jpg))
-- Ogłoszenie: „dodano zajęcia 05.11.2026 r., 14.30 – 15.30 – Przedszkolak Mały projektant i technolog – grupa Miki”
-- Ogłoszenie: „dodano zajęcia 05.11.2026 r., 14.30 – 15.30 – Przedszkolak Mały projektant i technolog – grupa Miki;”
+- Powód: Plik tabeli z tym terminem usunięto ze strony, a nowa wersja nie zawiera tych zajęć dla grupy
+- Powód: Plik tabeli z tym terminem usunięto ze strony, a nowa wersja nie zawiera tych zajęć dla grupy
+- Tabela: „Wtorek 7.00 – 8.00 10.11 Gr. Górnicza I” ([plik](https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/34437146afe99d15e199c8df02e860e3-0.jpg))
 
 ```yaml
-  - id: e2c115f98871
+  - id: 300eb9f532ea
     action: confirm   # albo: hide / edit (z polem set)
 ```
 

@@ -87,7 +87,7 @@ export interface PublishedSchedule {
   events?: SchoolEvent[];
 }
 
-/** Dane subskrypcji „Kalendarz w telefonie” (data/published/calendar.json): cały bieżący rok szkolny, bez komunikatów. */
+/** Dane subskrypcji „Kalendarz w telefonie” (data/published/calendar.json): od bieżącego miesiąca do czerwca, bez komunikatów. */
 export interface CalendarData {
   groups: { id: string; name: string }[];
   activities: PublishedActivity[];
