@@ -2,7 +2,7 @@
 // Urządzenie właścicielki można pominąć: adres strony z ?statystyki=nie (z powrotem: ?statystyki=tak).
 
 /** Token z panelu Cloudflare (nie jest tajny – widać go w kodzie strony). Pusty = licznik wyłączony. */
-export const STATS_TOKEN: string = "";
+export const STATS_TOKEN: string = "46948966b3fc4500b8ae245373ac5feb";
 const STATS_HOST = "wilczki-kalendarz.pages.dev";
 const SKIP_KEY = "pominStatystyki";
 
@@ -31,7 +31,7 @@ export function startStats() {
   }
   if (!shouldCount(location.hostname, STATS_TOKEN, skipped)) return;
   const script = document.createElement("script");
-  script.defer = true;
+  script.type = "module";
   script.src = "https://static.cloudflareinsights.com/beacon.min.js";
   // Bez „spa”: zmiana zakładki na stronie to nadal jedna wizyta.
   script.setAttribute("data-cf-beacon", JSON.stringify({ token: STATS_TOKEN, spa: false }));
