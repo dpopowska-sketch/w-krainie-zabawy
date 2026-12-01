@@ -1,0 +1,808 @@
+{
+  "documentUrl": "https://zspzernica.pilchowice.pl/wp-content/uploads/2026/11/Jadlospis-30_11_04_12-26r-1.pdf",
+  "documentSha256": "4555152462920b57eb38335e8ba87221ee8874d8ddbb32845b99b56d589eece0",
+  "run": "b",
+  "model": "claude-opus-5-5",
+  "promptVersion": "2026-11-09.1",
+  "createdAt": "2026-12-01T07:16:41.493Z",
+  "usage": {
+    "input_tokens": 8032,
+    "output_tokens": 7573
+  },
+  "output": {
+    "is_menu": true,
+    "title": "JADŁOSPIS 30.11–04.12",
+    "days": [
+      {
+        "weekday": "poniedziałek",
+        "closed_text": null,
+        "sniadanie": {
+          "items": [
+            {
+              "raw": "Pieczywo mieszane, razowe 50g.(1)",
+              "name": "Pieczywo mieszane, razowe",
+              "amount": "50g.",
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "raw": "Masło 10g.(7)",
+              "name": "Masło",
+              "amount": "10g.",
+              "allergens": [
+                7
+              ]
+            },
+            {
+              "raw": "Parówki wieprzowe z szynki 60g.",
+              "name": "Parówki wieprzowe z szynki",
+              "amount": "60g.",
+              "allergens": []
+            },
+            {
+              "raw": "Ogórek kiszony 25g",
+              "name": "Ogórek kiszony",
+              "amount": "25g",
+              "allergens": []
+            },
+            {
+              "raw": "Herbata z miodem i cytryną.150ml.",
+              "name": "Herbata z miodem i cytryną",
+              "amount": "150ml.",
+              "allergens": []
+            },
+            {
+              "raw": "Kakao na mleku 150ml.(7)",
+              "name": "Kakao na mleku",
+              "amount": "150ml.",
+              "allergens": [
+                7
+              ]
+            },
+            {
+              "raw": "Jabłko 50g,",
+              "name": "Jabłko",
+              "amount": "50g",
+              "allergens": []
+            },
+            {
+              "raw": "Woda",
+              "name": "Woda",
+              "amount": null,
+              "allergens": []
+            }
+          ],
+          "notes": [],
+          "allergens_unassigned": []
+        },
+        "obiad": {
+          "items": [
+            {
+              "raw": "Zupa kapuśniak z wędliną i ziemniakami 250ml.(9)",
+              "name": "Zupa kapuśniak z wędliną i ziemniakami",
+              "amount": "250ml.",
+              "allergens": [
+                9
+              ]
+            },
+            {
+              "raw": "Racuchy z kefiru 120g/180g.(1,3,7)",
+              "name": "Racuchy z kefiru",
+              "amount": "120g/180g.",
+              "allergens": [
+                1,
+                3,
+                7
+              ]
+            },
+            {
+              "raw": "Dżem truskawkowy niskosłodzony 30g.",
+              "name": "Dżem truskawkowy niskosłodzony",
+              "amount": "30g.",
+              "allergens": []
+            },
+            {
+              "raw": "Papryka czerwona 40g",
+              "name": "Papryka czerwona",
+              "amount": "40g",
+              "allergens": []
+            },
+            {
+              "raw": "Jabłka suszone 18g",
+              "name": "Jabłka suszone",
+              "amount": "18g",
+              "allergens": []
+            },
+            {
+              "raw": "Woda.",
+              "name": "Woda",
+              "amount": null,
+              "allergens": []
+            }
+          ],
+          "notes": [],
+          "allergens_unassigned": []
+        },
+        "podwieczorek": {
+          "items": [
+            {
+              "raw": "Pieczywo z kiełkami owsa 30g(1)",
+              "name": "Pieczywo z kiełkami owsa",
+              "amount": "30g",
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "raw": "Masło 8g(7)",
+              "name": "Masło",
+              "amount": "8g",
+              "allergens": [
+                7
+              ]
+            },
+            {
+              "raw": "Filet śledziowy w sosie pomidorowym 15g",
+              "name": "Filet śledziowy w sosie pomidorowym",
+              "amount": "15g",
+              "allergens": []
+            },
+            {
+              "raw": "Mandarynka 50g",
+              "name": "Mandarynka",
+              "amount": "50g",
+              "allergens": []
+            },
+            {
+              "raw": "Herbata owocowa 150ml",
+              "name": "Herbata owocowa",
+              "amount": "150ml",
+              "allergens": []
+            },
+            {
+              "raw": "Woda",
+              "name": "Woda",
+              "amount": null,
+              "allergens": []
+            }
+          ],
+          "notes": [],
+          "allergens_unassigned": []
+        }
+      },
+      {
+        "weekday": "wtorek",
+        "closed_text": null,
+        "sniadanie": {
+          "items": [
+            {
+              "raw": "Pieczywo mieszane, razowe 40g.(1)",
+              "name": "Pieczywo mieszane, razowe",
+              "amount": "40g.",
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "raw": "Masło 8g.(7)",
+              "name": "Masło",
+              "amount": "8g.",
+              "allergens": [
+                7
+              ]
+            },
+            {
+              "raw": "Sałata zielona",
+              "name": "Sałata zielona",
+              "amount": null,
+              "allergens": []
+            },
+            {
+              "raw": "Krakowska sucha 15g.",
+              "name": "Krakowska sucha",
+              "amount": "15g.",
+              "allergens": []
+            },
+            {
+              "raw": "Pomidor ,rzodkiewka 50g.",
+              "name": "Pomidor ,rzodkiewka",
+              "amount": "50g.",
+              "allergens": []
+            },
+            {
+              "raw": "Herbata z miętą i z cytryną 150ml.",
+              "name": "Herbata z miętą i z cytryną",
+              "amount": "150ml.",
+              "allergens": []
+            },
+            {
+              "raw": "Kakao na mleku 150ml.(7)",
+              "name": "Kakao na mleku",
+              "amount": "150ml.",
+              "allergens": [
+                7
+              ]
+            },
+            {
+              "raw": "Kiwi 50g",
+              "name": "Kiwi",
+              "amount": "50g",
+              "allergens": []
+            },
+            {
+              "raw": "Woda",
+              "name": "Woda",
+              "amount": null,
+              "allergens": []
+            }
+          ],
+          "notes": [],
+          "allergens_unassigned": []
+        },
+        "obiad": {
+          "items": [
+            {
+              "raw": "Rosół z makaronem i zieloną pietruszką na wywarze mięsnym 250ml (1,9)",
+              "name": "Rosół z makaronem i zieloną pietruszką na wywarze mięsnym",
+              "amount": "250ml",
+              "allergens": [
+                1,
+                9
+              ]
+            },
+            {
+              "raw": "Zapiekanka ala gołąbki z sosem pomidorowym 100/120g(1,3,7)",
+              "name": "Zapiekanka ala gołąbki z sosem pomidorowym",
+              "amount": "100/120g",
+              "allergens": [
+                1,
+                3,
+                7
+              ]
+            },
+            {
+              "raw": "Ziemniaki 150g",
+              "name": "Ziemniaki",
+              "amount": "150g",
+              "allergens": []
+            },
+            {
+              "raw": "Gruszka",
+              "name": "Gruszka",
+              "amount": null,
+              "allergens": []
+            },
+            {
+              "raw": "Woda",
+              "name": "Woda",
+              "amount": null,
+              "allergens": []
+            }
+          ],
+          "notes": [],
+          "allergens_unassigned": []
+        },
+        "podwieczorek": {
+          "items": [
+            {
+              "raw": "Koktajl truskawkowy na kefirze 150ml.(7)",
+              "name": "Koktajl truskawkowy na kefirze",
+              "amount": "150ml.",
+              "allergens": [
+                7
+              ]
+            },
+            {
+              "raw": "Paluchy kukurydziane 10g",
+              "name": "Paluchy kukurydziane",
+              "amount": "10g",
+              "allergens": []
+            },
+            {
+              "raw": "Marchewka słupki 30g",
+              "name": "Marchewka słupki",
+              "amount": "30g",
+              "allergens": []
+            },
+            {
+              "raw": "Woda",
+              "name": "Woda",
+              "amount": null,
+              "allergens": []
+            }
+          ],
+          "notes": [],
+          "allergens_unassigned": []
+        }
+      },
+      {
+        "weekday": "środa",
+        "closed_text": null,
+        "sniadanie": {
+          "items": [
+            {
+              "raw": "Pieczywo mieszane , razowe 50g(1)",
+              "name": "Pieczywo mieszane , razowe",
+              "amount": "50g",
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "raw": "Masło 10g(7)",
+              "name": "Masło",
+              "amount": "10g",
+              "allergens": [
+                7
+              ]
+            },
+            {
+              "raw": "sałata zielona",
+              "name": "sałata zielona",
+              "amount": null,
+              "allergens": []
+            },
+            {
+              "raw": "Ogórek zielony, pomidor 50g",
+              "name": "Ogórek zielony, pomidor",
+              "amount": "50g",
+              "allergens": []
+            },
+            {
+              "raw": "Płatki kukurydziane z mlekiem 150ml(7)",
+              "name": "Płatki kukurydziane z mlekiem",
+              "amount": "150ml",
+              "allergens": [
+                7
+              ]
+            },
+            {
+              "raw": "Szynka drobiowa 20g",
+              "name": "Szynka drobiowa",
+              "amount": "20g",
+              "allergens": []
+            },
+            {
+              "raw": "Herbata z miodem i cytryną 150ml",
+              "name": "Herbata z miodem i cytryną",
+              "amount": "150ml",
+              "allergens": []
+            },
+            {
+              "raw": "Banan 50g",
+              "name": "Banan",
+              "amount": "50g",
+              "allergens": []
+            },
+            {
+              "raw": "Woda",
+              "name": "Woda",
+              "amount": null,
+              "allergens": []
+            }
+          ],
+          "notes": [],
+          "allergens_unassigned": []
+        },
+        "obiad": {
+          "items": [
+            {
+              "raw": "Zupa krem z brokułów z grzankami na wywarze warzywnym 250ml(9)",
+              "name": "Zupa krem z brokułów z grzankami na wywarze warzywnym",
+              "amount": "250ml",
+              "allergens": [
+                9
+              ]
+            },
+            {
+              "raw": "Sos pomidorowy 100ml",
+              "name": "Sos pomidorowy",
+              "amount": "100ml",
+              "allergens": []
+            },
+            {
+              "raw": "Makaron penne-pełne ziarno100/120g(1)",
+              "name": "Makaron penne-pełne ziarno",
+              "amount": "100/120g",
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "raw": "Mandarynka",
+              "name": "Mandarynka",
+              "amount": null,
+              "allergens": []
+            },
+            {
+              "raw": "Woda",
+              "name": "Woda",
+              "amount": null,
+              "allergens": []
+            }
+          ],
+          "notes": [],
+          "allergens_unassigned": []
+        },
+        "podwieczorek": {
+          "items": [
+            {
+              "raw": "Budyń waniliowy150g(1,3,7)",
+              "name": "Budyń waniliowy",
+              "amount": "150g",
+              "allergens": [
+                1,
+                3,
+                7
+              ]
+            },
+            {
+              "raw": "Biszkopty bez cukrowe 10g",
+              "name": "Biszkopty bez cukrowe",
+              "amount": "10g",
+              "allergens": []
+            },
+            {
+              "raw": "Sos malinowy 50g",
+              "name": "Sos malinowy",
+              "amount": "50g",
+              "allergens": []
+            },
+            {
+              "raw": "Kalarepa słupki 30g",
+              "name": "Kalarepa słupki",
+              "amount": "30g",
+              "allergens": []
+            },
+            {
+              "raw": "Herbata z cytryną 150ml",
+              "name": "Herbata z cytryną",
+              "amount": "150ml",
+              "allergens": []
+            },
+            {
+              "raw": "Woda",
+              "name": "Woda",
+              "amount": null,
+              "allergens": []
+            }
+          ],
+          "notes": [],
+          "allergens_unassigned": []
+        }
+      },
+      {
+        "weekday": "czwartek",
+        "closed_text": null,
+        "sniadanie": {
+          "items": [
+            {
+              "raw": "Pieczywo mieszane 40g (1)",
+              "name": "Pieczywo mieszane",
+              "amount": "40g",
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "raw": "Masło 8g (7)",
+              "name": "Masło",
+              "amount": "8g",
+              "allergens": [
+                7
+              ]
+            },
+            {
+              "raw": "Sałata zielona",
+              "name": "Sałata zielona",
+              "amount": null,
+              "allergens": []
+            },
+            {
+              "raw": "Salami 15g",
+              "name": "Salami",
+              "amount": "15g",
+              "allergens": []
+            },
+            {
+              "raw": "Rzodkiewka, ogórek zielony 50g",
+              "name": "Rzodkiewka, ogórek zielony",
+              "amount": "50g",
+              "allergens": []
+            },
+            {
+              "raw": "Płatki owsiane na mleku 150ml(1,7)",
+              "name": "Płatki owsiane na mleku",
+              "amount": "150ml",
+              "allergens": [
+                1,
+                7
+              ]
+            },
+            {
+              "raw": "Herbata z miętą i z cytryną 150ml",
+              "name": "Herbata z miętą i z cytryną",
+              "amount": "150ml",
+              "allergens": []
+            },
+            {
+              "raw": "Maliny 50g",
+              "name": "Maliny",
+              "amount": "50g",
+              "allergens": []
+            },
+            {
+              "raw": "Woda",
+              "name": "Woda",
+              "amount": null,
+              "allergens": []
+            }
+          ],
+          "notes": [],
+          "allergens_unassigned": []
+        },
+        "obiad": {
+          "items": [
+            {
+              "raw": "Zupa z włoskiej kapusty na wywarze warzywnym250ml(1,7,9)",
+              "name": "Zupa z włoskiej kapusty na wywarze warzywnym",
+              "amount": "250ml",
+              "allergens": [
+                1,
+                7,
+                9
+              ]
+            },
+            {
+              "raw": "Gulasz z indyka 90/120g(1,7)",
+              "name": "Gulasz z indyka",
+              "amount": "90/120g",
+              "allergens": [
+                1,
+                7
+              ]
+            },
+            {
+              "raw": "Kasza jęczmienna pęczak 120g",
+              "name": "Kasza jęczmienna pęczak",
+              "amount": "120g",
+              "allergens": []
+            },
+            {
+              "raw": "Warzywa na parze 70g",
+              "name": "Warzywa na parze",
+              "amount": "70g",
+              "allergens": []
+            },
+            {
+              "raw": "Muffinka 1szt",
+              "name": "Muffinka",
+              "amount": "1szt",
+              "allergens": []
+            },
+            {
+              "raw": "Jabłko",
+              "name": "Jabłko",
+              "amount": null,
+              "allergens": []
+            },
+            {
+              "raw": "Woda",
+              "name": "Woda",
+              "amount": null,
+              "allergens": []
+            }
+          ],
+          "notes": [],
+          "allergens_unassigned": []
+        },
+        "podwieczorek": {
+          "items": [
+            {
+              "raw": "Bułeczki maślane 1szt (1)",
+              "name": "Bułeczki maślane",
+              "amount": "1szt",
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "raw": "Masło 8g(7)",
+              "name": "Masło",
+              "amount": "8g",
+              "allergens": [
+                7
+              ]
+            },
+            {
+              "raw": "Miód naturalny 10g",
+              "name": "Miód naturalny",
+              "amount": "10g",
+              "allergens": []
+            },
+            {
+              "raw": "Bawarka 150ml(7)",
+              "name": "Bawarka",
+              "amount": "150ml",
+              "allergens": [
+                7
+              ]
+            },
+            {
+              "raw": "Gruszka 50g",
+              "name": "Gruszka",
+              "amount": "50g",
+              "allergens": []
+            },
+            {
+              "raw": "Woda",
+              "name": "Woda",
+              "amount": null,
+              "allergens": []
+            }
+          ],
+          "notes": [],
+          "allergens_unassigned": []
+        }
+      },
+      {
+        "weekday": "piątek",
+        "closed_text": null,
+        "sniadanie": {
+          "items": [
+            {
+              "raw": "Pieczywo mieszane 50g(1)",
+              "name": "Pieczywo mieszane",
+              "amount": "50g",
+              "allergens": [
+                1
+              ]
+            },
+            {
+              "raw": "Masło 10g",
+              "name": "Masło",
+              "amount": "10g",
+              "allergens": []
+            },
+            {
+              "raw": "sałata zielona",
+              "name": "sałata zielona",
+              "amount": null,
+              "allergens": []
+            },
+            {
+              "raw": "Jajko gotowane 30g(3)",
+              "name": "Jajko gotowane",
+              "amount": "30g",
+              "allergens": [
+                3
+              ]
+            },
+            {
+              "raw": "Papryka czerwona, rzodkiewka 25g",
+              "name": "Papryka czerwona, rzodkiewka",
+              "amount": "25g",
+              "allergens": []
+            },
+            {
+              "raw": "Kakao na mleku 150ml(7)",
+              "name": "Kakao na mleku",
+              "amount": "150ml",
+              "allergens": [
+                7
+              ]
+            },
+            {
+              "raw": "Herbata z miodem i cytryną 150ml",
+              "name": "Herbata z miodem i cytryną",
+              "amount": "150ml",
+              "allergens": []
+            },
+            {
+              "raw": "Banan 50g",
+              "name": "Banan",
+              "amount": "50g",
+              "allergens": []
+            },
+            {
+              "raw": "Woda",
+              "name": "Woda",
+              "amount": null,
+              "allergens": []
+            }
+          ],
+          "notes": [],
+          "allergens_unassigned": []
+        },
+        "obiad": {
+          "items": [
+            {
+              "raw": "Grochówka z wędliną i ziemniakami 250ml (9)",
+              "name": "Grochówka z wędliną i ziemniakami",
+              "amount": "250ml",
+              "allergens": [
+                9
+              ]
+            },
+            {
+              "raw": "Filet z mintaja w chrupiącej panierce z pieca 80/100g (1,3,4)",
+              "name": "Filet z mintaja w chrupiącej panierce z pieca",
+              "amount": "80/100g",
+              "allergens": [
+                1,
+                3,
+                4
+              ]
+            },
+            {
+              "raw": "Ziemniaki 150g",
+              "name": "Ziemniaki",
+              "amount": "150g",
+              "allergens": []
+            },
+            {
+              "raw": "Kapusta kiszona zasmażana z boczkiem 70g",
+              "name": "Kapusta kiszona zasmażana z boczkiem",
+              "amount": "70g",
+              "allergens": []
+            },
+            {
+              "raw": "Sok pomarańczowy 150ml",
+              "name": "Sok pomarańczowy",
+              "amount": "150ml",
+              "allergens": []
+            },
+            {
+              "raw": "Woda",
+              "name": "Woda",
+              "amount": null,
+              "allergens": []
+            }
+          ],
+          "notes": [],
+          "allergens_unassigned": []
+        },
+        "podwieczorek": {
+          "items": [
+            {
+              "raw": "Muffiny bananowe (wyrób własny)40g(1,3,7)",
+              "name": "Muffiny bananowe (wyrób własny)",
+              "amount": "40g",
+              "allergens": [
+                1,
+                3,
+                7
+              ]
+            },
+            {
+              "raw": "Winogrona 50g",
+              "name": "Winogrona",
+              "amount": "50g",
+              "allergens": []
+            },
+            {
+              "raw": "Mleko150ml",
+              "name": "Mleko",
+              "amount": "150ml",
+              "allergens": []
+            },
+            {
+              "raw": "Woda",
+              "name": "Woda",
+              "amount": null,
+              "allergens": []
+            }
+          ],
+          "notes": [],
+          "allergens_unassigned": []
+        }
+      }
+    ],
+    "document_notes": [
+      "Zastrzegamy sobie prawo do modyfikacji w jadłospisie."
+    ],
+    "uncertain": false,
+    "note": null
+  }
+}
