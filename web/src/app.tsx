@@ -509,7 +509,7 @@ function Footer({ status, sourcePage }: { status: SyncStatus | null; sourcePage?
           </>
         )}
       </p>
-      {STATS_TOKEN !== "" && <p class="footer-dates">Liczymy odwiedziny strony bez ciasteczek i bez rozpoznawania osób (Cloudflare Web Analytics).</p>}
+      {STATS_TOKEN !== "" && <p class="footer-stats">Statystyka odwiedzin bez ciasteczek (Cloudflare)</p>}
     </footer>
   );
 }
