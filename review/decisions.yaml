@@ -42,25 +42,26 @@
 #       title: "Zebranie z rodzicami"
 
 decisions:
-  # Próba „Kalendarz w telefonie” (2026-11-08) – usunąć po teście.
-  - id: test-kalendarza
-    action: add
-    set:
-      group: wilczki
-      activity: "Test"
-      date: "2026-11-12"
-      start: "10:00"
-      end: "11:00"
-    note: "próba subskrypcji kalendarza"
-  - id: test-kalendarza
-    action: edit
-    set:
-      date: "2026-11-13"
-      status: rescheduled
-    note: "próba – przeniesienie na piątek"
   # WPC-6: wychowawczyni podała godzinę i miejsce zebrania (zastępuje „godzinę oraz salę podam bliżej terminu”).
   - event: 6eb30edc140b
     action: edit
     set:
       start: "17:00"
       details: "W szkole."
+  # Grudzień 2026: terminy zgodne z tabelą, druga strona tabeli nie ma nagłówka z miesiącem.
+  - id: b4e27ac94ec4
+    action: confirm
+    note: "zgodne z tabelą na grudzień 2026"
+  - id: 92d92c4387ce
+    action: confirm
+    note: "zgodne z tabelą na grudzień 2026"
+  - id: 4da76231db61
+    action: confirm
+    note: "zgodne z tabelą na grudzień 2026"
+  - id: df4a137b0dcb
+    action: confirm
+    note: "zgodne z tabelą na grudzień 2026"
+  # 17.12 to czwartek – „Wtorek” w tabeli to literówka.
+  - id: 6f2147e21a50
+    action: confirm
+    note: "17.12 bez zmian, dzień tygodnia w tabeli to literówka"

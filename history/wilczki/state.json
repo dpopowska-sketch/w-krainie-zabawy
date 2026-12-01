@@ -339,16 +339,6 @@
     "verification": "verified",
     "month": "2026-11"
   },
-  "test-kalendarza": {
-    "activity": "Test",
-    "teacher": null,
-    "date": "2026-11-13",
-    "start": "10:00",
-    "end": "11:00",
-    "status": "rescheduled",
-    "verification": "verified",
-    "month": "2026-11"
-  },
   "7ce944a68008": {
     "activity": "Zajęcia sprawnościowo – zdrowotne",
     "teacher": "K. Zborowska",
@@ -496,7 +486,7 @@
     "start": "12:45",
     "end": "13:45",
     "status": "scheduled",
-    "verification": "needs_review",
+    "verification": "verified",
     "month": "2026-12"
   },
   "9c9f263459ab": {
@@ -536,7 +526,7 @@
     "start": "12:45",
     "end": "13:45",
     "status": "scheduled",
-    "verification": "needs_review",
+    "verification": "verified",
     "month": "2026-12"
   },
   "636b5377722f": {
@@ -586,7 +576,7 @@
     "start": "07:00",
     "end": "08:00",
     "status": "scheduled",
-    "verification": "needs_review",
+    "verification": "verified",
     "month": "2026-12"
   },
   "6f2147e21a50": {
@@ -596,7 +586,7 @@
     "start": "14:30",
     "end": "15:30",
     "status": "scheduled",
-    "verification": "needs_review",
+    "verification": "verified",
     "month": "2026-12"
   },
   "4da76231db61": {
@@ -606,7 +596,7 @@
     "start": "12:45",
     "end": "13:45",
     "status": "scheduled",
-    "verification": "needs_review",
+    "verification": "verified",
     "month": "2026-12"
   },
   "4bc37d298831": {

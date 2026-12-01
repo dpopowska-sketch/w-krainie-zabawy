@@ -9,7 +9,7 @@ Niepublikowane do czasu decyzji.
 
 Brak.
 
-## Terminy (35)
+## Terminy (30)
 
 ### 2026-10-06 07:30–08:30 · Motylki · Zajęcia rozwijające kompetencje kluczowe z wykorzystaniem robotyki i programowania
 
@@ -172,18 +172,6 @@ Brak.
     action: confirm   # albo: hide / edit (z polem set)
 ```
 
-### 2026-12-04 12:45–13:45 · Wilczki · Zajęcia sprawnościowo – zdrowotne
-
-- Status: zaplanowane, prowadzi K. Zborowska
-- Powód: Data spoza miesiąca harmonogramu
-- Powód: Miesiąc ustalony z daty wgrania pliku, nie z nagłówka
-- Tabela: „Piątek 12.45 – 13.45 4.12; 11.12; 18.12;” ([plik](https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/b85a0c4c7825af4532f4e989c0d1a6ec-2.jpg))
-
-```yaml
-  - id: b4e27ac94ec4
-    action: confirm   # albo: hide / edit (z polem set)
-```
-
 ### 2026-12-07 12:40–13:40 · Sówki · Zajęcia sprawnościowo – zdrowotne
 
 - Status: zaplanowane, prowadzi S. Kot
@@ -267,18 +255,6 @@ Brak.
     action: confirm   # albo: hide / edit (z polem set)
 ```
 
-### 2026-12-11 12:45–13:45 · Wilczki · Zajęcia sprawnościowo – zdrowotne
-
-- Status: zaplanowane, prowadzi K. Zborowska
-- Powód: Data spoza miesiąca harmonogramu
-- Powód: Miesiąc ustalony z daty wgrania pliku, nie z nagłówka
-- Tabela: „Piątek 12.45 – 13.45 4.12; 11.12; 18.12;” ([plik](https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/b85a0c4c7825af4532f4e989c0d1a6ec-2.jpg))
-
-```yaml
-  - id: 92d92c4387ce
-    action: confirm   # albo: hide / edit (z polem set)
-```
-
 ### 2026-12-14 12:40–13:40 · Sówki · Zajęcia sprawnościowo – zdrowotne
 
 - Status: zaplanowane, prowadzi S. Kot
@@ -349,18 +325,6 @@ Brak.
     action: confirm   # albo: hide / edit (z polem set)
 ```
 
-### 2026-12-17 07:00–08:00 · Wilczki · Zajęcia ruchowe połączone z elementami sensoplastyki
-
-- Status: zaplanowane, prowadzi B. Smolnik
-- Powód: Data spoza miesiąca harmonogramu
-- Powód: Miesiąc ustalony z daty wgrania pliku, nie z nagłówka
-- Tabela: „Czwartek 7.00-8.00 17.12;” ([plik](https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/b85a0c4c7825af4532f4e989c0d1a6ec-2.jpg))
-
-```yaml
-  - id: df4a137b0dcb
-    action: confirm   # albo: hide / edit (z polem set)
-```
-
 ### 2026-12-17 07:30–08:30 · Żabki · Wielozmysłowa stymulacja rozwoju dziecka
 
 - Status: zaplanowane, prowadzi N. Nieciecka - Dul
@@ -369,18 +333,6 @@ Brak.
 
 ```yaml
   - id: 0c1a2be6dba9
-    action: confirm   # albo: hide / edit (z polem set)
-```
-
-### 2026-12-17 14:30–15:30 · Wilczki · Zajęcia Przedszkolak Mały projektant i technolog
-
-- Status: zaplanowane, prowadzi K. Wilczek
-- Powód: Fragment tabeli był nieczytelny lub niejednoznaczny
-- Powód: Dzień tygodnia w tabeli nie pasuje do daty
-- Tabela: „Wtorek 14:30-15:30 17.12; Gr. Miki” ([plik](https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/bb68449b8e2e7133fd8e770bf0e04b1d-0.jpg))
-
-```yaml
-  - id: 6f2147e21a50
     action: confirm   # albo: hide / edit (z polem set)
 ```
 
@@ -393,18 +345,6 @@ Brak.
 
 ```yaml
   - id: 19c7e3fbc469
-    action: confirm   # albo: hide / edit (z polem set)
-```
-
-### 2026-12-18 12:45–13:45 · Wilczki · Zajęcia sprawnościowo – zdrowotne
-
-- Status: zaplanowane, prowadzi K. Zborowska
-- Powód: Data spoza miesiąca harmonogramu
-- Powód: Miesiąc ustalony z daty wgrania pliku, nie z nagłówka
-- Tabela: „Piątek 12.45 – 13.45 4.12; 11.12; 18.12;” ([plik](https://przedszkole-zspzernica.pilchowice.pl/wordpress/wp-content/uploads/2026/11/b85a0c4c7825af4532f4e989c0d1a6ec-2.jpg))
-
-```yaml
-  - id: 4da76231db61
     action: confirm   # albo: hide / edit (z polem set)
 ```
 

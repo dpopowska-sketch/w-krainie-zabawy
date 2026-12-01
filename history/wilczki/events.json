@@ -621,38 +621,6 @@
     "start": "12:45"
   },
   {
-    "id": "test-kalendarza",
-    "month": "2026-11",
-    "activity": "Test",
-    "at": "2026-11-08T18:01:45.459Z",
-    "kind": "added",
-    "date": "2026-11-12",
-    "start": "10:00",
-    "status": "scheduled",
-    "announcements": []
-  },
-  {
-    "id": "test-kalendarza",
-    "month": "2026-11",
-    "activity": "Test",
-    "date": "2026-11-13",
-    "start": "10:00",
-    "at": "2026-11-08T18:06:21.656Z",
-    "kind": "changed",
-    "changes": {
-      "data": [
-        "2026-11-12",
-        "2026-11-13"
-      ],
-      "status": [
-        "zaplanowane",
-        "przeniesione"
-      ]
-    },
-    "status": "rescheduled",
-    "announcements": []
-  },
-  {
     "id": "e77470fc3051",
     "month": "2026-11",
     "activity": "TUS - zajęcia rozwijające kompetencje emocjonalno-społeczne",
@@ -1033,5 +1001,90 @@
     "activity": "Słowiki - zajęcia oparte na nauce śpiewu oraz kształtowaniu poczucia rytmu",
     "date": "2026-11-13",
     "start": "12:45"
+  },
+  {
+    "id": "b4e27ac94ec4",
+    "month": "2026-12",
+    "activity": "Zajęcia sprawnościowo – zdrowotne",
+    "date": "2026-12-04",
+    "start": "12:45",
+    "at": "2026-12-01T07:21:25.258Z",
+    "kind": "changed",
+    "changes": {
+      "weryfikacja": [
+        "do weryfikacji",
+        "zweryfikowane"
+      ]
+    },
+    "status": "scheduled",
+    "announcements": []
+  },
+  {
+    "id": "92d92c4387ce",
+    "month": "2026-12",
+    "activity": "Zajęcia sprawnościowo – zdrowotne",
+    "date": "2026-12-11",
+    "start": "12:45",
+    "at": "2026-12-01T07:21:25.258Z",
+    "kind": "changed",
+    "changes": {
+      "weryfikacja": [
+        "do weryfikacji",
+        "zweryfikowane"
+      ]
+    },
+    "status": "scheduled",
+    "announcements": []
+  },
+  {
+    "id": "df4a137b0dcb",
+    "month": "2026-12",
+    "activity": "Zajęcia ruchowe połączone z elementami sensoplastyki",
+    "date": "2026-12-17",
+    "start": "07:00",
+    "at": "2026-12-01T07:21:25.258Z",
+    "kind": "changed",
+    "changes": {
+      "weryfikacja": [
+        "do weryfikacji",
+        "zweryfikowane"
+      ]
+    },
+    "status": "scheduled",
+    "announcements": []
+  },
+  {
+    "id": "6f2147e21a50",
+    "month": "2026-12",
+    "activity": "Zajęcia Przedszkolak Mały projektant i technolog",
+    "date": "2026-12-17",
+    "start": "14:30",
+    "at": "2026-12-01T07:21:25.258Z",
+    "kind": "changed",
+    "changes": {
+      "weryfikacja": [
+        "do weryfikacji",
+        "zweryfikowane"
+      ]
+    },
+    "status": "scheduled",
+    "announcements": []
+  },
+  {
+    "id": "4da76231db61",
+    "month": "2026-12",
+    "activity": "Zajęcia sprawnościowo – zdrowotne",
+    "date": "2026-12-18",
+    "start": "12:45",
+    "at": "2026-12-01T07:21:25.258Z",
+    "kind": "changed",
+    "changes": {
+      "weryfikacja": [
+        "do weryfikacji",
+        "zweryfikowane"
+      ]
+    },
+    "status": "scheduled",
+    "announcements": []
   }
 ]
