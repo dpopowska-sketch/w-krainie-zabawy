@@ -68,6 +68,7 @@ import {
 } from "./selection";
 import { MENU_CHECK_SCHEDULE, MenuNavIcon, MenuPage, PlanNavIcon, isMenuStale, useMenuData } from "./menu";
 import { applyTheme, loadTheme, type Theme } from "./theme";
+import { STATS_TOKEN } from "./stats";
 
 type View = "list" | "calendar";
 
@@ -508,6 +509,7 @@ function Footer({ status, sourcePage }: { status: SyncStatus | null; sourcePage?
           </>
         )}
       </p>
+      {STATS_TOKEN !== "" && <p class="footer-dates">Liczymy odwiedziny strony bez ciasteczek i bez rozpoznawania osób (Cloudflare Web Analytics).</p>}
     </footer>
   );
 }

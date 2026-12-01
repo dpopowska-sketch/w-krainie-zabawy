@@ -1,5 +1,6 @@
 import { render } from "preact";
 import { App } from "./app";
+import { startStats } from "./stats";
 // Czcionki dołączone do strony (bez Google Fonts – telefony rodziców nie łączą się z Google).
 // Tylko łacinka i łacinka rozszerzona (polskie znaki). Przeglądarka pobiera pliki tylko tych
 // czcionek, których używa wybrany wygląd.
@@ -23,3 +24,4 @@ import "./styles.css";
 import "./menu.css";
 
 render(<App />, document.getElementById("app")!);
+startStats();

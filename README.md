@@ -158,6 +158,13 @@ Komunikaty o zajęciach bez podanej grupy (np. „Słowiki”) trafiają do grup
 w harmonogramie. Komunikat „zaktualizowano tabelę” jest tylko informacją – nowa tabela jest odczytywana
 automatycznie.
 
+## Statystyki odwiedzin
+
+Cloudflare Web Analytics (`web/src/stats.ts`): bez ciasteczek, wyniki w panelu Cloudflare → Web Analytics.
+Działa po wpisaniu `STATS_TOKEN`. Nie włączaj dodatkowo Web Analytics w ustawieniach projektu Pages – Cloudflare
+wstawiłby drugi licznik, który nie pomija urządzeń. Pominięcie urządzenia: otwórz na nim raz stronę z
+`?statystyki=nie` (z powrotem: `?statystyki=tak`). Pobrania kalendarza przez telefony nie są liczone.
+
 ## Testy i ocena dokładności
 
 ```bash
