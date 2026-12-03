@@ -9,6 +9,10 @@ Niepublikowane do czasu decyzji.
 
 Brak.
 
+Pominięte zdania z wiadomości (nie są wydarzeniami – sprawdź, czy nic nie umknęło):
+
+- „Zajęcia:” (`events/wilczki/2026-12.txt`)
+
 ## Terminy (30)
 
 ### 2026-10-06 07:30–08:30 · Motylki · Zajęcia rozwijające kompetencje kluczowe z wykorzystaniem robotyki i programowania
