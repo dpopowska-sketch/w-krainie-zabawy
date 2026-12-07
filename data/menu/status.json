@@ -1,6 +1,6 @@
 {
-  "lastChecked": "2026-12-04T15:36:10.820Z",
-  "lastSuccess": "2026-12-04T15:36:10.820Z",
+  "lastChecked": "2026-12-07T18:06:23.130Z",
+  "lastSuccess": "2026-12-07T18:06:23.130Z",
   "lastDataChange": "2026-12-01T07:14:55.381Z",
   "errors": [],
   "menuPageUrl": "https://zspzernica.pilchowice.pl/stolowka/",
@@ -10,5 +10,5 @@
     "sha256": "4555152462920b57eb38335e8ba87221ee8874d8ddbb32845b99b56d589eece0",
     "weekStart": "2026-11-30"
   },
-  "waitingForNew": false
+  "waitingForNew": true
 }
