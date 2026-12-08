@@ -11,6 +11,7 @@ import { resolveAll, type ChangeEntry } from "./announcements.js";
 import { updateHistory } from "./history.js";
 import type { SourceDocument } from "./discover.js";
 import { loadEvents } from "./events.js";
+import { dayMarks, loadDaysConfig } from "./days.js";
 import { fold, sameActivity, type IssueCode } from "./normalize.js";
 import { activityGroups, matchActivities, resolveGroupRef, type Effect } from "./resolve.js";
 import { allDocuments, loadConsensus, sameOccurrence, type ScheduledOccurrence } from "./schedule.js";
@@ -517,7 +518,8 @@ export function build(month = currentMonthKey()): { schedule: PublishedSchedule;
   applyAnnouncements(activities, entries, notices, occurrences, inCurrentTable);
   const loaded = loadEvents();
   const events = loaded.events;
-  const problems = [...loaded.problems, ...applyDecisions(activities, notices, events, loadDecisions())];
+  const marked = dayMarks(loadDaysConfig(), month, lastPublicMonth(month));
+  const problems = [...loaded.problems, ...applyDecisions(activities, notices, events, loadDecisions()), ...marked.problems];
 
   const order = (a: PublishedActivity) => `${a.date} ${a.start ?? "99:99"} ${config.groups.findIndex((g) => g.id === a.group)}`;
   // Pełny stan wszystkich grup i miesięcy – do weryfikacji i historii (nie publikujemy go).
@@ -527,6 +529,7 @@ export function build(month = currentMonthKey()): { schedule: PublishedSchedule;
     activities: [...activities.values()].sort((a, b) => order(a).localeCompare(order(b))),
     notices,
     events: events.sort((a, b) => `${a.date} ${a.start ?? ""}`.localeCompare(`${b.date} ${b.start ?? ""}`)),
+    days: marked.marks,
   };
   writePending(schedule, problems, loaded.skipped);
   const historyEvents = updateHistory(schedule.activities, month);
@@ -569,6 +572,8 @@ export function publicView(full: PublishedSchedule, groups: string[], month: str
     events: (full.events ?? []).filter(
       (e) => e.verification === "verified" && groups.includes(e.group) && e.date.slice(0, 7) <= last && (e.endDate ?? e.date).slice(0, 7) >= month,
     ),
+    // Dyżury i dni nieczynne w tych samych miesiącach.
+    days: (full.days ?? []).filter((d) => inMonth(d.date)),
   };
 }
 
@@ -588,6 +593,7 @@ export function calendarView(full: PublishedSchedule, groups: string[], month: s
     groups: view.groups,
     activities: view.activities.map((a) => ({ ...a, sources: [], reviewReasons: [], warnings: [] })),
     events: view.events ?? [],
+    days: view.days ?? [],
   };
 }
 

@@ -689,5 +689,193 @@
       "project": "Sensoplastyka",
       "tentative": false
     }
+  ],
+  "days": [
+    {
+      "date": "2026-12-23",
+      "kind": "duty",
+      "name": "Przerwa świąteczna",
+      "note": "Zgłoszenia do 16.12"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "closed",
+      "name": "Wigilia",
+      "note": null
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "closed",
+      "name": "Boże Narodzenie",
+      "note": null
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "closed",
+      "name": "Drugi dzień świąt",
+      "note": null
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "duty",
+      "name": "Przerwa świąteczna",
+      "note": "Zgłoszenia do 16.12"
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "duty",
+      "name": "Przerwa świąteczna",
+      "note": "Zgłoszenia do 16.12"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "duty",
+      "name": "Przerwa świąteczna",
+      "note": "Zgłoszenia do 16.12"
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "closed",
+      "name": "Dzień wolny",
+      "note": null
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "closed",
+      "name": "Nowy Rok",
+      "note": null
+    },
+    {
+      "date": "2027-01-04",
+      "kind": "duty",
+      "name": "Przerwa świąteczna",
+      "note": "Zgłoszenia do 16.12"
+    },
+    {
+      "date": "2027-01-05",
+      "kind": "duty",
+      "name": "Przerwa świąteczna",
+      "note": "Zgłoszenia do 16.12"
+    },
+    {
+      "date": "2027-01-06",
+      "kind": "closed",
+      "name": "Trzech Króli",
+      "note": null
+    },
+    {
+      "date": "2027-01-18",
+      "kind": "duty",
+      "name": "Ferie zimowe",
+      "note": null
+    },
+    {
+      "date": "2027-01-19",
+      "kind": "duty",
+      "name": "Ferie zimowe",
+      "note": null
+    },
+    {
+      "date": "2027-01-20",
+      "kind": "duty",
+      "name": "Ferie zimowe",
+      "note": null
+    },
+    {
+      "date": "2027-01-21",
+      "kind": "duty",
+      "name": "Ferie zimowe",
+      "note": null
+    },
+    {
+      "date": "2027-01-22",
+      "kind": "duty",
+      "name": "Ferie zimowe",
+      "note": null
+    },
+    {
+      "date": "2027-01-25",
+      "kind": "duty",
+      "name": "Ferie zimowe",
+      "note": null
+    },
+    {
+      "date": "2027-01-26",
+      "kind": "duty",
+      "name": "Ferie zimowe",
+      "note": null
+    },
+    {
+      "date": "2027-01-27",
+      "kind": "duty",
+      "name": "Ferie zimowe",
+      "note": null
+    },
+    {
+      "date": "2027-01-28",
+      "kind": "duty",
+      "name": "Ferie zimowe",
+      "note": null
+    },
+    {
+      "date": "2027-01-29",
+      "kind": "duty",
+      "name": "Ferie zimowe",
+      "note": null
+    },
+    {
+      "date": "2027-03-25",
+      "kind": "duty",
+      "name": "Wiosenna przerwa świąteczna",
+      "note": null
+    },
+    {
+      "date": "2027-03-26",
+      "kind": "duty",
+      "name": "Wiosenna przerwa świąteczna",
+      "note": null
+    },
+    {
+      "date": "2027-03-28",
+      "kind": "closed",
+      "name": "Wielkanoc",
+      "note": null
+    },
+    {
+      "date": "2027-03-29",
+      "kind": "closed",
+      "name": "Poniedziałek Wielkanocny",
+      "note": null
+    },
+    {
+      "date": "2027-03-30",
+      "kind": "duty",
+      "name": "Wiosenna przerwa świąteczna",
+      "note": null
+    },
+    {
+      "date": "2027-05-01",
+      "kind": "closed",
+      "name": "Święto Pracy",
+      "note": null
+    },
+    {
+      "date": "2027-05-03",
+      "kind": "closed",
+      "name": "Święto Konstytucji 3 Maja",
+      "note": null
+    },
+    {
+      "date": "2027-05-16",
+      "kind": "closed",
+      "name": "Zielone Świątki",
+      "note": null
+    },
+    {
+      "date": "2027-05-27",
+      "kind": "closed",
+      "name": "Boże Ciało",
+      "note": null
+    }
   ]
 }

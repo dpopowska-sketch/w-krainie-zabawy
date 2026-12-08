@@ -2,7 +2,7 @@
 // wybrane zajęcia (kody rodzajów zajęć jak w linku „moje=”). Wspólne dla funkcji Cloudflare
 // (functions/kalendarz/[plik].ts) i testów.
 import type { CalendarData } from "../../src/published.js";
-import { calendarEvent, icsCalendarText, schoolCalendarEvent, type CalendarEvent } from "./calendar.js";
+import { calendarEvent, dayMarkEvents, icsCalendarText, schoolCalendarEvent, type CalendarEvent } from "./calendar.js";
 import { activityKey, sameKind, shortCode } from "./selection.js";
 
 /** Stały adres strony na Cloudflare – tam działa funkcja składająca kalendarz (także dla podglądu lokalnego). */
@@ -21,7 +21,7 @@ export function selectionCodes(selected: string[]): string[] {
 
 /**
  * Kalendarz .ics grupy; null, gdy grupy nie ma w danych. Odwołane zajęcia zostają z dopiskiem
- * „ODWOŁANE:”, żeby rodzic zauważył zmianę. Wydarzenia grupy są zawsze – także w wariancie „moje”.
+ * „ODWOŁANE:”, żeby rodzic zauważył zmianę. Wydarzenia grupy, dyżury i dni nieczynne są zawsze – także w wariancie „moje”.
  */
 export function feedText(data: CalendarData, opts: { group: string; codes: string[] | null; now?: Date }): string | null {
   const group = data.groups.find((g) => g.id === opts.group);
@@ -41,6 +41,8 @@ export function feedText(data: CalendarData, opts: { group: string; codes: strin
     events.push(a.status === "cancelled" ? { ...e, title: `ODWOŁANE: ${e.title}`, cancelled: true } : e);
   }
   for (const e of data.events) if (e.group === group.id) events.push(schoolCalendarEvent(e, group.name, pageUrl));
+  // Dyżury i dni nieczynne – zawsze, także w wariancie „moje”.
+  events.push(...dayMarkEvents(data.days ?? [], group.name, pageUrl));
 
   const name = `${group.name} – ${codes ? "moje zajęcia" : "wszystkie zajęcia"}`;
   return icsCalendarText(events, opts.now, { name });

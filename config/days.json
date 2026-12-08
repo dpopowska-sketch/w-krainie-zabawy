@@ -1,0 +1,12 @@
+{
+  "duty": [
+    {
+      "name": "Przerwa świąteczna",
+      "dates": ["2026-12-23", "2026-12-28", "2026-12-29", "2026-12-30", "2027-01-04", "2027-01-05"],
+      "note": "Zgłoszenia do 16.12"
+    },
+    { "name": "Ferie zimowe", "from": "2027-01-18", "to": "2027-01-31" },
+    { "name": "Wiosenna przerwa świąteczna", "from": "2027-03-25", "to": "2027-03-30" }
+  ],
+  "closed": [{ "date": "2026-12-31", "name": "Dzień wolny" }]
+}

@@ -123,6 +123,19 @@ Kilka dni do wyboru („16.03 lub 17.03”) albo „do potwierdzenia” = wyciec
 z oznaczeniem „Termin do potwierdzenia” (przerywana ramka). Odczyty sprzed wersji z wycieczkami
 (`2026-11-04.1`) zostają ważne i są traktowane jak zwykłe wydarzenia.
 
+## Dyżury i dni wolne
+
+Plik `config/days.json` (edytuje się ręcznie, bez AI):
+
+- `duty` – dyżur w przedszkolu w czasie przerw w nauce w szkole: `dates` (konkretne dni, np. podane przez
+  przedszkole) albo okres `from`–`to`, z którego kod bierze tylko dni robocze bez świąt i dni wolnych.
+  `name` to nazwa przerwy, `note` – dopisek (np. termin zgłoszeń).
+- `closed` – dodatkowe dni, w które przedszkole jest nieczynne (np. 31.12). Święta ustawowe (także w weekend)
+  są dopisywane same (`src/holidays.ts`, ta sama lista co w jadłospisie).
+
+Na stronie: dyżur – szare paski, przedszkole nieczynne – przerywana czerwona ramka z nazwą święta,
+soboty i niedziele – osobny kolor. Te dni trafiają też do kalendarza w telefonie (święta w weekend nie).
+
 ## Jadłospis „Co dziś dobrego?”
 
 Drugi moduł strony (`#/jadlospis`, z datą: `#/jadlospis/2026-11-05`): jadłospis stołówki szkoły

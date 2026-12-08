@@ -1,7 +1,7 @@
 // „Dodaj do kalendarza”: link do Kalendarza Google i plik .ics (Apple, Outlook i inne).
 // Godziny w danych to czas polski – do pliku .ics trafiają w UTC, więc zgadzają się
 // niezależnie od strefy ustawionej w telefonie.
-import type { PublishedActivity, SchoolEvent } from "../../src/published.js";
+import type { DayMark, PublishedActivity, SchoolEvent } from "../../src/published.js";
 
 const TZ = "Europe/Warsaw";
 const PLACE = "Słoneczne Przedszkole w Żernicy";
@@ -96,6 +96,41 @@ export function schoolCalendarEvent(e: SchoolEvent, groupName: string, pageUrl: 
   const base = { uid: `${e.id}@w-krainie-zabawy`, title, description, location: trip ? "" : PLACE, date: e.date };
   if (!e.start) return { ...base, start: "00:00", end: "00:00", allDay: { endDate: e.endDate ?? e.date } };
   return { ...base, start: e.start, end: e.end ?? addMinutes(e.start, DEFAULT_MINUTES) };
+}
+
+/**
+ * Dyżury i dni nieczynne jako wpisy całodniowe. Kolejne dni z tym samym oznaczeniem łączymy w jeden wpis
+ * (28–30.12). Święta w weekend pomijamy – w kalendarzu telefonu nic nie wnoszą.
+ */
+export function dayMarkEvents(marks: DayMark[], groupName: string, pageUrl: string): CalendarEvent[] {
+  const weekday = (iso: string) => ![0, 6].includes(new Date(`${iso}T12:00:00Z`).getUTCDay());
+  const next = (iso: string) => {
+    const d = new Date(`${iso}T12:00:00Z`);
+    d.setUTCDate(d.getUTCDate() + 1);
+    return d.toISOString().slice(0, 10);
+  };
+  const runs: { first: DayMark; last: string }[] = [];
+  for (const m of [...marks].filter((m) => weekday(m.date)).sort((a, b) => a.date.localeCompare(b.date))) {
+    const run = runs.at(-1);
+    if (run && run.first.kind === m.kind && run.first.name === m.name && next(run.last) === m.date) run.last = m.date;
+    else runs.push({ first: m, last: m.date });
+  }
+  return runs.map(({ first: m, last }) => {
+    const duty = m.kind === "duty";
+    const description = [duty ? m.name : `${m.name} – przedszkole nieczynne.`, m.note, `Grupa: ${groupName}`, `Aktualny harmonogram: ${pageUrl}`]
+      .filter(Boolean)
+      .join("\n");
+    return {
+      uid: `${duty ? "dyzur" : "nieczynne"}-${m.date}@w-krainie-zabawy`,
+      title: duty ? `Dyżur w przedszkolu (${groupName})` : `Przedszkole nieczynne: ${m.name} (${groupName})`,
+      description,
+      location: duty ? PLACE : "",
+      date: m.date,
+      start: "00:00",
+      end: "00:00",
+      allDay: { endDate: last },
+    };
+  });
 }
 
 /** „2026-11-05” → „20261106” (dzień później – koniec całodniowego wydarzenia jest wyłączny). */

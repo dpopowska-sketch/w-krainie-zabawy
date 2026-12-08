@@ -78,6 +78,19 @@ export interface SchoolEvent {
   tentative?: boolean;
 }
 
+/**
+ * Oznaczenie dnia w kalendarzu: duty = dyżur w przedszkolu (przerwa w nauce w szkole),
+ * closed = przedszkole nieczynne (święto albo dodatkowy dzień wolny). Dla wszystkich grup.
+ */
+export interface DayMark {
+  date: string;
+  kind: "duty" | "closed";
+  /** Nazwa przerwy („Ferie zimowe”) albo święta („Wigilia”). */
+  name: string;
+  /** Dopisek, np. „Zgłoszenia do 16.12”. */
+  note: string | null;
+}
+
 export interface PublishedSchedule {
   sourcePage: string;
   groups: { id: string; name: string }[];
@@ -85,6 +98,8 @@ export interface PublishedSchedule {
   notices: Notice[];
   /** Opcjonalne – starsze dane (np. w testach) go nie mają. */
   events?: SchoolEvent[];
+  /** Dyżury i dni nieczynne (opcjonalne – starsze dane ich nie mają). */
+  days?: DayMark[];
 }
 
 /** Dane subskrypcji „Kalendarz w telefonie” (data/published/calendar.json): od bieżącego miesiąca do czerwca, bez komunikatów. */
@@ -92,6 +107,7 @@ export interface CalendarData {
   groups: { id: string; name: string }[];
   activities: PublishedActivity[];
   events: SchoolEvent[];
+  days?: DayMark[];
 }
 
 // ── Jadłospis „Co dziś dobrego?” (data/menu/) ──

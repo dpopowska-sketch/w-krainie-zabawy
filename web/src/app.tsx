@@ -1,6 +1,6 @@
 import { createContext, type ComponentChildren } from "preact";
 import { useContext, useEffect, useMemo, useRef, useState } from "preact/hooks";
-import type { Notice, PublishedActivity, PublishedSchedule, SchoolEvent, SyncStatus } from "../../src/published";
+import type { DayMark, Notice, PublishedActivity, PublishedSchedule, SchoolEvent, SyncStatus } from "../../src/published";
 import {
   calendarEvent,
   googleCalendarUrl,
@@ -12,6 +12,7 @@ import {
 import {
   calendarGrid,
   currentMonth,
+  dateList,
   dayMonth,
   daysBetween,
   formatCheck,
@@ -39,6 +40,8 @@ import {
   CancelIcon,
   CheckIcon,
   ChevronIcon,
+  ClosedIcon,
+  DutyIcon,
   FlagIcon,
   InfoIcon,
   KNOWN_KINDS,
@@ -100,8 +103,17 @@ interface DayItem {
   movedAway: boolean;
 }
 
-/** Wpis dnia: zajęcia projektu albo wydarzenie w grupie. */
-type DayEntry = DayItem | { event: SchoolEvent };
+/** Wpis dnia: zajęcia projektu, wydarzenie w grupie albo oznaczenie dnia (dyżur, przedszkole nieczynne). */
+type DayEntry = DayItem | { event: SchoolEvent } | { mark: DayMark };
+
+function markOf(items: DayEntry[] | undefined): DayMark | null {
+  return items?.find((i): i is { mark: DayMark } => "mark" in i)?.mark ?? null;
+}
+
+/** Sobota albo niedziela. */
+function isWeekendDay(iso: string): boolean {
+  return [0, 6].includes(new Date(`${iso}T12:00:00Z`).getUTCDay());
+}
 
 /** Zmiany wykryte po podmianie pliku tabeli na stronie przedszkola. */
 const SCHEDULE_CHANGE: Record<NonNullable<PublishedActivity["scheduleChange"]>["kind"], string> = {
@@ -554,9 +566,17 @@ function tripKey(e: SchoolEvent): string {
 }
 
 /** Wpisy dni jednego miesiąca: wydarzenia (zawsze) i zajęcia przepuszczone przez `keep` (wybór „Moje”). */
-function buildByDay(activities: PublishedActivity[], events: SchoolEvent[], prefix: string, keep: (a: PublishedActivity) => boolean): Map<string, DayEntry[]> {
+function buildByDay(
+  activities: PublishedActivity[],
+  events: SchoolEvent[],
+  marks: DayMark[],
+  prefix: string,
+  keep: (a: PublishedActivity) => boolean,
+): Map<string, DayEntry[]> {
   const map = new Map<string, DayEntry[]>();
   const add = (day: string, item: DayEntry) => map.set(day, [...(map.get(day) ?? []), item]);
+  // Dyżur i dni nieczynne – zawsze, niezależnie od wyboru „Moje zajęcia”.
+  for (const m of marks) if (m.date.startsWith(prefix)) add(m.date, { mark: m });
   // Wydarzenia w grupie zawsze – niezależnie od wyboru w „Moich zajęciach”; wielodniowe w każdym dniu.
   for (const e of events) for (const day of daysBetween(e.date, e.endDate ?? e.date)) if (day.startsWith(prefix)) add(day, { event: e });
   for (const a of activities) {
@@ -567,8 +587,9 @@ function buildByDay(activities: PublishedActivity[], events: SchoolEvent[], pref
       add(a.previous.date, { activity: a, movedAway: true });
     }
   }
-  // Wycieczki, potem wydarzenia na początku dnia, potem zajęcia według godziny.
-  const startOf = (i: DayEntry) => ("event" in i ? (i.event.kind === "trip" ? "" : "0") : ((i.movedAway ? i.activity.previous?.start : i.activity.start) ?? "99:99"));
+  // Oznaczenie dnia, wycieczki, potem wydarzenia na początku dnia, potem zajęcia według godziny.
+  const startOf = (i: DayEntry) =>
+    "mark" in i ? "" : "event" in i ? (i.event.kind === "trip" ? "!" : "0") : ((i.movedAway ? i.activity.previous?.start : i.activity.start) ?? "99:99");
   for (const items of map.values()) items.sort((x, y) => startOf(x).localeCompare(startOf(y)));
   return new Map([...map.entries()].sort(([a], [b]) => a.localeCompare(b)));
 }
@@ -689,13 +710,14 @@ function GroupPage(props: {
   const mine = (a: PublishedActivity) => selection !== null && isSelected(selection, a);
 
   const allGroupEvents = useMemo(() => (schedule.events ?? []).filter((e) => e.group === group), [schedule, group]);
+  const dayMarks = schedule.days ?? [];
   const keep = (a: PublishedActivity) => !filtering || isSelected(selection!, a);
-  const byDay = useMemo(() => buildByDay(allGroupActivities, allGroupEvents, prefix, keep), [allGroupActivities, allGroupEvents, filtering, selection, prefix]);
+  const byDay = useMemo(() => buildByDay(allGroupActivities, allGroupEvents, dayMarks, prefix, keep), [allGroupActivities, allGroupEvents, dayMarks, filtering, selection, prefix]);
   // Powitanie („Dziś…”, „Jutro…”) zawsze dotyczy bieżącego miesiąca, niezależnie od oglądanego.
   const currentPrefix = monthKey(props.month);
   const todayByDay = useMemo(
-    () => (currentPrefix === prefix ? byDay : buildByDay(allGroupActivities, allGroupEvents, currentPrefix, keep)),
-    [byDay, allGroupActivities, allGroupEvents, filtering, selection, prefix, currentPrefix],
+    () => (currentPrefix === prefix ? byDay : buildByDay(allGroupActivities, allGroupEvents, dayMarks, currentPrefix, keep)),
+    [byDay, allGroupActivities, allGroupEvents, dayMarks, filtering, selection, prefix, currentPrefix],
   );
 
   // Wszystkie komunikaty ze strony przedszkola z całego miesiąca – także o minionych dniach i o innych grupach
@@ -715,6 +737,9 @@ function GroupPage(props: {
     events: groupEvents.filter((e) => e.kind !== "trip").length,
     trips: new Set(groupEvents.filter((e) => e.kind === "trip").map(tripKey)).size,
     cancelled: groupActivities.filter((a) => a.status === "cancelled" && a.date.startsWith(prefix)).length,
+    duty: dayMarks.filter((m) => m.kind === "duty" && m.date.startsWith(prefix)).length,
+    // Dni wolne liczymy tylko w tygodniu – niedziela wielkanocna nic rodzicom nie zmienia.
+    closed: dayMarks.filter((m) => m.kind === "closed" && m.date.startsWith(prefix) && !isWeekendDay(m.date)).length,
     noPlan,
   };
 
@@ -825,6 +850,7 @@ function GroupPage(props: {
           )}
           {groupEvents.some((e) => e.kind !== "trip") && <EventsCard events={groupEvents.filter((e) => e.kind !== "trip")} />}
           {trips.length > 0 && <TripsCard trips={trips} onPick={goToDay} />}
+          <DaysCard marks={dayMarks} prefix={prefix} />
           {types.length > 0 && (
             <MyActivitiesCard
               types={types}
@@ -857,7 +883,7 @@ function MonthBar(props: {
   months: Month[];
   marks: Map<string, { events: boolean; trips: boolean }>;
   onMonth: (m: Month) => void;
-  summary: { activities: number; events: number; trips: number; cancelled: number; noPlan: boolean };
+  summary: { activities: number; events: number; trips: number; cancelled: number; duty: number; closed: number; noPlan: boolean };
   view: View;
   setView: (v: View) => void;
   filtering: boolean;
@@ -866,12 +892,14 @@ function MonthBar(props: {
   onMine: () => void;
   onEdit: () => void;
 }) {
-  const { activities, events, trips, cancelled, noPlan } = props.summary;
+  const { activities, events, trips, cancelled, duty, closed, noPlan } = props.summary;
   const parts = [
     !noPlan && `${activities} ${plural(activities, "zajęcia dodatkowe", "zajęcia dodatkowe", "zajęć dodatkowych")}`,
     events > 0 && `${events} ${plural(events, "wydarzenie", "wydarzenia", "wydarzeń")} w grupie`,
     trips > 0 && `${trips} ${plural(trips, "wycieczka", "wycieczki", "wycieczek")}`,
     cancelled > 0 && `${cancelled} ${plural(cancelled, "odwołane", "odwołane", "odwołanych")}`,
+    duty > 0 && `${duty} ${plural(duty, "dzień dyżuru", "dni dyżuru", "dni dyżuru")}`,
+    closed > 0 && `${closed} ${plural(closed, "dzień wolny", "dni wolne", "dni wolnych")}`,
     noPlan && "plan zajęć dodatkowych jeszcze nieopublikowany",
   ].filter(Boolean);
   const key = monthKey(props.month);
@@ -1137,15 +1165,34 @@ function Greeting(props: { byDay: Map<string, DayEntry[]>; groupName: string; gr
   // Odwołanych zajęć nie pokazujemy w powitaniu – są na liście i w kalendarzu.
   const shown = (count ? todays : next ? activitiesOn(next) : []).filter((i) => i.activity.status !== "cancelled");
   const tomorrowEvent = props.groupEvents.find((e) => e.date <= tomorrow && (e.endDate ?? e.date) >= tomorrow);
+  const todayMark = markOf(props.byDay.get(today));
+  const tomorrowMark = markOf(props.byDay.get(tomorrow));
 
   const headline =
-    count === 0
+    todayMark?.kind === "closed"
+      ? `Dzień dobry! Dziś przedszkole jest nieczynne – ${todayMark.name}.`
+      : count === 0 && todayMark?.kind === "duty"
+        ? "Dzień dobry! Dziś w przedszkolu jest dyżur."
+        : count === 0
       ? "Dzień dobry! Dziś nie ma zajęć dodatkowych."
       : count === 1
         ? "Dzień dobry! Dziś dzieci czekają jedne zajęcia."
         : `Dzień dobry! Dziś dzieci ${plural(count, "czekają", "czekają", "czeka")} ${count} ${plural(count, "zajęcia", "zajęcia", "zajęć")}.`;
 
-  const reminder = tomorrowEvent && (
+  // Jutro bez wydarzenia: przypomnienie o dyżurze albo o dniu nieczynnym (w tygodniu).
+  const markReminder = !tomorrowEvent && tomorrowMark && (tomorrowMark.kind === "duty" || !isWeekendDay(tomorrow)) && (
+    <div class="reminder">
+      <span class={`event-tile mark-tile mark-tile-${tomorrowMark.kind}`}>{tomorrowMark.kind === "duty" ? <DutyIcon /> : <ClosedIcon />}</span>
+      <span class="reminder-text">
+        <strong>
+          Jutro, {dayMonth(tomorrow)}: {tomorrowMark.kind === "duty" ? "dyżur w przedszkolu" : `przedszkole nieczynne – ${tomorrowMark.name}`}.
+        </strong>{" "}
+        {tomorrowMark.kind === "duty" ? [tomorrowMark.name, tomorrowMark.note].filter(Boolean).join(" · ") : ""}
+      </span>
+    </div>
+  );
+
+  const reminder = markReminder || (tomorrowEvent && (
     <div class="reminder">
       <span class="event-tile">
         <FlagIcon />
@@ -1159,7 +1206,7 @@ function Greeting(props: { byDay: Map<string, DayEntry[]>; groupName: string; gr
       </span>
       <AddToCalendar event={schoolCalendarEvent(tomorrowEvent, props.groupName, pageUrl())} label={tomorrowEvent.title} />
     </div>
-  );
+  ));
 
   return (
     <section class="panel greeting" aria-labelledby="greeting-title">
@@ -1213,10 +1260,15 @@ function WeekList({ byDay, ctx }: { byDay: Map<string, DayEntry[]>; ctx: CardCon
         const weekEvents = all.flatMap((i) => ("event" in i ? [i.event] : []));
         const evs = new Set(weekEvents.filter((e) => e.kind !== "trip").map((e) => e.id)).size;
         const trips = new Set(weekEvents.filter((e) => e.kind === "trip").map(tripKey)).size;
+        const weekMarks = all.flatMap((i) => ("mark" in i ? [i.mark] : []));
+        const dutyDays = weekMarks.filter((m) => m.kind === "duty").length;
+        const closedDays = weekMarks.filter((m) => m.kind === "closed" && !isWeekendDay(m.date)).length;
         const countLabel = [
           acts && `${acts} ${plural(acts, "termin", "terminy", "terminów")}`,
           evs && `${evs} ${plural(evs, "wydarzenie", "wydarzenia", "wydarzeń")}`,
           trips && `${trips} ${plural(trips, "wycieczka", "wycieczki", "wycieczek")}`,
+          dutyDays && "dyżur",
+          closedDays && `${closedDays} ${plural(closedDays, "dzień wolny", "dni wolne", "dni wolnych")}`,
         ]
           .filter(Boolean)
           .join(" · ");
@@ -1251,7 +1303,9 @@ function DayBlock({ day, items, ctx }: { day: string; items: DayEntry[]; ctx: Ca
         {day === today && <span class="today-badge">dziś</span>}
       </div>
       <ul class="day-items">
-        {items.map((item) => ("event" in item ? <EventRow event={item.event} ctx={ctx} /> : <ActivityRow item={item} ctx={ctx} />))}
+        {items.map((item) =>
+          "mark" in item ? <MarkRow mark={item.mark} /> : "event" in item ? <EventRow event={item.event} ctx={ctx} /> : <ActivityRow item={item} ctx={ctx} />,
+        )}
       </ul>
     </section>
   );
@@ -1394,6 +1448,70 @@ function ActivityDetails({ activity: a }: { activity: PublishedActivity }) {
         )}
       </ul>
     </details>
+  );
+}
+
+/** Dyżur w przedszkolu albo dzień, gdy przedszkole jest nieczynne – cały dzień, dla wszystkich dzieci. */
+function MarkRow({ mark }: { mark: DayMark }) {
+  const duty = mark.kind === "duty";
+  return (
+    <li class={`row mark mark-${mark.kind}`}>
+      {/* W kolumnie godziny nic – na komputerze „cały dzień” nachodziłby na nazwę dnia. */}
+      <span class="row-time" />
+      <span class={`tile mark-tile mark-tile-${mark.kind}`} aria-hidden="true">
+        {duty ? <DutyIcon size={20} /> : <ClosedIcon size={20} />}
+      </span>
+      <div class="row-body">
+        <span class="row-time-inline">cały dzień</span>
+        <div class="row-title-line">
+          <span class="row-title">{duty ? "Dyżur w przedszkolu" : "Przedszkole nieczynne"}</span>
+        </div>
+        <span class="row-details">{duty ? [mark.name, mark.note].filter(Boolean).join(" · ") : mark.name}</span>
+      </div>
+      <div class="row-actions">
+        <span class="action-spacer" />
+        <span class="action-spacer mine-spacer" />
+      </div>
+    </li>
+  );
+}
+
+/** Najbliższe dyżury (według przerw) i dni nieczynne w oglądanym miesiącu (w tygodniu). */
+function DaysCard({ marks, prefix }: { marks: DayMark[]; prefix: string }) {
+  const today = todayIso();
+  const duty: { name: string; note: string | null; dates: string[] }[] = [];
+  for (const m of marks) {
+    if (m.kind !== "duty" || m.date < today) continue;
+    const group = duty.find((d) => d.name === m.name);
+    if (group) group.dates.push(m.date);
+    else duty.push({ name: m.name, note: m.note, dates: [m.date] });
+  }
+  const closed = marks.filter((m) => m.kind === "closed" && m.date >= today && m.date.startsWith(prefix) && !isWeekendDay(m.date));
+  if (!duty.length && !closed.length) return null;
+  return (
+    <div class="panel days-card">
+      <div class="panel-head">
+        <h2>Dyżury i dni wolne</h2>
+        <span class="muted">Dyżur w czasie przerw w nauce w szkole</span>
+      </div>
+      <ul class="days-list">
+        {duty.map((d) => (
+          <li class="days-item days-duty">
+            <strong>{dateList(d.dates)}</strong>
+            <span>
+              Dyżur · {d.name}
+              {d.note ? ` · ${d.note}` : ""}
+            </span>
+          </li>
+        ))}
+        {closed.map((m) => (
+          <li class="days-item days-closed">
+            <strong>{dayMonth(m.date)}</strong>
+            <span>Przedszkole nieczynne · {m.name}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
   );
 }
 
@@ -1758,6 +1876,9 @@ function CalendarGrid(props: {
   const anyEvent = allEvents.some((i) => i.event.kind !== "trip");
   const anyTrip = allEvents.some((i) => i.event.kind === "trip");
   const anyTentative = allEvents.some((i) => i.event.kind === "trip" && i.event.tentative);
+  const dayMarksShown = [...props.byDay.values()].map(markOf).filter((m): m is DayMark => m !== null);
+  const anyDuty = dayMarksShown.some((m) => m.kind === "duty");
+  const anyClosed = dayMarksShown.some((m) => m.kind === "closed");
 
   return (
     <div class={`calendar-wrap${props.big ? " big" : ""}`}>
@@ -1776,10 +1897,12 @@ function CalendarGrid(props: {
           // Pewna wycieczka barwi cały dzień; sama wycieczka do potwierdzenia – przerywana ramka.
           const tripClass = dayTrips.some((i) => !i.event.tentative) ? " trip" : dayTrips.length ? " trip-tentative" : "";
           const acts = items.filter((i): i is DayItem => "activity" in i);
+          const mark = markOf(items);
           const weekend = index % 7 >= 5;
           const label = `${formatDay(day)}${
             items.length
               ? `: ${[
+                  mark && (mark.kind === "duty" ? "dyżur w przedszkolu" : `${mark.name}, przedszkole nieczynne`),
                   dayTrips.length &&
                     `${dayTrips.length === 1 ? "wycieczka" : `${dayTrips.length} ${plural(dayTrips.length, "wycieczka", "wycieczki", "wycieczek")}`}${
                       tripClass === " trip-tentative" ? " (do potwierdzenia)" : ""
@@ -1794,7 +1917,7 @@ function CalendarGrid(props: {
           return (
             <button
               type="button"
-              class={`cal-cell${day === today ? " today" : ""}${day === props.selected ? " selected" : ""}${items.length ? " has" : ""}${weekend ? " weekend" : ""}${day < today ? " past" : ""}${tripClass}`}
+              class={`cal-cell${day === today ? " today" : ""}${day === props.selected ? " selected" : ""}${items.length ? " has" : ""}${weekend ? " weekend" : ""}${day < today ? " past" : ""}${tripClass}${mark ? ` ${mark.kind}` : ""}`}
               aria-label={label}
               aria-pressed={props.selected ? day === props.selected : undefined}
               disabled={items.length === 0}
@@ -1810,6 +1933,13 @@ function CalendarGrid(props: {
               </span>
               {props.big && (
                 <span class="pills" aria-hidden="true">
+                  {mark?.kind === "duty" && (
+                    <span class="pill pill-duty">
+                      <DutyIcon size={13} />
+                      Dyżur
+                    </span>
+                  )}
+                  {mark?.kind === "closed" && <span class="cal-holiday">{mark.name}</span>}
                   {dayTrips.map((e) => (
                     <span class="pill pill-trip">
                       <BusIcon size={13} />
@@ -1832,6 +1962,22 @@ function CalendarGrid(props: {
         })}
       </div>
       <div class="legend legend-dots">
+        {anyDuty && (
+          <span class="legend-item">
+            <span class="legend-duty" />
+            Dyżur w przedszkolu
+          </span>
+        )}
+        {anyClosed && (
+          <span class="legend-item">
+            <span class="legend-closed" />
+            Święto, przedszkole nieczynne
+          </span>
+        )}
+        <span class="legend-item">
+          <span class="legend-weekend" />
+          Sobota i niedziela
+        </span>
         {anyTrip && (
           <span class="legend-item legend-strong">
             <span class="mark-trip" />
@@ -1871,6 +2017,22 @@ function CalendarGrid(props: {
       </div>
       {props.big && (
         <div class="legend legend-pills">
+          {anyDuty && (
+            <span class="legend-item">
+              <span class="legend-duty" />
+              dyżur w przedszkolu
+            </span>
+          )}
+          {anyClosed && (
+            <span class="legend-item">
+              <span class="legend-closed" />
+              święto, przedszkole nieczynne
+            </span>
+          )}
+          <span class="legend-item">
+            <span class="legend-weekend" />
+            sobota i niedziela
+          </span>
           {anyTrip && (
             <span class="legend-item">
               <span class="pill pill-trip">

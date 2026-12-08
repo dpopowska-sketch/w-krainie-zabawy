@@ -183,3 +183,16 @@ export function formatMonthShort(m: Month): string {
 export function formatMonthGenitive(m: Month): string {
   return new Intl.DateTimeFormat("pl-PL", { day: "numeric", month: "long", timeZone: "UTC" }).format(utcNoon(`${monthKey(m)}-01`)).replace(/^\d+\s*/, "");
 }
+
+/** Lista dni → „23.12, 28–30.12, 4–5.01” (kolejne dni łączone; przez granicę miesiąca: „30.12–1.01”). */
+export function dateList(dates: string[]): string {
+  const runs: [string, string][] = [];
+  for (const d of [...new Set(dates)].sort()) {
+    const run = runs.at(-1);
+    if (run && addDays(run[1], 1) === d) run[1] = d;
+    else runs.push([d, d]);
+  }
+  return runs
+    .map(([a, b]) => (a === b ? dayMonth(a) : a.slice(0, 7) === b.slice(0, 7) ? `${Number(a.slice(8))}–${dayMonth(b)}` : `${dayMonth(a)}–${dayMonth(b)}`))
+    .join(", ");
+}

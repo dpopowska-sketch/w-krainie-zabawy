@@ -2990,3 +2990,166 @@ button.freshness {
     grid-auto-columns: 52px;
   }
 }
+
+/* ═══ Dyżur, dni nieczynne, weekendy ═══
+ * Dyżur: szare ukośne paski. Przedszkole nieczynne (święto, dzień wolny): przerwana czerwona ramka.
+ * Sobota i niedziela: własny kolor tła i daty. Na końcu pliku, żeby wygrać z regułami wyglądów. */
+:root,
+:root[data-theme="nowoczesny"] {
+  --duty-bg: repeating-linear-gradient(135deg, #e3e7ea 0 6px, #f4f6f7 6px 12px);
+  --duty-fg: #26343c;
+  --duty-tile-bg: #2b3440;
+  --duty-tile-fg: #ffffff;
+  --closed-line: #d99a91;
+  --closed-fg: #b42318;
+  --closed-tile-bg: #fdf1ef;
+  --weekend-bg: #eceef1;
+  --weekend-fg: #2347d8;
+}
+:root[data-theme="przyjazny"] {
+  --duty-tile-bg: #ffffff;
+  --duty-tile-fg: #26343c;
+  --weekend-bg: #dcebe7;
+  --weekend-fg: #1f5c55;
+}
+
+:root .cal-head.weekend {
+  color: var(--weekend-fg);
+  font-weight: 600;
+}
+:root .calendar-wrap .cal-cell.weekend:not(.empty):not(.selected) {
+  background: var(--weekend-bg);
+  color: var(--weekend-fg);
+}
+:root .calendar-wrap .cal-cell.duty:not(.empty):not(.selected) {
+  background: var(--duty-bg);
+  color: var(--duty-fg);
+}
+:root .calendar-wrap .cal-cell.closed:not(.empty):not(.selected) {
+  background: var(--surface);
+  color: var(--closed-fg);
+}
+:root .calendar-wrap .cal-cell.closed:not(.empty) {
+  outline: 2px dashed var(--closed-line);
+  outline-offset: -2px;
+}
+.pill.pill-duty {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: #ffffff;
+  color: var(--duty-fg);
+}
+.cal-holiday {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--closed-fg);
+}
+
+/* Lista i wybrany dzień */
+:root .row.mark-duty {
+  background: var(--duty-bg);
+}
+:root .row.mark-closed {
+  background: var(--surface);
+  outline: 2px dashed var(--closed-line);
+  outline-offset: -2px;
+}
+.row.mark .row-time {
+  font-family: var(--font);
+  font-size: 13px;
+  color: var(--muted);
+}
+.row.mark-duty .row-title,
+.row.mark-duty .row-details {
+  color: var(--duty-fg);
+}
+.row.mark-closed .row-title {
+  color: var(--closed-fg);
+  font-weight: 600;
+}
+.row.mark-duty .row-title {
+  font-weight: 600;
+}
+:root .mark-tile-duty {
+  background: var(--duty-tile-bg);
+  color: var(--duty-tile-fg);
+}
+:root .mark-tile-closed {
+  background: var(--closed-tile-bg);
+  color: var(--closed-fg);
+}
+.mark-tile {
+  width: var(--tile);
+  height: var(--tile);
+  border-radius: var(--radius-tile);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* Legenda */
+.legend-duty,
+.legend-closed,
+.legend-weekend {
+  width: 22px;
+  height: 14px;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+.legend-duty {
+  background: var(--duty-bg);
+  box-shadow: inset 0 0 0 1px #d5dae0;
+}
+.legend-closed {
+  box-sizing: border-box;
+  border: 2px dashed var(--closed-line);
+}
+.legend-weekend {
+  background: var(--weekend-bg);
+}
+
+/* Karta „Dyżury i dni wolne” */
+.days-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.days-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 10px 12px;
+  border-radius: calc(var(--radius-card) - 4px);
+  font-size: 13px;
+  line-height: 1.4;
+}
+.days-item strong {
+  font-size: 14px;
+  font-weight: 600;
+}
+.days-duty {
+  background: var(--duty-bg);
+  color: var(--duty-fg);
+}
+.days-closed {
+  outline: 2px dashed var(--closed-line);
+  outline-offset: -2px;
+  color: var(--text-2);
+}
+.days-closed strong {
+  color: var(--closed-fg);
+}
+
+/* Dłuższe podsumowanie miesiąca (dyżury, dni wolne) zawija się pod nazwą, strzałki zostają w linii. */
+@media (min-width: 721px) {
+  :root[data-theme="przyjazny"] .month-nav .month-name {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+}

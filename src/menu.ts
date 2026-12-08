@@ -12,6 +12,7 @@ import { download, fetchChecked, sha256 } from "./discover.js";
 import { notify, type NotifyItem } from "./notify.js";
 import type { MealKey, MenuDay, MenuIndex, MenuItem, MenuMeal, MenuStatus, MenuWeek } from "./published.js";
 import { MenuExtraction, type MenuExtractionRecord } from "./schema.js";
+import { isPolishHoliday } from "./holidays.js";
 
 export const PROMPT_VERSION = "2026-11-09.1";
 const RUNS = ["a", "b"] as const;
@@ -84,34 +85,8 @@ export function warsawNow(now: Date): { date: string; hour: number } {
   return { date: `${get("year")}-${get("month")}-${get("day")}`, hour: Number(get("hour")) };
 }
 
-/** Wielkanoc (algorytm Meeusa/Jonesa/Butchera). */
-function easter(year: number): string {
-  const a = year % 19;
-  const b = Math.floor(year / 100);
-  const c = year % 100;
-  const d = Math.floor(b / 4);
-  const e = b % 4;
-  const f = Math.floor((b + 8) / 25);
-  const g = Math.floor((b - f + 1) / 3);
-  const h = (19 * a + b - d - g + 15) % 30;
-  const i = Math.floor(c / 4);
-  const k = c % 4;
-  const l = (32 + 2 * e + 2 * i - h - k) % 7;
-  const m = Math.floor((a + 11 * h + 22 * l) / 451);
-  const month = Math.floor((h + l - 7 * m + 114) / 31);
-  const day = ((h + l - 7 * m + 114) % 31) + 1;
-  return `${year}-${String(month).padStart(2, "0")}-${String(day).padStart(2, "0")}`;
-}
-
-/** Święta ustawowe w Polsce, które mogą wypaść w dzień roboczy (od 2025 r. także Wigilia). */
-export function isPolishHoliday(iso: string): boolean {
-  const year = Number(iso.slice(0, 4));
-  const fixed = ["01-01", "01-06", "05-01", "05-03", "08-15", "11-01", "11-11", "12-25", "12-26"];
-  if (year >= 2025) fixed.push("12-24");
-  if (fixed.includes(iso.slice(5))) return true;
-  const e = easter(year);
-  return iso === addDays(e, 1) || iso === addDays(e, 60); // Poniedziałek Wielkanocny, Boże Ciało
-}
+// Święta: src/holidays.ts (wspólne z oznaczeniami w kalendarzu).
+export { isPolishHoliday };
 
 // ── Kiedy sprawdzać ──
 
