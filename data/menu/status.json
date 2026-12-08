@@ -1,14 +1,14 @@
 {
-  "lastChecked": "2026-12-07T18:06:23.130Z",
-  "lastSuccess": "2026-12-07T18:06:23.130Z",
-  "lastDataChange": "2026-12-01T07:14:55.381Z",
+  "lastChecked": "2026-12-08T19:14:32.557Z",
+  "lastSuccess": "2026-12-08T19:14:32.557Z",
+  "lastDataChange": "2026-12-08T19:14:32.557Z",
   "errors": [],
   "menuPageUrl": "https://zspzernica.pilchowice.pl/stolowka/",
   "allergenDocUrl": "https://zspzernica.pilchowice.pl/wp-content/uploads/2025/06/Substancje-lub-produkty-powodujace-alergie-lub-reakcje-nietolerancji.pdf",
   "currentSource": {
-    "url": "https://zspzernica.pilchowice.pl/wp-content/uploads/2026/11/Jadlospis-30_11_04_12-26r-1.pdf",
-    "sha256": "4555152462920b57eb38335e8ba87221ee8874d8ddbb32845b99b56d589eece0",
-    "weekStart": "2026-11-30"
+    "url": "https://zspzernica.pilchowice.pl/wp-content/uploads/2026/12/Jadlospis-07_12_11_12-26r-1.pdf",
+    "sha256": "ca81e41b3253030701f4bc93729b33abcd7bb7288449b5cf8f1d90d22bdbfdb0",
+    "weekStart": "2026-12-07"
   },
-  "waitingForNew": true
+  "waitingForNew": false
 }
