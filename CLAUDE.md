@@ -49,18 +49,11 @@ wydarzenia grupy i jadłospis („Co dziś dobrego?”, ze stołówki szkoły: z
 - Synchronizacja (`.github/workflows/sync.yml`) działa co godzinę od 7:00 do 17:00 czasu polskiego
   i po każdym pushu do `main`. Jadłospis ma osobny `menu.yml`.
 
-## Otwarte sprawy (stan na 08.12.2026)
+## Otwarte sprawy (stan na 09.12.2026)
 
 Po powrocie do projektu zacznij od tej listy. Przed przerwą zaktualizuj ją.
 
-- **Ostatnio zrobione:** dyżury, dni nieczynne i weekendy w kalendarzu (commit `36f022b`,
-  już na stronie). Wyglądu tej zmiany w przeglądarce nie potwierdzono w obu wyglądach i na telefonie.
-- **Niescalone wersje próbne:** zdecydować, czy scalić, czy usunąć gałąź.
-  - `moje-zajecia` (30.10): wybór rodzajów zajęć dziecka,
-  - `neutralne-przyciski` (03.11): neutralne przyciski zamiast czerwonych,
-  - `claude/WPC-3/zmiana-przycisku-aktualne` i `claude/WPC-4/przycisk-aktualne` (09.11): dwie wersje
-    tej samej zmiany przycisku „Aktualne”, wybrać jedną.
-- **Do weryfikacji (`review/pending.md`):** 30 terminów z października czeka na decyzję w
-  `review/decisions.yaml`. Najczęściej chodzi o datę spoza miesiąca harmonogramu albo o miesiąc ustalony z daty
-  wgrania pliku.
 - **Do rozważenia:** żeby `sync.yml` i `menu.yml` nie publikowały strony w tym samym momencie.
+
+Nie przypominaj o wpisach w `review/pending.md` z minionych miesięcy ani o starych gałęziach
+z wersjami próbnymi sprzed grudnia: są nieaktualne.
