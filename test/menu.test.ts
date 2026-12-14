@@ -92,7 +92,10 @@ test("harmonogram sprawdzeń (czas polski)", () => {
   assert.equal(shouldCheck(at("10:10"), "2026-11-05T08:30:00Z", false).run, true, "11:10 – nowe okno");
   assert.equal(shouldCheck(at("10:10"), "2026-11-05T08:30:00Z", true).run, false, "jest jadłospis – tylko 9:00 i 15:00");
   assert.equal(shouldCheck(at("14:20"), "2026-11-05T08:30:00Z", true).run, true, "15:20 – sprawdzenie korekt");
-  assert.equal(shouldCheck(at("06:00"), null, false).run, false, "7:00 – za wcześnie");
+  assert.equal(shouldCheck(at("06:00"), null, false).run, true, "7:00 – pierwsze sprawdzenie dnia");
+  assert.equal(shouldCheck(at("05:30"), null, false).run, false, "6:30 – za wcześnie");
+  assert.equal(shouldCheck(at("15:30"), "2026-11-05T12:10:00Z", false).run, true, "16:30 – okno 15:00, ostatnio sprawdzone o 13:10");
+  assert.equal(shouldCheck(at("16:10"), null, false).run, false, "17:10 – po godzinach pracy szkoły");
   assert.equal(shouldCheck(at("20:30"), null, false).run, false, "21:30 – za późno");
   assert.equal(shouldCheck(new Date("2026-11-07T09:00:00Z"), null, false).run, false, "sobota");
   assert.equal(shouldCheck(new Date("2026-11-11T09:00:00Z"), null, false).run, false, "11 listopada");
