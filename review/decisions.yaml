@@ -69,3 +69,7 @@ decisions:
   - id: 6f2147e21a50
     action: confirm
     note: "17.12 bez zmian, dzień tygodnia w tabeli to literówka"
+  # Jadłospis 14–18.12.2026: oba odczyty zgodne; wątpliwość dotyczyła tylko łącznika w „(miód-orzech)” (piątek, podwieczorek) – zgodne z PDF.
+  - menu: 670ec93fc402
+    action: confirm
+    note: "sprawdzone z PDF"
