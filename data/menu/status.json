@@ -1,16 +1,14 @@
 {
-  "lastChecked": "2026-12-14T11:18:29.207Z",
-  "lastSuccess": "2026-12-08T19:14:32.557Z",
-  "lastDataChange": "2026-12-08T19:14:32.557Z",
-  "errors": [
-    "Odczyt b: Model zgłosił wątpliwość: Piątek, podwieczorek: w dopisku '(miód-orzech)' łącznik wypada na końcu linii (warstwa tekstowa PDF podaje 'miódorzech'); przyjęto zapis 'miód-orzech' zgodnie z obrazem."
-  ],
+  "lastChecked": "2026-12-14T11:41:06.657Z",
+  "lastSuccess": "2026-12-14T11:41:06.657Z",
+  "lastDataChange": "2026-12-14T11:41:06.657Z",
+  "errors": [],
   "menuPageUrl": "https://zspzernica.pilchowice.pl/stolowka/",
   "allergenDocUrl": "https://zspzernica.pilchowice.pl/wp-content/uploads/2025/06/Substancje-lub-produkty-powodujace-alergie-lub-reakcje-nietolerancji.pdf",
   "currentSource": {
     "url": "https://zspzernica.pilchowice.pl/wp-content/uploads/2026/12/Jadlospis-14_12_18_12-26r-1.pdf",
     "sha256": "670ec93fc402f571440386f6d2628789c342532533f53c4245a0ae593a823ff4",
-    "weekStart": null
+    "weekStart": "2026-12-14"
   },
   "waitingForNew": false
 }
