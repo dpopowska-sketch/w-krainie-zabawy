@@ -6,6 +6,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import * as cheerio from "cheerio";
+import YAML from "yaml";
 import { MODEL, callStructured, costUsd, getClient } from "./claude.js";
 import { MENU_DIR, MENU_HOST, MENU_PAGE_URL, ROOT, isMain, readJsonIfExists, writeJson } from "./config.js";
 import { download, fetchChecked, sha256 } from "./discover.js";
@@ -193,10 +194,13 @@ export function buildWeek(
   extraction: MenuExtraction,
   source: { url: string; sha256: string },
   now: string,
+  opts: { approved?: boolean } = {},
 ): { week: MenuWeek | null; problems: string[] } {
   const problems: string[] = [];
   if (!extraction.is_menu) return { week: null, problems: ["Dokument nie wygląda na jadłospis tygodniowy."] };
-  if (extraction.uncertain) problems.push(`Model zgłosił wątpliwość: ${extraction.note ?? "(bez opisu)"}`);
+  // Ręczne zatwierdzenie (review/decisions.yaml) zdejmuje tylko wątpliwość zgłoszoną przez model.
+  // Różnice między odczytami i błędy w danych nadal blokują publikację.
+  if (extraction.uncertain && !opts.approved) problems.push(`Model zgłosił wątpliwość: ${extraction.note ?? "(bez opisu)"}`);
 
   const range = weekRange(extraction.title, source.url);
   if (!range) return { week: null, problems: [...problems, `Nie udało się ustalić tygodnia (pon–pt) z nagłówka „${extraction.title}” i nazwy pliku.`] };
@@ -349,14 +353,14 @@ async function extractRun(pdf: Buffer, url: string, sha: string, run: string): P
 }
 
 /** Dwa odczyty → jeden zweryfikowany tydzień albo lista problemów. */
-export async function readMenu(pdf: Buffer, source: { url: string; sha256: string }, now: string) {
+export async function readMenu(pdf: Buffer, source: { url: string; sha256: string }, now: string, opts: { approved?: boolean } = {}) {
   let cost = 0;
   const weeks: MenuWeek[] = [];
   const problems: string[] = [];
   for (const run of RUNS) {
     const { record, cost: c } = await extractRun(pdf, source.url, source.sha256, run);
     cost += c;
-    const built = buildWeek(record.output, source, now);
+    const built = buildWeek(record.output, source, now, opts);
     problems.push(...built.problems.map((p) => `Odczyt ${run}: ${p}`));
     if (built.week) weeks.push(built.week);
   }
@@ -365,6 +369,40 @@ export async function readMenu(pdf: Buffer, source: { url: string; sha256: strin
     if (diff) problems.push(`Dwa odczyty jadłospisu się różnią – ${diff}`);
   }
   return { week: problems.length === 0 ? weeks[0]! : null, problems, cost };
+}
+
+// ── Ręczne zatwierdzenie ──
+
+const DECISIONS_PATH = path.join(ROOT, "review", "decisions.yaml");
+/** Ile pierwszych znaków skrótu PDF podajemy w decyzji (jak identyfikatory terminów). */
+const MENU_ID_LENGTH = 12;
+
+export function menuDecisionId(sha: string): string {
+  return sha.slice(0, MENU_ID_LENGTH);
+}
+
+/** Wpisy `- menu: <id>` + `action: confirm` z review/decisions.yaml (co najmniej 8 znaków skrótu). */
+export function menuApprovals(yamlText: string | null): string[] {
+  if (!yamlText) return [];
+  const parsed = YAML.parse(yamlText) as { decisions?: Record<string, unknown>[] } | null;
+  return (parsed?.decisions ?? [])
+    .filter((d) => d !== null && typeof d === "object" && "menu" in d && d.action === "confirm")
+    .map((d) => String(d.menu).trim().toLowerCase())
+    .filter((id) => id.length >= 8);
+}
+
+export function isMenuApproved(sha: string, approvals: string[]): boolean {
+  return approvals.some((id) => sha.startsWith(id));
+}
+
+function loadMenuApprovals(): string[] {
+  return menuApprovals(fs.existsSync(DECISIONS_PATH) ? fs.readFileSync(DECISIONS_PATH, "utf8") : null);
+}
+
+/** Gotowy wpis do review/decisions.yaml – tylko gdy jedynym problemem jest wątpliwość modelu. */
+export function approvalSnippet(sha: string, problems: string[]): string[] | null {
+  if (problems.length === 0 || !problems.every((p) => /^Odczyt [ab]: Model zgłosił wątpliwość:/.test(p))) return null;
+  return ["```yaml", `  - menu: ${menuDecisionId(sha)}`, "    action: confirm", '    note: "sprawdzone z PDF"', "```"];
 }
 
 // ── Zapis ──
@@ -406,8 +444,25 @@ function pendingText(status: MenuStatus, problems: string[]): string {
       "Co zrobić: sprawdź PDF na stronie stołówki. Jeśli odczyt był błędny, usuń pliki",
       `\`data/menu/extractions/${status.currentSource?.sha256 ?? "<hash>"}.*.json\` – przy następnym sprawdzeniu PDF zostanie odczytany ponownie.`,
     );
+    const snippet = status.currentSource ? approvalSnippet(status.currentSource.sha256, problems) : null;
+    if (snippet) {
+      lines.push(
+        "",
+        "Jeśli jadłospis w PDF zgadza się z odczytem (wątpliwość jest niegroźna), dopisz do `review/decisions.yaml`",
+        "w sekcji `decisions:` poniższy wpis i uruchom „Jadłospis” → „Run workflow” (albo poczekaj na najbliższe",
+        "sprawdzenie). Jadłospis zostanie opublikowany bez ponownego odczytu.",
+        "",
+        ...snippet,
+      );
+    }
   }
   return lines.join("\n") + "\n";
+}
+
+function approvalHint(status: MenuStatus): string[] {
+  const snippet = status.currentSource ? approvalSnippet(status.currentSource.sha256, status.errors) : null;
+  if (!snippet) return [];
+  return ["", "Jeśli jadłospis w PDF zgadza się z odczytem, zatwierdź go wpisem w `review/decisions.yaml` (sekcja `decisions:`):", "", ...snippet];
 }
 
 export function menuNotifyItems(status: MenuStatus): NotifyItem[] {
@@ -423,6 +478,8 @@ export function menuNotifyItems(status: MenuStatus): NotifyItem[] {
         "",
         `- [Strona stołówki](${status.menuPageUrl})`,
         ...(status.currentSource ? [`- [Dokument PDF](${status.currentSource.url})`] : []),
+        "",
+        ...approvalHint(status),
         "",
         "Szczegóły i instrukcja: `review/jadlospis.md`. Zgłoszenie zamknie się samo po pierwszym udanym sprawdzeniu.",
       ].join("\n"),
@@ -468,7 +525,9 @@ export async function syncMenu(opts: { force?: boolean; now?: Date } = {}): Prom
       console.log("Jadłospis: bez zmian.");
     } else {
       getClient();
-      const result = await readMenu(pdf.data, { url: links.menuUrl, sha256: hash }, now);
+      const approved = isMenuApproved(hash, loadMenuApprovals());
+      if (approved) console.log("Jadłospis: zatwierdzony ręcznie w review/decisions.yaml.");
+      const result = await readMenu(pdf.data, { url: links.menuUrl, sha256: hash }, now, { approved });
       cost += result.cost;
       currentSource = { url: links.menuUrl, sha256: hash, weekStart: result.week?.weekStart ?? null };
       if (!result.week) {
