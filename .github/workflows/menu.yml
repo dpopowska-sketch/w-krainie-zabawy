@@ -7,6 +7,9 @@ on:
     # tygodnia już jest – tylko o 9:00 i 15:00 (korekty).
     - cron: "0 6-19 * * 1-5"
   workflow_dispatch: # przycisk „Run workflow” – sprawdza od razu, bez względu na godzinę
+  push:
+    branches: [main]
+    paths: [review/decisions.yaml] # zatwierdzenie jadłospisu → od razu publikacja (bez ponownego odczytu)
 
 permissions:
   contents: write # zapis danych w repozytorium
@@ -40,7 +43,7 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          MENU_FORCE: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
+          MENU_FORCE: ${{ github.event_name != 'schedule' && '1' || '' }}
         run: npm run menu
 
       # PDF-y nie są zapisywane (tylko w pamięci), więc commit zawiera wyłącznie dane z data/menu i review/.

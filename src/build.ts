@@ -37,6 +37,7 @@ export type Decision =
       note?: string;
     }
   | { notice: string; action: "dismiss"; note?: string }
+  | { menu: string; action: "confirm"; note?: string }
   | { event: string; action: "confirm" | "hide"; note?: string }
   | { event: string; action: "edit"; set: Partial<Pick<SchoolEvent, "date" | "endDate" | "start" | "end" | "title" | "details">>; note?: string };
 
@@ -341,6 +342,7 @@ function loadDecisions(): Decision[] {
 export function applyDecisions(activities: Map<string, PublishedActivity>, notices: Notice[], events: SchoolEvent[], decisions: Decision[]): string[] {
   const problems: string[] = [];
   for (const d of decisions) {
+    if ("menu" in d) continue; // zatwierdzenie jadłospisu – obsługuje src/menu.ts
     if ("event" in d) {
       const idx = events.findIndex((e) => e.id === String(d.event));
       if (idx < 0) {

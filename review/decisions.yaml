@@ -40,6 +40,10 @@
 #     set:
 #       date: "2026-11-12"
 #       title: "Zebranie z rodzicami"
+#
+#   - menu: <identyfikator jadłospisu z review/jadlospis.md>
+#     action: confirm          # jadłospis zgadza się z PDF – opublikuj mimo wątpliwości przy odczycie
+#     note: "sprawdzone z PDF"
 
 decisions:
   # WPC-6: wychowawczyni podała godzinę i miejsce zebrania (zastępuje „godzinę oraz salę podam bliżej terminu”).

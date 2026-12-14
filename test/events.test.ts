@@ -161,3 +161,8 @@ test("strona: od bieżącego miesiąca do czerwca roku szkolnego", () => {
     ["2026-11-25", "2027-03-04", "2027-06-04"],
   );
 });
+
+test("decyzje: zatwierdzenie jadłospisu nie jest traktowane jak termin", () => {
+  const problems = applyDecisions(new Map(), [], [], [{ menu: "670ec93fc402", action: "confirm" }]);
+  assert.deepEqual(problems, []);
+});

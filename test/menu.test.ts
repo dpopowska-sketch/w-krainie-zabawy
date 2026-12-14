@@ -3,11 +3,14 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import { test } from "node:test";
 import {
+  approvalSnippet,
   buildWeek,
   comparable,
   findMenuLinks,
   firstDifference,
+  isMenuApproved,
   isPolishHoliday,
+  menuApprovals,
   normalizeAmount,
   normalizeName,
   shouldCheck,
@@ -168,4 +171,49 @@ test("linki ze strony stołówki – po tekście linku", () => {
     allergenDocUrl: "https://zspzernica.pilchowice.pl/wp-content/uploads/2025/06/Substancje.pdf",
   });
   assert.deepEqual(findMenuLinks("<p>brak</p>", "https://zspzernica.pilchowice.pl/stolowka/"), { menuUrl: null, allergenDocUrl: null });
+});
+
+test("ręczne zatwierdzenie zdejmuje tylko wątpliwość modelu", () => {
+  const doubtful = extractionFromGolden();
+  doubtful.uncertain = true;
+  doubtful.note = "łącznik na końcu linii";
+  assert.ok(buildWeek(doubtful, SOURCE, "x").problems.some((p) => p.includes("łącznik na końcu linii")));
+  const ok = buildWeek(doubtful, SOURCE, "x", { approved: true });
+  assert.deepEqual(ok.problems, []);
+  assert.ok(ok.week);
+
+  const broken = extractionFromGolden();
+  broken.uncertain = true;
+  broken.days[2]!.obiad.items[0]!.allergens = [15];
+  const still = buildWeek(broken, SOURCE, "x", { approved: true });
+  assert.ok(still.problems.some((p) => p.includes("spoza 1–14")), "błąd w danych nadal blokuje");
+  assert.ok(!still.problems.some((p) => p.includes("wątpliwość")));
+});
+
+test("ręczne zatwierdzenie: wpisy menu w decisions.yaml", () => {
+  const yaml = [
+    "decisions:",
+    "  - id: b4e27ac94ec4",
+    "    action: confirm",
+    "  - menu: 670ec93fc402",
+    "    action: confirm",
+    "  - menu: abc",
+    "    action: confirm",
+    "  - menu: 111111111111",
+    "    action: hide",
+  ].join("\n");
+  const approvals = menuApprovals(yaml);
+  assert.deepEqual(approvals, ["670ec93fc402"], "za krótki skrót i inna akcja są pomijane");
+  assert.ok(isMenuApproved("670ec93fc402f571440386f6d2628789c342532533f53c4245a0ae593a823ff4", approvals));
+  assert.ok(!isMenuApproved("ca81e41b3253030701f4bc93729b33abcd7bb7288449b5cf8f1d90d22bdbfdb0", approvals));
+  assert.deepEqual(menuApprovals(null), []);
+  assert.deepEqual(menuApprovals("decisions:\n"), []);
+});
+
+test("ręczne zatwierdzenie: gotowy wpis tylko przy samej wątpliwości", () => {
+  const sha = "670ec93fc402f571440386f6d2628789c342532533f53c4245a0ae593a823ff4";
+  const snippet = approvalSnippet(sha, ["Odczyt b: Model zgłosił wątpliwość: łącznik"]);
+  assert.ok(snippet?.some((l) => l.includes("menu: 670ec93fc402")));
+  assert.equal(approvalSnippet(sha, ["Odczyt b: Model zgłosił wątpliwość: x", "Dwa odczyty jadłospisu się różnią – /a"]), null);
+  assert.equal(approvalSnippet(sha, []), null);
 });
