@@ -73,3 +73,8 @@ decisions:
   - menu: 670ec93fc402
     action: confirm
     note: "sprawdzone z PDF"
+  # Wigilijka przeniesiona z 18.12 na 22.12 (wiadomość od wychowawczyni z 16.12.2026).
+  - event: c4e02b43b684
+    action: edit
+    set:
+      title: "Wigilijka (przeniesiona z 18.12)"
