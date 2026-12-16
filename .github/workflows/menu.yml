@@ -2,10 +2,11 @@ name: Jadłospis
 
 on:
   schedule:
-    # Co godzinę w dni robocze (UTC). Skrypt sam decyduje, czy sprawdzać: pierwsze uruchomienie
-    # w każdym 2-godzinnym oknie 9:00–21:00 czasu polskiego, bez świąt; gdy jadłospis bieżącego
-    # tygodnia już jest – tylko o 9:00 i 15:00 (korekty).
-    - cron: "0 6-19 * * 1-5"
+    # Co godzinę w dni robocze (UTC; 5–15 obejmuje 7:00–17:00 czasu polskiego zimą i latem).
+    # Co godzinę, bo GitHub bywa spóźniony albo pomija uruchomienia. Skrypt sam decyduje, czy sprawdzać:
+    # pierwsze uruchomienie w każdym 2-godzinnym oknie 7:00–17:00 czasu polskiego, bez świąt;
+    # gdy jadłospis bieżącego tygodnia już jest – tylko o 9:00 i 15:00 (korekty).
+    - cron: "0 5-15 * * 1-5"
   workflow_dispatch: # przycisk „Run workflow” – sprawdza od razu, bez względu na godzinę
   push:
     branches: [main]

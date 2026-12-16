@@ -32,8 +32,8 @@ const MEALS: { key: MealKey; title: string }[] = [
 
 /** Harmonogram sprawdzeń strony stołówki – jak w src/menu.ts (shouldCheck) i .github/workflows/menu.yml. */
 export const MENU_CHECK_SCHEDULE = [
-  "W dni robocze (bez świąt) o 9:00, 11:00, 13:00, 15:00, 17:00 i 19:00.",
-  "Gdy jadłospis na bieżący tydzień już jest – o 9:00 i 15:00 (korekty).",
+  "W dni robocze (bez świąt) co 2 godziny od 7:00 do 17:00, aż pojawi się jadłospis na bieżący tydzień.",
+  "Gdy jadłospis na bieżący tydzień już jest – o 9:00 i 15:00 (poprawki).",
 ];
 
 const WEEKDAY_SHORT = ["Pn", "Wt", "Śr", "Cz", "Pt"];

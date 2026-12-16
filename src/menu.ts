@@ -91,7 +91,8 @@ export { isPolishHoliday };
 
 // ── Kiedy sprawdzać ──
 
-const SLOTS = [9, 11, 13, 15, 17, 19];
+/** Godziny pracy szkoły 7:00–17:00: co 2 godziny, dopóki nie ma jadłospisu na bieżący tydzień. */
+const SLOTS = [7, 9, 11, 13, 15];
 /** Gdy jadłospis bieżącego tygodnia już jest, sprawdzamy tylko korekty. */
 const CORRECTION_SLOTS = [9, 15];
 
@@ -101,7 +102,7 @@ function slotOf(hour: number, slots: number[]): number | null {
 
 /**
  * Cron w GitHub Actions jest co godzinę (UTC, z opóźnieniami), więc decyzję podejmuje kod:
- * pierwsze uruchomienie w każdym 2-godzinnym oknie od 9:00 do 21:00 czasu polskiego, w dni robocze.
+ * pierwsze uruchomienie w każdym 2-godzinnym oknie od 7:00 do 17:00 czasu polskiego, w dni robocze.
  */
 export function shouldCheck(now: Date, lastChecked: string | null, hasCurrentWeek: boolean): { run: boolean; reason: string } {
   const { date, hour } = warsawNow(now);

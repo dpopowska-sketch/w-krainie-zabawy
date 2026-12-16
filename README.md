@@ -153,7 +153,7 @@ npm run evaluate:menu     # odczyt prawdziwego PDF vs test/golden/jadlospis-2026
   `data/menu/<poniedziałek>.json` + `index.json`; stan w `data/menu/status.json`.
 - Alergeny są przepisywane tylko z dokumentu – brak numeru nie jest uzupełniany. Słownik 14 alergenów
   jest stały (`web/src/menu.tsx`).
-- `.github/workflows/menu.yml`: co godzinę w dni robocze; skrypt sprawdza o 9, 11, 13, 15, 17 i 19
+- `.github/workflows/menu.yml`: co godzinę w dni robocze; skrypt sprawdza o 7, 9, 11, 13 i 15
   (czas polski, bez świąt), a gdy jadłospis bieżącego tygodnia już jest – tylko o 9 i 15 (korekty).
   Po zmianie danych sam publikuje stronę.
 - Nieudany odczyt nie zmienia danych: problem trafia do `review/jadlospis.md` i do zgłoszenia (issue).
