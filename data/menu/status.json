@@ -1,14 +1,17 @@
 {
-  "lastChecked": "2026-12-16T06:16:45.591Z",
+  "lastChecked": "2026-12-21T12:26:43.408Z",
   "lastSuccess": "2026-12-16T06:16:45.591Z",
   "lastDataChange": "2026-12-14T11:41:06.657Z",
-  "errors": [],
+  "errors": [
+    "Odczyt a: Nie udało się ustalić tygodnia (pon–pt) z nagłówka „JADŁOSPIS 21.12 – 22.12.” i nazwy pliku.",
+    "Odczyt b: Nie udało się ustalić tygodnia (pon–pt) z nagłówka „JADŁOSPIS 21.12 – 22.12.” i nazwy pliku."
+  ],
   "menuPageUrl": "https://zspzernica.pilchowice.pl/stolowka/",
   "allergenDocUrl": "https://zspzernica.pilchowice.pl/wp-content/uploads/2025/06/Substancje-lub-produkty-powodujace-alergie-lub-reakcje-nietolerancji.pdf",
   "currentSource": {
-    "url": "https://zspzernica.pilchowice.pl/wp-content/uploads/2026/12/Jadlospis-14_12_18_12-26r-1.pdf",
-    "sha256": "670ec93fc402f571440386f6d2628789c342532533f53c4245a0ae593a823ff4",
-    "weekStart": "2026-12-14"
+    "url": "https://zspzernica.pilchowice.pl/wp-content/uploads/2026/12/Jadlospis-21_12_22_12-26r.pdf",
+    "sha256": "27e447b6c510e923262ae280238f364ecde35ab126e91a907bf609f8a8c1a836",
+    "weekStart": null
   },
   "waitingForNew": false
 }
