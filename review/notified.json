@@ -1,1 +1,6 @@
-{}
+{
+  "sync-errors": {
+    "issue": 20,
+    "title": "Synchronizacja harmonogramu nie powiodła się"
+  }
+}
