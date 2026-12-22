@@ -2,7 +2,7 @@
 
 Plik generowany automatycznie przy sprawdzaniu jadłospisu (`npm run menu`).
 
-Ostatni odczyt (2026-12-21T12:26:43.408Z) nie został opublikowany – strona pokazuje poprzednie dane.
+Ostatni odczyt (2026-12-22T12:16:14.635Z) nie został opublikowany – strona pokazuje poprzednie dane.
 
 - Odczyt a: Nie udało się ustalić tygodnia (pon–pt) z nagłówka „JADŁOSPIS 21.12 – 22.12.” i nazwy pliku.
 - Odczyt b: Nie udało się ustalić tygodnia (pon–pt) z nagłówka „JADŁOSPIS 21.12 – 22.12.” i nazwy pliku.
