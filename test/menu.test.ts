@@ -220,3 +220,22 @@ test("ręczne zatwierdzenie: gotowy wpis tylko przy samej wątpliwości", () => 
   assert.equal(approvalSnippet(sha, ["Odczyt b: Model zgłosił wątpliwość: x", "Dwa odczyty jadłospisu się różnią – /a"]), null);
   assert.equal(approvalSnippet(sha, []), null);
 });
+
+test("krótszy tydzień przed świętami (nagłówek 21.12–22.12)", () => {
+  const url = "https://zspzernica.pilchowice.pl/wp-content/uploads/2026/12/Jadlospis-21_12_22_12-26r.pdf";
+  assert.deepEqual(weekRange("JADŁOSPIS 21.12 – 22.12.", url), { weekStart: "2026-12-21", weekEnd: "2026-12-22" });
+  assert.equal(weekRange("JADŁOSPIS 22.12 – 23.12.", url), null, "musi zaczynać się w poniedziałek");
+  assert.equal(weekRange("JADŁOSPIS 21.12 – 28.12.", url), null, "nie dłużej niż do piątku");
+
+  const short = extractionFromGolden();
+  short.title = "JADŁOSPIS 02.11 – 03.11.";
+  for (const d of short.days.slice(2)) for (const key of ["sniadanie", "obiad", "podwieczorek"] as const) d[key].items = [];
+  const { week, problems } = buildWeek(short, SOURCE, "x");
+  assert.deepEqual(problems, []);
+  assert.equal(week?.weekEnd, "2026-11-03");
+  assert.deepEqual(week?.days.map((d) => d.date), ["2026-11-02", "2026-11-03"]);
+
+  const contradictory = extractionFromGolden();
+  contradictory.title = "JADŁOSPIS 02.11 – 03.11.";
+  assert.ok(buildWeek(contradictory, SOURCE, "x").problems.some((p) => p.includes("2026-11-04: posiłki w dniu po zakresie")));
+});
