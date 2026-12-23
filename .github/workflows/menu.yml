@@ -10,7 +10,8 @@ on:
   workflow_dispatch: # przycisk „Run workflow” – sprawdza od razu, bez względu na godzinę
   push:
     branches: [main]
-    paths: [review/decisions.yaml] # zatwierdzenie jadłospisu → od razu publikacja (bez ponownego odczytu)
+    # Zatwierdzenie jadłospisu albo zmiana kodu odczytu → od razu sprawdzenie (ten sam PDF = zapisane odczyty, bez kosztu).
+    paths: [review/decisions.yaml, src/menu.ts]
 
 permissions:
   contents: write # zapis danych w repozytorium
