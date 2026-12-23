@@ -183,7 +183,9 @@ export function weekRange(title: string, sourceUrl: string): { weekStart: string
     const start = iso(y, m1, d1);
     const end = iso(m2 < m1 ? y + 1 : y, m2, d2);
     if (Number.isNaN(utcNoon(start).getTime()) || utcNoon(start).toISOString().slice(0, 10) !== start) continue;
-    if (weekdayIndex(start) === 0 && addDays(start, 4) === end) return { weekStart: start, weekEnd: end };
+    // Od poniedziałku; zwykle do piątku, ale przed świętami szkoła publikuje krótszy jadłospis (np. 21.12–22.12).
+    if (weekdayIndex(start) !== 0) continue;
+    for (let n = 0; n <= 4; n++) if (addDays(start, n) === end) return { weekStart: start, weekEnd: end };
   }
   return null;
 }
@@ -218,6 +220,12 @@ export function buildWeek(
   WEEKDAYS.forEach((weekday, i) => {
     const date = addDays(range.weekStart, i);
     const row = rows.get(weekday);
+    if (date > range.weekEnd) {
+      // Dzień po zakresie z nagłówka (krótszy tydzień): pusty wiersz pomijamy, posiłki w nim to sprzeczność.
+      const filled = row && ((row.closed_text ?? "").trim() !== "" || MEALS.some((key) => row[key].items.length > 0));
+      if (filled) problems.push(`${date}: posiłki w dniu po zakresie z nagłówka (${range.weekStart}–${range.weekEnd}).`);
+      return;
+    }
     if (!row) {
       if (!isPolishHoliday(date)) problems.push(`Brak dnia ${weekday} (${date}) w tabeli.`);
       return;

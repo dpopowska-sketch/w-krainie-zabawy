@@ -151,6 +151,8 @@ npm run evaluate:menu     # odczyt prawdziwego PDF vs test/golden/jadlospis-2026
 - Nowy PDF czyta Claude dwa razy (`data/menu/extractions/`); kod normalizuje gramatury, wylicza daty
   (rok z nazwy pliku) i sprawdza wynik. Publikowany jest tylko zgodny i poprawny odczyt:
   `data/menu/<poniedziałek>.json` + `index.json`; stan w `data/menu/status.json`.
+- Krótszy tydzień (np. przed świętami „21.12 – 22.12”): zakres z nagłówka, od poniedziałku; puste wiersze
+  po ostatnim dniu są pomijane, a posiłki w nich blokują publikację.
 - Alergeny są przepisywane tylko z dokumentu – brak numeru nie jest uzupełniany. Słownik 14 alergenów
   jest stały (`web/src/menu.tsx`).
 - `.github/workflows/menu.yml`: co godzinę w dni robocze; skrypt sprawdza o 7, 9, 11, 13 i 15
