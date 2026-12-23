@@ -78,3 +78,7 @@ decisions:
     action: edit
     set:
       title: "Wigilijka (przeniesiona z 18.12)"
+  # „Mali Pomocnicy Sztygara” przeniesiona z 4.03 na 4.02 (wiadomość styczniowa, events/wilczki/2027-01.txt).
+  - event: 5ecf870c1fa5
+    action: hide
+    note: "przeniesiona na 4.02"
