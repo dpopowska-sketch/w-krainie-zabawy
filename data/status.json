@@ -1,6 +1,8 @@
 {
-  "lastChecked": "2026-12-27T12:54:17.180Z",
+  "lastChecked": "2026-12-28T15:58:23.505Z",
   "lastSuccess": "2026-12-27T12:54:17.180Z",
   "lastDataChange": "2026-12-23T15:19:55.024Z",
-  "errors": []
+  "errors": [
+    "Strona przedszkola niedostępna: fetch failed"
+  ]
 }
