@@ -3,11 +3,20 @@
 Plik generowany automatycznie przy każdej synchronizacji – nie edytuj go.
 Decyzje wpisuj w `review/decisions.yaml` (instrukcja na górze tamtego pliku).
 
-## Wydarzenia przedszkolne (0)
+## Wydarzenia przedszkolne (1)
 
 Niepublikowane do czasu decyzji.
 
-Brak.
+### 2027-01-06 · Wilczki · Dokonanie przelewów
+
+- Opis: Bardzo proszę o dokonanie przelewów do 6 stycznia.
+- Powód: Wiadomość niejednoznaczna: Termin wpłaty za warsztaty tworzenia zegarów (do 6 stycznia) – to ostateczny termin przelewu, a nie wydarzenie w przedszkolu.
+- Plik: `events/wilczki/2027-01.txt`
+
+```yaml
+  - event: 33184ed47faa
+    action: confirm   # albo: hide / edit (z polem set: date, endDate, start, end, title, details)
+```
 
 Pominięte zdania z wiadomości (nie są wydarzeniami – sprawdź, czy nic nie umknęło):
 

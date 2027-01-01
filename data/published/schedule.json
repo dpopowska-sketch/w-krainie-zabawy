@@ -10,6 +10,22 @@
   "notices": [],
   "events": [
     {
+      "id": "d75801a8c083",
+      "group": "wilczki",
+      "date": "2027-01-08",
+      "endDate": null,
+      "start": null,
+      "end": null,
+      "title": "Warsztaty tworzenia zegarów",
+      "details": "nasza grupa weźmie udział w warsztatach tworzenia zegarów, które będą prezentem z okazji Dnia Babci i Dziadka. Koszt warsztatów wynosi 48 zł od dziecka.",
+      "verification": "verified",
+      "reviewReasons": [],
+      "source": "events/wilczki/2027-01.txt",
+      "kind": "event",
+      "project": null,
+      "tentative": false
+    },
+    {
       "id": "7c6f2c36886f",
       "group": "wilczki",
       "date": "2027-01-12",
